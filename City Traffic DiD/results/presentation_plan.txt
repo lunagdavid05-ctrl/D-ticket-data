@@ -1,0 +1,144 @@
+PRESENTATION PLAN: DID THE DEUTSCHLANDTICKET REDUCE CAR TRAFFIC?
+Written: 2026-12-01. Assumes about 10-12 minutes and 9 slides; for a
+shorter slot, drop slides 4 and 8 first.
+
+======================================================================
+THE STORY IN ONE SENTENCE
+======================================================================
+The Deutschlandticket clearly raised rail ridership, but car traffic
+did not fall by a detectable amount. With one treated country, the
+design can only rule out large effects, not small ones.
+
+Build the talk around that contrast: rail went up, cars did not go
+down, and here is how precisely we can say that.
+
+======================================================================
+SLIDE-BY-SLIDE
+======================================================================
+
+1. TITLE AND QUESTION (30 sec)
+   - "Did a 49-euro monthly nationwide transit pass reduce driving in
+     German cities?"
+   - One line of context: launched May 2023, follows the 3-month
+     9-euro ticket of summer 2022.
+
+2. WHY IT MATTERS (1 min)
+   - Cheap transit passes are a popular climate policy. The real test
+     is whether people switch from driving, not only whether more
+     people ride trains.
+   - Hypothesis: car traffic falls after May 2023 (H0: no reduction).
+
+3. MOTIVATING FIGURE: RAIL VS CARS (1.5 min)
+   Figure: graphs/rail/fig1_rail_vs_car.png
+   - Point to the 9-euro spike and the rise after May 2023 in the blue
+     lines. Rail passenger-km ends 2025 about 10% above 2019.
+   - Then point to the red line: car traffic shows no break at either
+     ticket and stays about 3% below 2019.
+   - Caveat: part of the rail rise is recovery from COVID, so this is
+     descriptive. The DiD is what tests the car effect.
+
+4. DATA (1 min)
+   - Permanent traffic counters within 25 km of metro areas with
+     500,000+ residents. 669 stations, 2015-2025, monthly.
+   - Germany (treated) vs Austria, Switzerland, Finland, Britain and
+     Norway (controls).
+   - Outcome: ln(average daily light-vehicle traffic). Trucks are
+     excluded.
+   Figure (optional): graphs/fig2_indexed.png
+
+5. METHOD (1 min)
+   - Difference-in-differences: Germany x (May 2023 onward), with
+     station and month-year fixed effects.
+   - Controls: fuel price, weather, public holidays, a 9-euro ticket
+     dummy, and country x calendar-month effects.
+   - Three samples: A = 2015-25, B = without COVID years, C = 2022-25.
+
+6. MAIN RESULT (1.5 min)
+   - Headline: -1.6% (95% CI -3.8% to +0.6%), p = 0.15. Not
+     significant.
+   - Raw check: from 2019 to 2024, German traffic fell 3.9% and the
+     controls fell 3.7%. Almost no gap before any modelling.
+   Figure: graphs/fig4_specifications.png (all specifications at once)
+   - Point out that the sign changes across specifications (Model C is
+     +2.1%). The estimate is not robust.
+
+7. WHY IT ISN'T SIGNIFICANT (2 min) - the key slide
+   Use three points, not more:
+   a) Only 6 independent units. The policy varies by country, so the
+      76,654 observations behave more like 6. The placebo test's
+      smallest possible p-value is 1/6 = 0.17.
+   b) Germany looks typical. When each control country is treated as
+      if it got the policy, the "effects" range from -5% to +7%.
+      Germany's -1.6% sits in the middle.
+   c) Pre-trends. Germany was already drifting down relative to the
+      controls before 2023 (event study), with no clear break at
+      May 2023.
+   Figure: graphs/fig3_event_study.png
+   Optional: a simple bar chart of the 6 country placebo estimates
+   (Germany highlighted) makes point (b) immediately visible.
+
+8. ROBUSTNESS: COUNTRY-LEVEL CAR-KM DATA (1 min)
+   - With 17 control countries, passenger-km gives -7.4%, but the
+     placebo interval is -35% to +32% (p = 0.39). More countries, but
+     no more precision.
+   Figure: graphs/car_km/fig2_placebo_ranking.png
+
+9. CONCLUSION AND NEXT STEPS (1.5 min)
+   - What we can say: no large drop in car traffic. Under metro
+     clustering, reductions above about 4% are ruled out.
+   - What we cannot say: whether there was a small effect of 1-3%.
+     The design can only detect a reduction of about 15%.
+   - Interpretation: the rail gains probably came mostly from existing
+     transit users, new trips and longer trips, rather than from
+     drivers switching.
+   - Next step: compare German cities by how big a price cut the
+     ticket was relative to their old monthly pass. That gives many
+     treated units with different intensities instead of one country.
+
+======================================================================
+DELIVERY TIPS
+======================================================================
+- Present the null result as the finding, not a failure:
+  "Rail use rose; driving didn't fall measurably."
+- Say "not statistically distinguishable from zero", not "no effect".
+- Give effects as percentages, not log points.
+- Spend the most time on slides 3 and 7. They carry the argument.
+
+======================================================================
+LIKELY QUESTIONS AND SHORT ANSWERS
+======================================================================
+Q: Why not just cluster by station? That gives p = 0.02.
+A: Stations in the same country share country-wide shocks, so they are
+   not independent. Station clustering overstates precision. The
+   country placebo test is the honest benchmark.
+
+Q: Couldn't the controls be bad comparisons?
+A: Possibly. Their raw 2019-2024 changes are close to Germany's, but
+   they faced different COVID rules and energy prices. Synthetic
+   control would be the next check.
+
+Q: Why does Model C flip positive?
+A: Its pre-period (2022 to early 2023) includes the 9-euro ticket, the
+   fuel discount and the energy crisis, which pushed German traffic
+   down. Measured from that low baseline, later traffic looks like a
+   rise.
+
+Q: Do the counters capture city driving?
+A: Mostly motorways and major roads near cities. Short urban trips,
+   the most likely to switch to transit, are under-represented, which
+   biases the estimate toward zero.
+
+Q: Does the rail data include U-Bahn and buses?
+A: No. Eurostat covers the large rail operators only, so total transit
+   growth is probably understated.
+
+======================================================================
+SOURCE FILES
+======================================================================
+Numbers:   results/results_summary.txt
+           results/why_results_insignificant.txt
+Figures:   graphs/rail/fig1_rail_vs_car.png
+           graphs/fig2_indexed.png
+           graphs/fig3_event_study.png
+           graphs/fig4_specifications.png
+           graphs/car_km/fig2_placebo_ranking.png

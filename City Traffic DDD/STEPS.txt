@@ -1,0 +1,235 @@
+DEUTSCHLANDTICKET: TRIPLE DIFFERENCE-IN-DIFFERENCES (DDD) - STEP-BY-STEP PLAN
+Written: 2026-12-01
+Folder: Final Proj_ Real/City Traffic DDD
+The original DiD project ("City Traffic DiD") is NOT changed. This folder
+only reads its data.
+
+======================================================================
+THE IDEA IN ONE PARAGRAPH
+======================================================================
+Transit is a closer substitute for city driving than for long motorway
+trips. So if the ticket worked, German URBAN traffic should fall
+relative to German MOTORWAY traffic, by more than the same
+urban-minus-motorway gap changed in the control countries. Comparing
+road types within each country cancels out country-wide shocks
+(economy, fuel prices, COVID rules), which were the main problem in the
+original DiD.
+
+Effect = 100 x (exp(beta) - 1) = the % change in Germany's
+urban-to-motorway traffic ratio, relative to the control countries.
+It is NOT the total drop in German car traffic.
+
+======================================================================
+WHAT THE EXISTING DATA ALREADY SHOW (checked 2026-12-01)
+======================================================================
+Stations in the main sample, by the existing road_group column:
+
+  Country       Motorway/trunk   Other roads
+  Germany            164              66
+  Austria              0              59   (Vienna city counters only)
+  Switzerland          1              28   (Basel city counters only)
+  Finland             19              32
+  Britain            144              24
+  Norway              37              95
+
+What this means:
+- A country needs BOTH road types to help estimate the triple
+  difference. Austria (no motorways) and Switzerland (1 motorway) add
+  almost nothing. The real control countries are Finland, Britain and
+  Norway.
+- With Germany plus 3 informative controls, the smallest possible
+  country-placebo p-value is 1/4 = 0.25 (it was 1/6 in the DiD). This
+  must be said up front.
+- "Other" is not the same as "urban". German "other" stations are
+  mostly federal highways (Bundesstrassen), and British "other" are
+  A-roads on the national network. Many may be rural. Step 2 has to
+  reclassify them, and the urban group may turn out small.
+
+======================================================================
+FOLDER LAYOUT
+======================================================================
+  City Traffic DDD/
+    STEPS.txt          this file
+    scripts/           one numbered script per step
+    data/              station classifications, DDD panel
+    results/           tables, logs, written interpretation
+    graphs/            figures
+
+======================================================================
+STEP 1 - COPY NOTHING, POINT TO THE EXISTING PANEL
+======================================================================
+- Read ../City Traffic DiD/data/panel_station_month.csv.gz and the
+  station files in ../City Traffic DiD/data/raw/.
+- Use the same sample rules as the DiD: measure = car_group,
+  coverage >= 70%, outliers dropped.
+- Output: nothing yet. Just confirm the row and station counts match
+  the DiD (76,654 station-months, 669 stations).
+
+======================================================================
+STEP 2 - CLASSIFY EVERY STATION'S ROAD TYPE
+======================================================================
+Script: scripts/01_classify_roads.py
+- For each station, collect: ID, country, metro, latitude, longitude,
+  road name/number, distance to the metro centre (column "km").
+- Look up the road at each station's coordinates in OpenStreetMap
+  (the "highway" tag: motorway, trunk, primary, secondary, tertiary,
+  residential) and check whether the point lies inside a built-up
+  urban area.
+- Assign one of: urban arterial, urban collector, local urban, urban
+  motorway, intercity motorway, rural road, ambiguous.
+  Rule of thumb:
+    motorway tag + outside built-up area  -> intercity motorway
+    motorway tag + inside built-up area   -> urban motorway
+    primary/secondary + inside            -> urban arterial
+    tertiary + inside                     -> urban collector
+    residential/unclassified + inside     -> local urban
+    non-motorway + outside                -> rural road
+    tags disagree with national metadata  -> ambiguous
+- Write down the rule BEFORE looking at any traffic results.
+- Never guess a class. If OSM and the road authority disagree, mark it
+  ambiguous.
+- Output: data/station_road_class.csv (one row per station, with the
+  OSM tag and the reason for each class).
+
+======================================================================
+STEP 3 - AUDIT: IS THERE ENOUGH DATA?  (stop here if not)
+======================================================================
+Script: scripts/02_audit.py
+- Count stations, station-months and metros per country x road class,
+  before and after May 2023.
+- Check vehicle definitions per country (cars only, or cars + vans +
+  motorcycles) and note them.
+- Go/no-go rule: continue only if Germany AND at least 2 control
+  countries each have roughly 10+ stations in BOTH the urban
+  non-motorway group and the intercity motorway group, with data on
+  both sides of May 2023.
+- If the urban group is too small: widen it (count urban motorways or
+  stations within ~10 km of the centre as urban) and label that the
+  main specification, before estimating anything.
+- Output: results/audit_road_classes.csv, results/data_dictionary.txt
+
+======================================================================
+STEP 4 - BUILD THE DDD PANEL
+======================================================================
+Script: scripts/03_build_panel.py
+- Keep urban non-motorway (Urban = 1) and intercity motorway
+  (Urban = 0) stations for the main sample. Keep the other classes in
+  the file for robustness checks.
+- Add: Germany, Post (May 2023 onward), Urban, NineEuro (Jun-Aug 2022)
+  and DDD = Germany x Urban x Post.
+- Tankrabatt is exactly the same months as NineEuro, so use one
+  combined "2022 policy period" dummy. Its two effects cannot be
+  separated.
+- Output: data/panel_ddd.csv.gz
+
+======================================================================
+STEP 5 - DESCRIPTIVE FIGURES (before any regression)
+======================================================================
+Script: scripts/04_descriptives.py
+- German urban vs German motorway traffic, each month as % of the
+  same month in 2019.
+- The same for the control countries combined.
+- The key figure: Germany's urban-minus-motorway gap vs the controls'
+  gap, over time.
+- Map of stations colored by road class.
+- Descriptive statistics table.
+- Label every figure "descriptive, not causal".
+- Output: graphs/fig1-fig4, results/descriptives.csv
+
+======================================================================
+STEP 6 - BASELINE DDD REGRESSION
+======================================================================
+Script: scripts/05_estimate.py
+  ln(cars) = station FE + month-year FE
+           + b1 Germany x Post + b2 Urban x Post + b3 Germany x Urban x Post
+           + controls (fuel, weather, holidays)
+- b3 is the effect of interest.
+- Output: results/baseline_ddd.csv
+
+======================================================================
+STEP 7 - PREFERRED DDD REGRESSION
+======================================================================
+Same script.
+  ln(cars) = station FE + country x month FE + road type x month FE
+           + b Germany x Urban x Post
+           + Germany x Urban x 2022-policy-period
+           + local weather and holiday controls
+- Country x month FE absorb national fuel prices, unemployment,
+  national holidays and the economy, so those controls drop out.
+  List every dropped variable in the log.
+- School holidays and road closures are not available on a common
+  basis. Say so; do not invent them.
+- Output: results/preferred_ddd.csv, results/estimation_log.txt
+
+======================================================================
+STEP 8 - EVENT STUDY
+======================================================================
+Script: scripts/06_event_study.py
+- Replace Germany x Urban x Post with Germany x Urban x (one dummy per
+  month), April 2023 omitted. Repeat with quarters built so no bin
+  mixes months before and after May 2023.
+- Plot: coefficients, 95% CIs, zero line, May 2023 line, shaded 2022
+  policy period.
+- Joint test of the pre-period coefficients. Look for a trend or a
+  dip just before May 2023 (anticipation).
+- Insignificant pre-trends do not prove parallel trends. Say so.
+- Output: results/event_study_*.csv, graphs/fig5_event_study.png
+
+======================================================================
+STEP 9 - INFERENCE
+======================================================================
+Same script as Step 7.
+- Report for every regression: station-, metro- and country-clustered
+  SEs, sample size and number of clusters.
+- Country placebo test: pretend each control country is treated and
+  re-estimate. Germany's rank among them gives the p-value
+  (smallest possible = 1 / number of informative countries).
+- Treat station clustering as a diagnostic only.
+- Output: results/inference.csv, results/country_placebos.csv
+
+======================================================================
+STEP 10 - ROBUSTNESS
+======================================================================
+Script: scripts/07_robustness.py
+Run all of these and report every result, whatever the sign:
+  1. 2015-2025          2. without 2020-2022     3. 2022-2025
+  4. balanced panel     5. with / without controls
+  6. same sample with / without unemployment
+  7-9. other urban and motorway definitions, urban motorways as
+       their own category
+  10. leave one country out   11. leave one metro out
+  12. fake start dates before May 2023
+  13. equal weight per country vs per station
+  14. other reference periods
+  15. Rambachan-Roth sensitivity, if the event study allows it
+- Optional if the data allow: weekday vs weekend, trucks as a negative
+  control (trucks should show no effect).
+- Output: results/robustness.csv, graphs/fig6_specifications.png
+
+======================================================================
+STEP 11 - COMPARE WITH THE ORIGINAL DiD
+======================================================================
+Script: scripts/08_compare_did.py
+- Original DiD: -1.61%, metro-clustered p = 0.154, placebo p = 0.667.
+- Questions to answer: Are pre-trends flatter? Are estimates more
+  stable across specifications? Does it stop flipping sign? Is the
+  placebo ranking better?
+- Remember the DDD answers a different question (urban vs motorway),
+  so the two numbers are not directly comparable.
+- Output: results/compare_did_ddd.csv
+
+======================================================================
+STEP 12 - WRITE UP
+======================================================================
+- results/interpretation.txt: main estimate as a %, CI, p-values
+  under each method, minimum detectable effect, and a plain statement
+  of what it does and does not show.
+- Add 1-2 slides to the presentation: the gap figure (Step 5) and the
+  event study (Step 8).
+
+======================================================================
+NOTE
+======================================================================
+The pasted specification this plan follows was cut off partway through
+section 11 ("Recognize that the original DiD and D..."). Anything after
+that point is not reflected here.

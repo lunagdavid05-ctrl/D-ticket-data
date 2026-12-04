@@ -1,0 +1,50 @@
+LIGHT-VEHICLE TRAFFIC CHANGE AROUND THE DEUTSCHLANDTICKET, BY CITY
+After (May 2023-Apr 2024) vs before (May 2022-Apr 2023); each station vs itself, same calendar month.
+Descriptive, no controls. Script: scripts/13_city_change_table.py
+
+City          Country       Stations    Change  Excl. Jun-Aug
+-------------------------------------------------------------
+GERMAN CITIES
+Karlsruhe     Germany              5     -3.5%          -5.6%
+Hanover       Germany             12     -0.6%          -1.0%
+Dortmund      Germany             12     +0.0%          +0.4%
+Leipzig       Germany             17     +0.7%          -0.3%
+Dusseldorf    Germany             21     +1.4%          +0.7%
+Hamburg       Germany              6     +1.4%          -0.4%
+Essen         Germany             12     +1.6%          +1.2%
+Dresden       Germany             12     +1.8%          +1.3%
+Bremen        Germany              7     +1.9%          +0.5%
+Munich        Germany             18     +2.0%          +1.5%
+Cologne       Germany             21     +2.5%          +1.7%
+Stuttgart     Germany             11     +2.7%          +2.6%
+Berlin        Germany             16     +2.9%          +1.5%
+Mannheim      Germany             18     +4.1%          +3.3%
+Nuremberg     Germany             21     +4.8%          +4.5%
+Frankfurt     Germany             15     +7.0%          +7.5%
+  Average (each city equal)              +1.9%          +1.2%
+
+CONTROL CITIES
+Leeds         England             18     -6.6%          -5.9%
+Bristol       England             15     +0.2%          -0.3%
+Oslo          Norway             130     +0.2%          -0.3%
+Helsinki      Finland             50     +0.8%          +0.3%
+Vienna        Austria             59     +0.9%          +0.4%
+Southampton   England              9     +1.1%          +1.4%
+Liverpool     England              9     +1.7%          +2.0%
+Newcastle     England             19     +1.7%          +0.8%
+Basel         Switzerland         29     +1.8%          +1.1%
+London        England             15     +2.6%          +2.1%
+Birmingham    England             10     +3.2%          +3.3%
+Leicester     England             19     +3.6%          +3.3%
+Sheffield     England             17     +4.0%          +3.0%
+Manchester    England             20     +4.7%          +3.9%
+  Average (each city equal)              +1.4%          +1.1%
+
+-------------------------------------------------------------
+Germany minus controls                   +0.5           +0.2   (percentage points)
+
+Notes:
+- 'Excl. Jun-Aug' drops June-August in both years. In 2022 those were the 9-euro ticket and fuel tax
+  cut months in Germany, which make German traffic in the 'before' year unusually low.
+- Vienna and Basel are city-street counters; the other cities are mostly motorways and main roads.
+- The regression estimate (with controls and all years) is -1.6%, p = 0.154.

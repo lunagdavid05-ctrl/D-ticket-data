@@ -1,0 +1,170 @@
+SYNTHETIC DiD: DID THE DEUTSCHLANDTICKET REDUCE CAR TRAFFIC IN GERMANY?
+Written: 2026-12-02. All numbers come from results/*.csv, produced by scripts/00-04.
+
+======================================================================
+SHORT ANSWER
+======================================================================
+No detectable effect. Synthetic DiD estimates that German light-vehicle
+traffic was 0.6% lower than synthetic Germany after the ticket. Germany
+ranks 3rd of 6 countries in the placebo test (one-sided p = 0.50).
+Synthetic control (+0.1%) and plain DiD (-0.4%) agree. Every
+robustness check lies between -3.7% and +2.3%, and none has a placebo
+p-value below 0.33.
+
+======================================================================
+IMPORTANT: WHAT THE OUTCOME IS (AND IS NOT)
+======================================================================
+The specification asked for car vehicle-km. No country publishes
+monthly or quarterly car vehicle-km except Great Britain, so the
+outcome is each country's own national light-vehicle traffic data:
+
+  Country   Source                                     Measure
+  DE        BASt counters (230 stations)               traffic volume
+  AT        Vienna city counters (59)                  traffic volume, city only
+  CH        Basel city counters (29)                   traffic volume, city only
+  FI        Fintraffic counters (51)                   traffic volume
+  NO        Statens vegvesen counters (132)            traffic volume
+  GB        DfT TRA2504b, cars+taxis+vans              vehicle-km (official)
+
+So, except for GB, this measures traffic at counting points, not total
+distance driven. It is a different method on largely the same data
+as the original DiD, not an independent data source.
+
+Countries tried and dropped (reasons in results/data_sources.csv and
+below):
+  Ireland      TII public counter files stop in early 2021 (later
+               dates return "Access Denied").
+  Portugal     IMT website blocks automated downloads.
+  Italy        Only 300-page PDF reports made of charts; no table.
+  France       Monthly ministry report link returns 404.
+  Spain, Denmark, Sweden, Netherlands
+               No public monthly national series found (NL needs an
+               NDW account).
+
+======================================================================
+DESIGN
+======================================================================
+- Quarterly, 2016 Q1-2025 Q4 (balanced; Vienna data start in 2016).
+- Outcome: ln(light-vehicle traffic) minus that country's own
+  2015-2019 average for the same quarter (removes seasonality using
+  only pre-treatment data).
+- Pre-period 2016 Q1-2023 Q1 (29 quarters). 2023 Q2 dropped (ticket
+  started 1 May, so only 2 of 3 months treated). Post-period
+  2023 Q3-2025 Q4 (10 quarters).
+- Estimator: synthetic DiD (Arkhangelsky et al. 2021), a Python port of
+  the authors' R package. It reproduces the paper's California
+  Proposition 99 results exactly (SDID -15.60, SC -19.62, DiD -27.35;
+  results/validation_california.csv).
+- Inference: country placebo test (each donor treated in turn).
+  With 6 countries, the smallest possible one-sided p-value is
+  1/6 = 0.17.
+
+======================================================================
+MAIN RESULTS  (results/main_results.csv)
+======================================================================
+  Estimator           Effect   Placebo p (1-sided)   Rank of DE   Pre-fit RMSPE
+  Synthetic DiD       -0.6%           0.50              3 of 6         0.026
+  Synthetic control   +0.1%           0.50              3 of 6         0.024
+  Plain DiD           -0.4%           0.67              4 of 6         0.026
+
+Placebo effects (SDID), lowest first:
+  AT -1.3%, FI -1.2%, DE -0.6%, NO +1.0%, CH +3.4%, GB +3.8%
+Germany sits in the middle of the distribution.
+
+Approximate 95% interval (placebo standard error, only 5 placebos):
+  SDID -4.7% to +3.6%. Treat this as rough.
+
+Effect by year (SDID gap path):  2023 H2 -1.0%,  2024 +0.2%,  2025 -1.2%
+There is no growing effect over time.
+
+Weights (results/weights.csv):
+- SDID spreads weight almost evenly over the 5 donors (0.19-0.21 each).
+- Synthetic control puts 47% on Basel, 29% on Finland and 24% on
+  Vienna, and none on Britain or Norway.
+- SDID's time weights fall on 2016 Q1 (0.30), 2020 Q1 (0.39),
+  2022 Q1 (0.13) and 2023 Q1 (0.19). 2020 Q1 includes the first COVID
+  lockdown weeks, which is a weakness; dropping 2020-2022 gives a
+  similar answer (-0.8%).
+
+======================================================================
+ROBUSTNESS  (results/robustness.csv, graphs/fig5_robustness.png)
+======================================================================
+  Specification                              Effect   Placebo p
+  Main (SDID)                                -0.6%      0.50
+  2023 Q2 counted as treated                 -0.5%      0.50
+  Drop 2020-2022                             -0.8%      0.33
+  Drop 2022 Q2-Q3 (9-euro, Tankrabatt)       -0.6%      0.50
+  Pre-period 2016-2019 only                  -2.1%      0.67
+  Not seasonally adjusted                    -1.9%      0.33
+  Without city-only donors (AT, CH)          -3.7%      0.75
+  Post = 2024-2025 only                      -0.7%      0.50
+  Leave out AT / CH / FI / GB / NO   -0.2% / +0.9% / -1.4% / +2.3% / -0.6%
+
+Fake start dates before COVID (2018 Q1, 2018 Q3, 2019 Q1):
+  +0.1%, +0.3%, +0.7%. The method finds no effect when there is none,
+  which supports the design.
+
+The most negative estimate (-3.7%, without Vienna and Basel) uses only
+3 donors and has a placebo p of 0.75: the other countries show
+similar "effects" in that setup.
+
+======================================================================
+PRE-TREATMENT FIT AND PRE-EXISTING TRENDS
+======================================================================
+- 2016-2019: Germany tracks synthetic Germany closely (gaps within
+  about +/-2.5%; graphs/fig2, fig3).
+- 2020-2022: Germany fell up to about 7% BELOW synthetic Germany
+  (possibly longer COVID restrictions in winter 2020/21 and the 2022
+  energy crisis; not tested here), then closed the gap by early 2023.
+- After May 2023 the gap stays close to zero. There is no break at the
+  ticket's introduction.
+- Germany's relative dip in 2020-22 happened before the ticket and is
+  not attributed to it.
+
+======================================================================
+COMPARISON WITH THE ORIGINAL COUNTER DiD
+======================================================================
+  Method                      Effect    Main p-value
+  Original DiD (station FE)   -1.6%     metro-clustered 0.154; placebo 0.667
+  Synthetic DiD (this)        -0.6%     placebo 0.50
+  Synthetic control           +0.1%     placebo 0.50
+
+Did synthetic DiD help?
+- Pre-trend comparability: better. The weighted comparison matches
+  Germany closely in 2016-2019, and the fake-date tests are near zero.
+- Sensitivity to country shocks: still present. Leaving out one donor
+  moves the estimate from -1.4% to +2.3%.
+- Stability: somewhat better. Main estimators range from -0.6% to
+  +0.1%, against -1.6% to +2.1% in the original DiD models.
+- Credible counterfactual: limited by the donor pool. Two of the five
+  donors are single cities, and the comparison is still 1 treated
+  country against 5.
+- Causal identification: the conclusion is the same. There is no
+  detectable reduction in car traffic. Effects larger than about 4-5%
+  look unlikely, but small effects of 1-2% can neither be confirmed
+  nor ruled out.
+
+======================================================================
+WHAT THIS DOES AND DOES NOT SHOW
+======================================================================
+- Shows: traffic at German counting stations did not fall relative to
+  a weighted mix of comparable countries after May 2023.
+- Does not show: total distance driven in Germany. For that, annual
+  car vehicle-km (Eurostat, KBA) is the right measure, but Germany's
+  2024 figure was not yet in Eurostat when checked (see STEPS.txt).
+- Does not show: the effect on city-centre driving specifically.
+  German counters are mostly on motorways and federal roads.
+
+======================================================================
+FILES
+======================================================================
+scripts/00_validate_sdid.py        checks the estimator against published results
+scripts/01a_download_ireland_tii.sh  Irish download (data unusable after 2021)
+scripts/02_build_panel.py          builds data/panel_quarterly.csv
+scripts/03_estimate.py             all estimates, placebos, robustness
+scripts/04_figures.py              graphs/fig1-fig5
+scripts/sdid.py                    the estimator
+Raw downloads: data/raw/ (gb_dft, ie_tii, validation; ch_astra holds one
+Swiss national bulletin that was checked and not used: all motor vehicles, 2021 onward only)
+Re-run: python scripts/00_validate_sdid.py, then 02, 03, 04
+(needs pandas, numpy, matplotlib, odfpy, openpyxl).

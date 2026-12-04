@@ -1,0 +1,197 @@
+WHY THE DEUTSCHLANDTICKET RESULTS ARE STATISTICALLY INSIGNIFICANT
+Project: Deutschlandticket and passenger-car traffic (city-level DiD)
+Written: 2026-12-01
+Source files: results/results_summary.txt, results/main_results.csv,
+results/preferred_coefficients.csv, results/car_km/interpretation_car_km.md
+
+======================================================================
+QUESTION
+======================================================================
+Why is the headline treatment effect statistically insignificant?
+
+======================================================================
+WHAT WAS REVIEWED
+======================================================================
+- The analysis plan (ANALYSIS_PLAN.md)
+- The results summary (main regressions, other inference methods,
+  country placebo test, pre-trend tests, event studies)
+- The preferred model's coefficients
+- The separate regression on country-level car-kilometre data
+
+No code was changed and no models were re-run. This is a diagnosis of
+the existing results.
+
+======================================================================
+SHORT ANSWER
+======================================================================
+This is not a coding error. The estimated effect is small (about
+-1.6%), and the design cannot tell an effect that size apart from the
+normal differences between countries. Treatment varies only at the
+country level: 1 treated country (Germany) and 5 control countries.
+That limits statistical power far more than the 76,654 observations
+suggest.
+
+======================================================================
+1. THE ESTIMATED EFFECT IS SMALL
+======================================================================
+Headline (Model A, spec 2): beta = -0.0163, effect = -1.61%
+  Metro-clustered SE 0.0111, two-sided p = 0.154
+  95% CI: -3.83% to +0.65%
+
+Raw change from 2019 to 2024, same stations, no controls:
+  Germany:                       -3.87%
+  Average of 5 control countries: -3.70%
+
+Germany's raw change is almost the same as the controls' before any
+regression is run, so there is little effect to find.
+
+======================================================================
+2. EFFECTIVELY 6 OBSERVATIONS, NOT 76,654
+======================================================================
+The policy switches on for a whole country at once. Stations within a
+country share the same shocks (economy, fuel prices, the 9-euro
+ticket, remote work), so they are not independent evidence about the
+policy. The real comparison is Germany against 5 other countries.
+
+Country placebo test (each control country treated as if it got the
+policy, Model A, spec 2):
+  Austria       -5.0%
+  Switzerland   -4.2%
+  Finland       -3.3%
+  GERMANY       -1.6%   <- the actual estimate
+  Norway        +1.5%
+  Britain       +7.5%
+
+- Germany's estimate falls in the middle of the placebo estimates.
+  One-sided placebo p-value = 0.667.
+- With 6 countries, the smallest possible one-sided p-value is
+  1/6 = 0.167. This test can never give p < 0.05, whatever the true
+  effect.
+- Minimum detectable reduction (one-sided 5%, 80% power) from the
+  placebo test: about 14.6%, roughly 9 times the estimated effect.
+
+======================================================================
+3. UNDERPOWERED EVEN WITH THE MORE GENEROUS STANDARD ERRORS
+======================================================================
+With errors clustered by metro area (30 clusters), the minimum
+detectable reduction is 2.8%, still larger than the 1.6% estimate.
+Metro clustering probably also overstates precision, because it
+treats cities in the same country as independent even though they
+share country-wide shocks.
+
+======================================================================
+4. THE ESTIMATE IS NOT STABLE ACROSS SPECIFICATIONS
+======================================================================
+  Model / spec                    Effect    Two-sided p (metro)
+  A, spec 2 (2015-2025)           -1.6%     0.154
+  A, spec 3 (+ unemployment)      +0.8%     0.237
+  B, spec 2 (drops 2020-2022)     -2.1%     0.038
+  C, spec 2 (2022-2025)           +2.1%     0.008  (wrong direction)
+
+- The sign depends on the baseline period. In Model C, Germany's
+  pre-period (2022 to April 2023) is already 2-6% below the controls
+  in the quarterly event study. That period includes the 9-euro
+  ticket, the fuel discount (Tankrabatt) and the energy crisis.
+  Compared with that low baseline, the months after May 2023 look like
+  a rebound.
+- Spec 3 changes the sample. England has no unemployment data after
+  September 2020, so those observations drop out, and that alone flips
+  the sign in Model A.
+- Model B is the only one with p < 0.05, and only with metro
+  clustering. Its country placebo p-value is 0.50.
+
+======================================================================
+5. PRE-TRENDS HIDE ANY BREAK AT THE POLICY DATE
+======================================================================
+In the yearly event study (Model A), Germany's gap with the controls
+falls from about +5% in 2014-15 to about 0% before the ticket. The
+linear pre-trend is about -0.7% per year (p = 0.11). After the ticket
+the gap stays roughly flat (+0.8%, +1.2%, 0.0%). There is no clear
+break in May 2023; the decline started earlier.
+
+======================================================================
+6. THE OUTCOME DILUTES ANY EFFECT
+======================================================================
+- Most counters are on motorways and major roads near metro areas,
+  where through traffic and commercial vans make up a large share.
+- The German measure (PLZ) includes light vans and motorcycles, not
+  only cars.
+- The ticket most likely changes urban commuting trips, and many
+  buyers were already transit users. Any change in car traffic at
+  these counters would therefore be small.
+
+======================================================================
+7. THE COUNTRY-LEVEL CAR-KM CHECK DOES NOT HELP
+======================================================================
+The car-km data add more countries (17 controls), but with yearly
+country data the estimates are imprecise:
+- Passenger-km: -7.4%. Placebo interval -35% to +32%. Placebo p = 0.39.
+- Vehicle-km: -11.7%. Germany ranks lowest of 16 countries
+  (p = 0.0625, the smallest possible), but much of Germany's gap
+  appeared before the ticket.
+
+======================================================================
+HOW TO PRESENT THE FINDING
+======================================================================
+Present it as an informative null result with bounds:
+- Under metro clustering, reductions larger than about 3.8% can be
+  ruled out.
+- Under country-level (placebo) inference, effects of about +/-15%
+  cannot be ruled out.
+- Conclusion: the ticket did not produce a large drop in car traffic
+  on these roads, and this design cannot detect an effect of the size
+  people expected (a few percent).
+
+======================================================================
+NEXT STEPS THAT WOULD ADD POWER
+======================================================================
+1. Use variation within Germany (recommended). Compare German cities
+   by treatment intensity: how big a price cut the ticket was relative
+   to each city's previous monthly transit pass, or how good each
+   city's transit access is. That gives many treated units with
+   different intensities instead of one treated country. It needs
+   pre-2023 monthly pass prices for each metro area.
+2. Synthetic control or synthetic DiD for the cross-country
+   comparison.
+3. Conley-Taber inference, which is designed for few treated groups,
+   instead of further changes to the clustering.
+
+======================================================================
+ADDED FIGURE: GERMAN RAIL RIDERSHIP VS CAR TRAFFIC, 2015-2025
+======================================================================
+Figure: graphs/rail/fig1_rail_vs_car.png
+Script: scripts/08_plot_rail_vs_car.py
+Data:   data/rail/eurostat_rail_pa_quartal_DE.csv (rail, downloaded)
+        results/rail_vs_car_index.csv (the plotted values)
+
+How it was built
+- Rail: Eurostat table rail_pa_quartal, Germany, quarterly passengers
+  and passenger-km. It covers the large rail operators (long-distance
+  and regional rail) but not U-Bahn, tram or bus, where many
+  Deutschlandticket trips happen.
+- Car traffic: the project's German counter stations, with the same
+  sample rules as the main regressions (230 stations). The level for
+  each month comes from a station + month fixed-effect model, so
+  changes in which stations report do not move the series. Data end in
+  2025 Q4.
+- Each quarter is shown as % of the same quarter in 2019. This removes
+  seasonality and puts both series on one axis.
+
+What it shows (% of the same quarter in 2019)
+                     2022 Q1   2023 Q1   2024 avg   2025 avg
+  Rail passengers       65        83        99        100
+  Rail passenger-km     67        91       110        112
+  Car traffic           87        94        96         97
+
+- Rail jumped during the 9-euro ticket (Q3 2022: passenger-km 115),
+  fell back once it ended, then rose again after the Deutschlandticket.
+  By 2024-25, rail passenger-km is about 10-17% above 2019.
+- Car traffic barely reacts at either ticket. It recovers slowly and
+  smoothly from COVID and stays about 3-5% below 2019 through 2025.
+- Much of the rail increase after May 2023 is also a recovery from
+  COVID, so the figure is descriptive, not causal.
+- Presentation point: rail ridership clearly responded, but car
+  traffic did not drop at the same time. This matches the regression
+  results, which show no detectable drop in car traffic. Many new rail
+  trips likely came from existing transit users, new trips, or longer
+  trips, rather than from drivers switching away from their cars.

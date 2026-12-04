@@ -1,0 +1,1132 @@
+code,min_coverage,name,lat,lon,already_in_project,selected
+2063,1.0,Blankenfelde,52.6250582,13.3854255,False,True
+3407,1.0,Hoiersdorf,52.1248093,10.9416175,False,True
+3836,1.0,Bornstedt/Irxleben,52.1785489,11.4724494,False,True
+3876,1.0,Oschersleben,52.0160489,11.2993211,False,True
+4302,1.0,Weimar,50.9432456,11.3038841,False,True
+4464,1.0,Neidhartshausen,50.6762229,10.1227446,False,True
+5014,1.0,Neuss-Erfttal-West,51.1727878,6.7201898,False,True
+5602,1.0,Neuss-West,51.178556,6.6785246,False,True
+6403,1.0,Weilburg,50.4828148,8.2902415,False,True
+6664,1.0,Kirberg,50.3014986,8.1636305,False,True
+6859,1.0,Hanau,50.0611077,8.8553219,False,True
+7120,1.0,Landstuhl,49.4240491,7.6111322,False,True
+8010,1.0,Eppelheim,49.4053057,8.63697,False,True
+8520,1.0,Karlsruhe 2,49.0192694,8.5015303,False,True
+9121,1.0,Schneizlreuth-Baumgarten,47.6926176,12.8498164,False,True
+0102,1.0,Kahlenberg,49.2728264,7.1536447,False,False
+0104,1.0,Homburg,49.352789,7.3221865,False,False
+0132,1.0,Einöd,49.3013476,7.2816881,False,False
+0134,1.0,Limbach,49.307662,7.2608375,False,False
+0135,1.0,Bayrisch Kohlhof,49.3116943,7.2478859,False,False
+0139,1.0,Spiesen,49.3220414,7.1387103,False,False
+0141,1.0,Elversberg,49.3139846,7.0945012,False,False
+0145,1.0,Heusweiler,49.351764,6.9715826,False,False
+0148,1.0,Hülzweiler,49.336728,6.8037645,False,False
+0151,1.0,Steinrausch,49.342179,6.7470389,False,False
+0173,1.0,Bierfeld,49.6010013,6.9654246,False,False
+0175,1.0,Kastel,49.5705993,6.9738165,False,False
+0177,1.0,Hasborn,49.4764009,6.9783695,False,False
+0182,1.0,Holz,49.299779,6.9626556,False,False
+0194,1.0,Sötern,49.5928925,7.0548643,False,False
+0223,1.0,Eppelborn,49.412846,6.980962,False,False
+0243,1.0,SB-Neue Bremm,49.2050096,6.9577941,False,False
+0245,1.0,Jägersfreude,49.2714601,7.0015091,False,False
+0246,1.0,Camphausen,49.2960774,7.0322982,False,False
+0248,1.0,Altenwald,49.3176304,7.0770081,False,False
+0267,1.0,Rilchingen-Hanweiler,49.1166585,7.0680649,False,False
+0279,1.0,Bous,49.2789235,6.7905093,False,False
+0300,1.0,OU Besseringen,49.4817484,6.6192343,False,False
+0353,1.0,AS Eppelborn,49.4152523,6.981987,False,False
+0370,1.0,Unner,49.1923364,7.0267268,False,False
+0393,1.0,Nennig-Ost,49.5402785,6.3786831,False,False
+0394,1.0,Nennig-Zoll,49.5413344,6.3746658,False,False
+0404,1.0,Perl-Zoll 2,49.4706025,6.3723557,False,False
+0407,1.0,Dillingen-Mitte,49.3583983,6.6967446,False,False
+0523,1.0,Saarbrücken,49.2557779,6.9939139,False,False
+0544,1.0,Hühnerfeld,49.30883,7.0624545,False,False
+1102,1.0,Barsbüttel,53.5632762,10.1804653,False,False
+1104,1.0,Rumohr,54.2502285,10.0271572,False,False
+1109,1.0,Ellund,54.7758119,9.3441516,False,False
+1124,1.0,Oldenburg (Holstein),54.2998425,10.8820802,False,False
+1127,1.0,Gottrupel,54.7777991,9.3201035,False,False
+1132,1.0,Husum-Süd,54.4379393,9.0441816,False,False
+1140,1.0,Börnsen,53.4606686,10.2888289,False,False
+1144,1.0,Elsensee,53.7201846,9.9040507,False,False
+1150,1.0,Flensburg-Ost / Engelsby,54.8034116,9.4920079,False,False
+1151,1.0,Untersteenrade,54.0421658,10.6554362,False,False
+1160,1.0,Mustin,53.6933292,10.8850094,False,False
+1163,1.0,Besdorf,54.0658605,9.3357156,False,False
+1171,1.0,Hüsby,54.505693,9.5037844,False,False
+1172,1.0,Glinde (SH),53.5577616,10.2171741,False,False
+1182,1.0,Eckernförde (Barkelsby),54.4889173,9.8230261,False,False
+1184,1.0,Elmenhorst,53.5444942,10.5369946,False,False
+1188,1.0,Tönning / Klappbrücke,54.3192835,8.9557564,False,False
+1189,1.0,Schuby,54.5419418,9.4701366,False,False
+1190,1.0,Neritz,53.7766536,10.2737852,False,False
+1191,1.0,Krummenort,54.3489649,9.575372,False,False
+1192,1.0,Neustadt i.H.-Ost,54.1199516,10.8635361,False,False
+1194,1.0,Kiel-West,54.3111375,10.0752236,False,False
+1268,1.0,Hademarschen,54.0558215,9.3749114,False,False
+1601,1.0,Upahl,53.8226679,11.1586892,False,False
+1602,1.0,Goldenstädt,53.4361919,11.5058663,False,False
+1603,1.0,Hohewisch,53.4078001,11.5672318,False,False
+1604,1.0,Kavelstorf,53.9974829,12.2006938,False,False
+1605,1.0,Vietgest,53.7630034,12.3254104,False,False
+1607,1.0,Nadrensee,53.3173999,14.2838631,False,False
+1608,1.0,Satow,53.9801523,11.9186613,False,False
+1609,1.0,Tessin,54.0123058,12.5482025,False,False
+1610,1.0,Strasburg,53.5317409,13.7449159,False,False
+1611,1.0,Jarmen,53.9051396,13.3501465,False,False
+1612,1.0,Hagenow,53.4632878,11.3419272,False,False
+1614,1.0,Warnowtal,54.0197272,12.142445,False,False
+1615,1.0,Rostock-Nord,54.1177414,12.1677009,False,False
+1680,1.0,Ückeritz,53.9841525,14.0759387,False,False
+1681,1.0,Pudagla,53.9811764,14.0770212,False,False
+1682,1.0,Ziethen,53.8775604,13.691255,False,False
+1683,1.0,Relzow,53.883689,13.6965855,False,False
+1701,1.0,Selmsdorf,53.8837959,10.8367561,False,False
+1702,1.0,Schönberg,53.8793798,10.8676444,False,False
+1703,1.0,Teldau,53.3231874,10.8266107,False,False
+1705,1.0,Dömitz,53.1497627,11.2336911,False,False
+1706,1.0,Pampow,53.5564448,11.3361444,False,False
+1707,1.0,Niendorf,53.7919641,11.4306719,False,False
+1709,1.0,Brahlstorf,53.6974997,11.5644657,False,False
+1710,1.0,Hornstorf,53.8988397,11.5506566,False,False
+1711,1.0,Reinstorf,53.852873,11.6288341,False,False
+1712,1.0,Rom,53.447513,11.9770697,False,False
+1713,1.0,Klueß,53.7713666,12.2940218,False,False
+1714,1.0,Sarmstorf,53.8425084,12.2178836,False,False
+1716,1.0,Rövershagen,54.1628692,12.2354971,False,False
+1717,1.0,Hohenfelde,54.0768645,12.3149138,False,False
+1718,1.0,Perow,53.8491834,12.5327327,False,False
+1719,1.0,Woldegk,53.4668213,13.6249749,False,False
+1720,1.0,Waren,53.5247046,12.7532697,False,False
+1721,1.0,Vietzen,53.3147671,12.746422,False,False
+1722,1.0,Karnin,54.3018479,12.8184628,False,False
+1723,1.0,Ferdinandshof,53.7174058,13.8306366,False,False
+1724,1.0,Rosenow,53.6381985,13.0133702,False,False
+1725,1.0,Demmin,53.9031347,13.0833651,False,False
+1726,1.0,Poggendorf,54.0642484,13.1172105,False,False
+1727,1.0,Weisdin,53.3939036,13.0994418,False,False
+1729,1.0,Reinberg,54.1950334,13.2686772,False,False
+1730,1.0,Scharpitz,54.3386934,13.1489987,False,False
+1731,1.0,Kaiseritz,54.4054307,13.4767426,False,False
+1733,1.0,Hinrichshagen,53.4454176,13.4986797,False,False
+1735,1.0,Boldekow,53.7085604,13.5780648,False,False
+1736,1.0,Neu Kosenow,53.8129754,13.7318257,False,False
+1737,1.0,Bannemin,54.0641863,13.8439883,False,False
+1738,1.0,Usedom,53.88236,13.9386609,False,False
+1739,1.0,Zerrenthin,53.4891636,14.0970288,False,False
+1740,1.0,Sülsdorf,53.8886737,10.8843094,False,False
+1741,1.0,Bargeshagen,54.1107331,12.0019005,False,False
+1742,1.0,Reutershagen,54.0889855,12.0674741,False,False
+1743,1.0,Lütten Klein,54.1339417,12.063068,False,False
+1744,1.0,Stralsund,54.1693867,13.1761,False,False
+1745,1.0,Gelbensande,54.2024194,12.3137472,False,False
+1746,1.0,Bentwisch,54.1334604,12.2191402,False,False
+1747,1.0,Züssow,53.9971464,13.5916449,False,False
+1748,1.0,Lühmannsdorf,53.9983204,13.5958602,False,False
+1749,1.0,Gladrow,53.9989532,13.5922681,False,False
+1750,1.0,Karlsburg,53.9963686,13.5948543,False,False
+2002,1.0,Eichkamp,52.4932091,13.2657095,True,False
+2006,1.0,Friedenau (N),52.4778839,13.3241071,False,False
+2008,1.0,Reinickendorf (S),52.549167,13.3014881,False,False
+2010,1.0,Heiligensee 2,52.6227035,13.2484578,False,False
+2011,1.0,Buchholz,52.6188932,13.4379804,False,False
+2012,1.0,Neukölln,52.4586009,13.4581883,True,False
+2013,1.0,Schönefeld,52.4021724,13.5207069,False,False
+2014,1.0,Britz,52.4609057,13.4127274,False,False
+2061,1.0,Nikolassee,52.4187743,13.1810582,False,False
+2062,1.0,Staaken,52.5289376,13.1207886,False,False
+2064,1.0,Mahlsdorf,52.5035385,13.6268464,False,False
+2065,1.0,Malchow,52.5857966,13.4845445,True,False
+2066,1.0,Marienfelde,52.4037739,13.3545762,False,False
+2401,1.0,HB-Weserbrücke,53.0350715,8.8729941,False,False
+2402,1.0,HB-Panrepel,53.0496272,8.972685,False,False
+2403,1.0,HB-Schwarzer Weg,53.1310127,8.7603414,False,False
+2405,1.0,HB-Landesgrenze Huchting,53.047419,8.709927,False,False
+2406,1.0,HB-Neuenlander Str.,53.0525852,8.8050538,False,False
+2411,1.0,HB-Mahndorfer See,53.0275969,8.9482283,False,False
+3301,1.0,Bispingen,53.1494581,10.0305321,False,False
+3302,1.0,Bockel,53.1907183,9.2807337,False,False
+3305,1.0,Lauenau,52.2910757,9.3605272,False,False
+3306,1.0,Peine,52.3439431,10.2145602,False,False
+3308,1.0,Hildesheim,52.14701,9.9952612,False,False
+3311,1.0,Aurich,53.4550866,7.4997452,False,False
+3312,1.0,Friedeburg (W),53.4483364,7.8461767,False,False
+3313,1.0,Friedeburg (S),53.4477723,7.84827,False,False
+3315,1.0,Hasbruch,53.0571603,8.4880918,False,False
+3318,1.0,Stade,53.575389,9.511353,False,False
+3319,1.0,Glinde,53.4941943,9.0751414,False,False
+3320,1.0,Trelder Berg (S),53.3241161,9.810758,False,False
+3322,1.0,Grünhagen,53.157437,10.4502049,False,False
+3325,1.0,Langendamm,52.6058471,9.2580483,False,False
+3326,1.0,Papenburg,53.1282534,7.4295235,False,False
+3327,1.0,Lingen/Ems,52.4921926,7.2443089,False,False
+3329,1.0,Ostercappeln,52.335217,8.2017585,False,False
+3330,1.0,Ronnenberg,52.3096722,9.6552039,False,False
+3331,1.0,Hess. Oldendorf,52.1957819,9.1783963,False,False
+3332,1.0,Seelze,52.3973896,9.5513021,False,False
+3333,1.0,Banteln,52.0620013,9.7505194,False,False
+3335,1.0,Braunschweig-Rüningen,52.2174974,10.4960386,False,False
+3337,1.0,Buntenbock,51.7731366,10.3219827,False,False
+3340,1.0,Posthof,52.0077154,10.3747073,False,False
+3343,1.0,Stotel,53.435593,8.5814945,False,False
+3346,1.0,Georgsheil (N),53.4759467,7.323558,False,False
+3347,1.0,Trelder Berg (W),53.3253417,9.8099288,False,False
+3348,1.0,Georgsheil (W),53.4690662,7.311396,False,False
+3350,1.0,Riepe,53.3696515,7.3271853,False,False
+3351,1.0,Glüsingen,53.4102935,10.0289479,False,False
+3353,1.0,Altenbruch,53.8273587,8.7596702,False,False
+3354,1.0,Nordholz,53.7064615,8.663534,False,False
+3357,1.0,Gildehaus,52.3193897,7.0574965,False,False
+3358,1.0,Bunderneuland,53.1807933,7.2290302,False,False
+3359,1.0,Hebelermeer,52.7220757,7.0664778,False,False
+3360,1.0,Nordhorn,52.4053514,7.0374804,False,False
+3362,1.0,Cloppenburg,52.8105463,8.2286792,False,False
+3363,1.0,Sottrum,53.1187533,9.2737649,False,False
+3364,1.0,Hameln,52.1072474,9.4603717,False,False
+3365,1.0,Nörten-Hardenberg,51.636587,9.8879273,False,False
+3368,1.0,Filsum,53.258069,7.5885123,False,False
+3369,1.0,Lathen,52.8743672,7.2260039,False,False
+3370,1.0,Herzlake,52.7102046,7.6363333,False,False
+3371,1.0,Stapelfeld,52.8274967,8.0028059,False,False
+3372,1.0,Lünne,52.3647557,7.4243417,False,False
+3373,1.0,Badbergen,52.5894438,7.9536968,False,False
+3374,1.0,Twistringen,52.7816597,8.6189396,False,False
+3375,1.0,Sulingen,52.6926301,8.7788445,False,False
+3377,1.0,Sarstedt,52.2238348,9.8899925,False,False
+3378,1.0,Bockenem,52.0135107,10.1080903,False,False
+3379,1.0,Allersheim 2,51.8399082,9.4815641,False,False
+3380,1.0,Altendorf,53.269983,8.3531346,False,False
+3381,1.0,Wesertunnel,53.4374729,8.5086469,False,False
+3384,1.0,Haimar,52.3108986,10.0319111,False,False
+3385,1.0,Küsten,52.9800118,11.1064324,False,False
+3386,1.0,Bookholzberg,53.1105504,8.5310813,False,False
+3387,1.0,Freistatt,52.6128709,8.6279739,False,False
+3389,1.0,Bad Gandersheim,51.8641726,10.0764747,False,False
+3393,1.0,Heerstedt,53.476319,8.7099489,False,False
+3396,1.0,Groß Lafferde,52.2234347,10.2276199,False,False
+3399,1.0,Stederdorf,52.3613345,10.2487907,False,False
+3401,1.0,Lemke,52.6809848,9.1033115,False,False
+3402,1.0,Rütenbrock,52.8466392,7.0933788,False,False
+3404,1.0,Heede,52.9840495,7.2754804,False,False
+3405,1.0,Bückeburg,52.2596146,9.0021511,False,False
+3410,1.0,Amelinghausen,53.0978461,10.1465738,False,False
+3411,1.0,Wintermoor (Heber),53.1670599,9.8415136,False,False
+3412,1.0,Soltau,52.9962662,9.8210543,False,False
+3413,1.0,Bad Münder,52.1765256,9.4717085,False,False
+3415,1.0,Wagenhoff,52.5603824,10.5090022,False,False
+3417,1.0,Polle,51.8909335,9.4110968,False,False
+3423,1.0,Scheppau,52.3029576,10.7243673,False,False
+3426,1.0,Braunschweig-Ölper,52.2816866,10.515408,False,False
+3428,1.0,Braunschweig-Südwest,52.2360256,10.5184533,False,False
+3430,1.0,Göttingen,51.5170855,9.878662,False,False
+3432,1.0,Friedland,51.3982428,9.9754987,False,False
+3434,1.0,Kaltenweide,52.475136,9.7195882,False,False
+3436,1.0,Hannover-Kirchhorst,52.4305383,9.8942352,False,False
+3437,1.0,Isernhagen,52.4577855,9.8598193,False,False
+3438,1.0,Altwarmbüchen,52.4203236,9.8917577,False,False
+3440,1.0,Wülferode,52.3246695,9.8636412,False,False
+3441,1.0,Laatzen,52.3059287,9.830876,False,False
+3442,1.0,Winsen,53.3328514,10.2615934,False,False
+3444,1.0,Dibbersen,53.3791659,9.9660324,False,False
+3445,1.0,Osnabrück-Hellern,52.245648,8.0296723,False,False
+3447,1.0,Fledder,52.2637263,8.0991518,False,False
+3449,1.0,Haarentor,53.1466352,8.1928041,False,False
+3450,1.0,Wardenburg,52.9912205,8.1993614,False,False
+3451,1.0,Sande,53.4737772,8.0150586,False,False
+3452,1.0,Stuhr,53.0184666,8.6920068,False,False
+3453,1.0,Oldenburg-Etzhorn,53.1699515,8.2224591,False,False
+3454,1.0,Wietmarschen,52.4868581,7.2078618,False,False
+3455,1.0,Groß Ippener,52.9212278,8.4795253,False,False
+3484,1.0,Watenbüttel,52.3226451,10.4831019,False,False
+3485,1.0,Schwülper,52.3280863,10.4604584,False,False
+3486,1.0,Meerdorf,52.338262,10.3239052,False,False
+3489,1.0,Immensen,52.3738479,10.0508606,False,False
+3492,1.0,Groß-Munzel,52.3646532,9.4398902,False,False
+3494,1.0,Hattendorf,52.2435134,9.2851475,False,False
+3495,1.0,Rehren,52.2192006,9.1512223,False,False
+3496,1.0,Rinteln,52.2203123,9.0383715,False,False
+3498,1.0,Schüttorf,52.3264984,7.257438,False,False
+3499,1.0,Salzbergen,52.3388994,7.3256152,False,False
+3601,1.0,Lehnin,52.340674,12.7502194,False,False
+3602,1.0,Erkner,52.4254904,13.7869852,False,False
+3608,1.0,Fürstenwalde,52.3346549,14.0719262,False,False
+3611,1.0,Maulbeerwalde,53.1705299,12.3473856,False,False
+3616,1.0,Angermünde,52.9976374,13.9860538,False,False
+3617,1.0,Friedrichsthal,53.1552947,14.3253112,False,False
+3618,1.0,Lietzow,52.614743,12.830553,False,False
+3619,1.0,Nassenheide,52.8079451,13.2259437,False,False
+3620,1.0,Dollenchen,51.6118072,13.847692,False,False
+3622,1.0,Birkhahn,51.618312,14.3628986,False,False
+3625,1.0,Ahrensfelde,52.5833558,13.5886836,False,False
+3626,1.0,Falkenberg,52.7935177,13.9902706,False,False
+3630,1.0,Güldendorf,52.3170823,14.5279831,False,False
+3632,1.0,Vogelsdorf,52.4959547,13.7642035,False,False
+3634,1.0,Schlieben,51.7343294,13.4260012,False,False
+3635,1.0,Plessa,51.4699062,13.5711781,False,False
+3636,1.0,Fredersdorf,52.1815744,12.6226492,False,False
+3637,1.0,Werbig,51.9767514,13.1060077,True,False
+3638,1.0,Hohenwutzen,52.8210676,14.055929,False,False
+3639,1.0,Ganzer,52.873804,12.5845554,False,False
+3640,1.0,Groß Pankow,53.1370534,12.078302,False,False
+3650,1.0,Jeserig,52.4084381,12.6788031,False,False
+3653,1.0,Drebkau,51.6905481,14.2659435,False,False
+3654,1.0,Märkisch Buchholz,52.1552681,13.740613,False,False
+3655,1.0,Lenzen,53.0986889,11.5041256,False,False
+3668,1.0,Neurochlitz,53.2803954,14.4064328,False,False
+3669,1.0,Dallgow,52.5341156,13.0579863,False,False
+3672,1.0,Schwedt,53.0540594,14.289141,False,False
+3675,1.0,Simmersdorf,51.7081396,14.6098249,False,False
+3679,1.0,Heiligengrabe,53.1490303,12.3990532,False,False
+3680,1.0,Köpernitz,53.0609668,12.9376259,True,False
+3684,1.0,Forst,51.6667546,14.7512491,False,False
+3686,1.0,Schlagsdorf-Grenze,51.9030114,14.6879002,False,False
+3689,1.0,Beutersitz,51.5843725,13.357494,False,False
+3693,1.0,Müncheberg,52.5190484,14.1089211,False,False
+3701,1.0,Glindow,52.3875273,12.8510364,False,False
+3706,1.0,Tiefensee,52.6759882,13.8284309,False,False
+3707,1.0,Teerofen,53.1216448,14.1801538,False,False
+3708,1.0,Zerpenschleuse,52.8561363,13.5540959,False,False
+3709,1.0,Löwenberg,52.8930484,13.13204,False,False
+3710,1.0,Carzig,52.4601115,14.4540387,False,False
+3711,1.0,Turnow,51.8652225,14.3913377,False,False
+3712,1.0,Seddin,52.2713584,13.0007395,False,False
+3713,1.0,Wilhelmshorst,52.3472509,13.0456503,False,False
+3714,1.0,Biebersdorf,51.9879175,13.9860866,False,False
+3715,1.0,Zossen,52.1845807,13.4647414,False,False
+3716,1.0,Lossow 2,52.2741795,14.5635316,False,False
+3721,1.0,Steinsdorf,52.0258252,14.6769602,False,False
+3723,1.0,Manschnow 2,52.5727446,14.6110181,False,False
+3802,1.0,Aspenstedt,51.9243053,10.9601218,False,False
+3803,1.0,Wilhelmshöhe,51.8680923,10.9851521,False,False
+3805,1.0,Hohenthurm,51.5222579,12.0891314,False,False
+3807,1.0,Langenweddingen,52.0595064,11.5443741,False,False
+3808,1.0,Roßlau,51.8879406,12.3118005,False,False
+3809,1.0,Leipzig West,51.356286,12.188387,False,False
+3813,1.0,Walbeck,51.6822865,11.458078,False,False
+3814,1.0,Pratau,51.8601435,12.6521617,False,False
+3816,1.0,Wethau,51.1441575,11.8384522,False,False
+3818,1.0,Zerbst ( 1 ),52.017041,12.0107481,False,False
+3819,1.0,Gerwisch,52.1883676,11.7636636,False,False
+3820,1.0,Kakerbeck,52.6971775,11.2589034,False,False
+3821,1.0,OU Tangermünde,52.5665163,11.980821,False,False
+3822,1.0,Gardelegen,52.5091782,11.2975505,False,False
+3823,1.0,Wolfen,51.7329003,12.2298857,False,False
+3824,1.0,Bernburg ( 2 ),51.7976588,11.7971069,False,False
+3825,1.0,Eimersleben,52.2231032,11.2034453,False,False
+3827,1.0,Saurasen (Harzgerode),51.6218363,11.3798896,False,False
+3828,1.0,Halle,51.4418512,12.0483967,False,False
+3829,1.0,Stendal ( 1 ),52.7227232,11.7774622,False,False
+3830,1.0,Arendsee,52.891221,11.6855433,False,False
+3831,1.0,Bennstedt,51.4787303,11.7830601,False,False
+3833,1.0,Gröbers,51.4323439,12.1717886,False,False
+3842,1.0,Freyburg,51.1865049,11.7792685,False,False
+3843,1.0,Naumburg,51.1482158,11.7654046,False,False
+3844,1.0,Osterburg,52.8244778,11.7332777,False,False
+3845,1.0,Blankenburg,51.816937,10.9408179,False,False
+3846,1.0,Merseburg ( 1 ),51.358807,12.0240981,False,False
+3847,1.0,Wittenberg,51.8595722,12.7229915,False,False
+3849,1.0,Ballenstedt,51.7159186,11.1995132,False,False
+3850,1.0,Schmatzfeld,51.8815906,10.7701931,False,False
+3851,1.0,Profen,51.1207516,12.205592,False,False
+3852,1.0,Nessa,51.1571387,12.0259736,False,False
+3854,1.0,Emersleben,51.907783,11.0992682,False,False
+3855,1.0,Jerichow,52.4922748,12.0326141,False,False
+3857,1.0,Merseburg ( 3 ),51.3847299,11.980744,False,False
+3858,1.0,Merseburg ( 4 ),51.3416412,11.9903586,False,False
+3886,1.0,Salzwedel,52.8404567,11.2114555,False,False
+3887,1.0,Ahlum,52.6818377,11.0095645,False,False
+3888,1.0,Wust,52.5552642,12.1145658,False,False
+3889,1.0,Mieste,52.4897472,11.1970041,False,False
+3890,1.0,Wulkau,52.7604393,12.0609886,False,False
+3891,1.0,Ferropolis,51.7401705,12.4290323,False,False
+3892,1.0,Stemmern,51.9981383,11.584796,False,False
+3893,1.0,Genthin,52.3762426,12.1157674,False,False
+3895,1.0,Ovelgünne,52.1476795,11.268473,False,False
+3896,1.0,OU Radegast,51.6618974,12.0883187,False,False
+3897,1.0,Droßdorf,51.0122367,12.1232784,False,False
+3898,1.0,Kropstädt,51.931571,12.7099923,False,False
+3899,1.0,Göritz,51.9917349,12.4714602,False,False
+3900,1.0,Freyburg (2) WWA,51.2048601,11.7954688,False,False
+3902,1.0,Schkeuditzer Kreuz Süd,51.4127633,12.1895692,False,False
+3904,1.0,Günthersdorf,51.3342811,12.1784468,False,False
+3905,1.0,Bad Dürrenberg Süd,51.2818517,12.1239354,False,False
+3906,1.0,Rippachtal Süd,51.2237139,12.0459601,False,False
+3907,1.0,Schkeuditzer Kreuz Ost,51.4246212,12.2198034,False,False
+3908,1.0,Halle-Trotha/Teufelsgrund,51.5693914,11.960399,False,False
+3909,1.0,Osterweddingen,52.0575135,11.5971522,False,False
+3913,1.0,Rohnetal,51.4357162,11.4343961,False,False
+3914,1.0,Schönebeck,51.9947619,11.6639796,False,False
+3915,1.0,Reform,52.0266507,11.6433386,False,False
+3916,1.0,Sudenburg,52.0776312,11.5464775,False,False
+3917,1.0,Wanzleben,52.0956978,11.5312629,False,False
+3920,1.0,Königerode/Windmühle,51.5979828,11.230859,False,False
+3921,1.0,Rösa,51.6187677,12.5009609,False,False
+4101,1.0,Radefeld,51.4167824,12.2783326,False,False
+4102,1.0,Ammelshain,51.2648106,12.6931489,False,False
+4105,1.0,Rothschönberg,51.0593065,13.4811553,False,False
+4107,1.0,Hohenstein,50.8155873,12.6632567,False,False
+4108,1.0,Leukersdorf,50.7720928,12.8164804,False,False
+4109,1.0,Heinersgrün,50.3968816,12.0035294,False,False
+4112,1.0,Ludwigsdorf (GÜG),51.1822101,15.0049093,False,False
+4113,1.0,Hirschfeld,50.6322419,12.4277137,False,False
+4114,1.0,Gospersgrün,50.5398999,12.2578083,False,False
+4117,1.0,Wachau,51.1704827,13.9080567,False,False
+4118,1.0,Gompitz,51.0463114,13.6078144,False,False
+4119,1.0,AD Dresden-Nord (N),51.1441402,13.7469056,False,False
+4120,1.0,AD Dresden-Nord (W),51.1251655,13.7476945,False,False
+4121,1.0,AD Dresden-Nord (O),51.141661,13.7597187,False,False
+4122,1.0,GÜG Breitenau-Schönwald,50.8048018,13.8809696,False,False
+4123,1.0,Nieder Seifersdorf,51.2077562,14.7888681,False,False
+4124,1.0,Niederrödern,51.247085,13.7265426,False,False
+4125,1.0,Sobrigau,50.9822311,13.7885598,False,False
+4126,1.0,Niederfrohna,50.8929899,12.7451789,False,False
+4150,1.0,Leipzig-Südwest,51.2604114,12.2533123,False,False
+4151,1.0,Knautnaundorf,51.2619779,12.2817603,False,False
+4152,1.0,Gaschwitz,51.2474842,12.3742846,False,False
+4153,1.0,Kleinstädteln,51.2476665,12.4115567,False,False
+4154,1.0,Liebertwolkwitz,51.2636498,12.4771269,False,False
+4158,1.0,Engelsdorf,51.3492818,12.504032,True,False
+4162,1.0,Breitenfeld,51.408877,12.3728234,False,False
+4201,1.0,Adorf,50.3521348,12.2296162,False,False
+4202,1.0,Marienberg,50.6148901,13.1621211,False,False
+4203,1.0,Rochlitz,51.0447862,12.7891108,False,False
+4205,1.0,Torgau,51.5449434,12.9482111,False,False
+4206,1.0,Döbeln,51.1394645,13.1008875,False,False
+4207,1.0,Meissen,51.1785924,13.4557814,False,False
+4208,1.0,Hoyerswerda,51.4235004,14.2113049,False,False
+4210,1.0,Mittelbacher Berg,50.7914763,12.7703881,False,False
+4213,1.0,Kubschütz,51.1622878,14.5114867,False,False
+4215,1.0,Freiberg,50.8916921,13.3307251,False,False
+4216,1.0,Aue,50.5716277,12.7197677,False,False
+4218,1.0,Possendorfer Berg,50.9645237,13.710927,False,False
+4219,1.0,Schönberg (GÜG),50.1852102,12.3104221,False,False
+4221,1.0,Reitzenhain (GÜG),50.5484022,13.2240186,False,False
+4223,1.0,Schmilka (GÜG),50.8888251,14.2333173,False,False
+4224,1.0,Hammerunterwiesenthal,50.4470876,13.0189088,False,False
+4225,1.0,Großbothen,51.1895788,12.7494461,False,False
+4227,1.0,Mülsen St. Jacob,50.7482043,12.5985874,False,False
+4228,1.0,Altenberg (GÜG),50.7359254,13.7565708,False,False
+4229,1.0,Gerichshain,51.3602167,12.5666586,False,False
+4230,1.0,Hainichen,50.9740241,13.0990373,False,False
+4231,1.0,Grumbach,51.031249,13.5516753,False,False
+4232,1.0,Lichtentanne,50.67275,12.3982535,False,False
+4267,1.0,Hundshübel (OU),50.5483568,12.5581265,False,False
+4294,1.0,Dippoldiswalde,50.8665193,13.6688571,False,False
+4296,1.0,Zöblitz,50.6532958,13.2384781,False,False
+4297,1.0,Königstein,50.9233051,14.0919357,False,False
+4301,1.0,Gotha,50.9014839,10.7257043,False,False
+4320,1.0,Bad Klosterlausnitz,50.9245084,11.8393041,False,False
+4323,1.0,Schleiz,50.549652,11.7935646,False,False
+4330,1.0,Rennsteig,50.6691079,10.6891018,False,False
+4331,1.0,Hochwald,50.6507781,10.6906406,False,False
+4333,1.0,Berg Bock,50.6372046,10.6790912,False,False
+4341,1.0,AK Erfurt/Nord,50.9015373,10.9456645,False,False
+4342,1.0,AK Erfurt/Süd,50.8923445,10.9700353,False,False
+4345,1.0,AD Suhl/Ost,50.6158427,10.6571399,False,False
+4346,1.0,AD Suhl/West,50.6091662,10.6377433,False,False
+4351,1.0,AK Erfurt/West,50.8924901,10.9442822,False,False
+4352,1.0,AK Erfurt/Ost,50.8976664,10.9694831,False,False
+4372,1.0,Röstebachtalbrücke,51.3986394,10.3848544,False,False
+4382,1.0,AD Suhl/Süd,50.6028023,10.644239,False,False
+4400,1.0,Sonneberg-Unterlind,50.3258086,11.1645686,False,False
+4402,1.0,Dingelstädt,51.3271185,10.3278461,False,False
+4407,1.0,Gräfentonna,51.0946991,10.7021671,False,False
+4408,1.0,OU Erfurt,50.9835744,11.0902474,False,False
+4410,1.0,Dachwig,51.0772827,10.8668279,False,False
+4412,1.0,Gamstädt,50.9474844,10.8771763,False,False
+4415,1.0,Ulla,50.9718065,11.2720127,False,False
+4416,1.0,Warza,50.9991779,10.6873317,False,False
+4417,1.0,Watzdorf,50.6930009,11.2335342,False,False
+4421,1.0,Neuheide,51.4111125,10.8093575,False,False
+4422,1.0,Rathsfeld,51.3935235,11.0760745,False,False
+4423,1.0,Backleben,51.1963865,11.2782299,False,False
+4425,1.0,Rannstedt,51.08267,11.537235,False,False
+4426,1.0,Kölleda,51.1952661,11.2376186,False,False
+4432,1.0,Katharinenberg,51.182866,10.2502605,False,False
+4433,1.0,Marksuhl,50.9166168,10.208672,False,False
+4434,1.0,Hohe Sonne,50.9316926,10.318837,False,False
+4442,1.0,Ferna,51.4520753,10.3151004,False,False
+4444,1.0,Arenshausen,51.3804975,9.9930204,False,False
+4454,1.0,Bachfeld,50.4098355,10.9740713,False,False
+4455,1.0,Steinheid,50.4763496,11.0866494,False,False
+4456,1.0,Neuhaus-Schierschnitz,50.3109445,11.243479,False,False
+4461,1.0,Dorndorf,50.8338873,10.0539417,False,False
+4462,1.0,Immelborn,50.7965641,10.2735496,False,False
+4463,1.0,Walldorf,50.6187684,10.3889392,False,False
+4465,1.0,Wutha-Farnroda,50.931459,10.3922782,False,False
+4472,1.0,Langenwolschendorf,50.6308437,11.9447109,False,False
+4473,1.0,Großebersdorf,50.7858057,11.9616417,False,False
+4474,1.0,Gardschütz,50.9455137,12.4244914,False,False
+4475,1.0,Neue Schänke,50.6644221,11.4911211,False,False
+4476,1.0,Wildetaube,50.7179237,12.1107636,False,False
+4702,1.0,Sprakensehl,52.7554959,10.4918093,False,False
+5001,1.0,Hünxe,51.6247846,6.7574745,False,False
+5002,1.0,Breitscheid,51.3884147,6.8190718,False,False
+5006,1.0,Bad Honnef/Linz,50.6745705,7.2963003,False,False
+5007,1.0,Langenfeld,51.0504254,6.9385666,False,False
+5008,1.0,Würselen,50.8027729,6.1285723,False,False
+5010,1.0,Hürth,50.8388043,6.7976514,False,False
+5013,1.0,Meckenheim-Merl,50.6378956,7.0554924,False,False
+5015,1.0,Bensbg.Frankenforst,50.9502327,7.1445768,False,False
+5016,1.0,Neuss-Holzheim,51.15151,6.6315108,False,False
+5017,1.0,Jülich-Mersch,50.9674465,6.3662293,False,False
+5018,1.0,Wankum,51.3893464,6.3093724,False,False
+5019,1.0,Rheinberg,51.5437771,6.5647015,False,False
+5021,1.0,AD Heumar (W),50.9193108,7.0419376,False,False
+5022,1.0,AK Moers (O),51.4362577,6.6091088,False,False
+5026,1.0,Oberhausen-Sterkrade,51.5389562,6.8645655,False,False
+5027,1.0,Lintorf,51.3387831,6.8475115,False,False
+5029,1.0,Bliesheim,50.7798862,6.8347547,False,False
+5030,1.0,Neuss-Augustinusviertel,51.1826101,6.7110391,False,False
+5033,1.0,Opladen II,51.0649318,6.9879124,False,False
+5034,1.0,Eckenhagen,50.9659506,7.6609613,False,False
+5036,1.0,Godorf,50.8385068,6.9663974,False,False
+5039,1.0,Ratingen,51.349399,6.8322469,False,False
+5040,1.0,Düsseldorf-Flehe,51.1711628,6.775258,False,False
+5042,1.0,MG-Wickrath,51.134836,6.4245433,False,False
+5044,1.0,W-Oberbarmen,51.3076214,7.2376113,False,False
+5045,1.0,W-Sonnborn,51.248011,7.0995483,False,False
+5046,1.0,Schwalmtal,51.2017949,6.2677232,False,False
+5047,1.0,Nettersheim,50.4928568,6.6707027,False,False
+5048,1.0,Köln-Nord,51.0082391,6.9116579,False,False
+5049,1.0,Rheinbr. Rodenkirchen,50.8941593,6.9842567,False,False
+5050,1.0,Hommersum,51.6739578,6.0547802,False,False
+5051,1.0,Hennef,50.7778476,7.2956868,False,False
+5052,1.0,Neuss-Büttgen,51.1915732,6.6583835,False,False
+5053,1.0,Köln-Klettenberg,50.92067,6.8601823,False,False
+5056,1.0,AD Bonn-Beuel (N),50.7692574,7.142406,False,False
+5058,1.0,AK BN-Siegburg (N),50.7808004,7.2424554,False,False
+5059,1.0,AK Kerpen (N),50.9077806,6.6876727,False,False
+5060,1.0,Euskirchen/Bliesheim,50.7595521,6.8174522,False,False
+5062,1.0,Duisburg Süd,51.3582575,6.7631643,False,False
+5065,1.0,AK Breitscheid (S),51.3467623,6.8630759,False,False
+5066,1.0,Langenberg,51.357619,7.0498789,False,False
+5068,1.0,Engelskirchen,50.971071,7.3707402,False,False
+5069,1.0,Walsum,51.5443715,6.7391532,False,False
+5070,1.0,Oberhausen-Holten,51.5238899,6.8149565,False,False
+5071,1.0,Elten,51.8851026,6.1795176,False,False
+5072,1.0,AC-Vetschau,50.8142959,6.0293295,False,False
+5073,1.0,Straelen (Niederdorf),51.3843048,6.2590026,False,False
+5074,1.0,AC-Lichtenbusch,50.7196665,6.123376,False,False
+5075,1.0,Dremmen,51.0482291,6.1723164,False,False
+5076,1.0,Schwanenhaus,51.3322634,6.1799121,False,False
+5077,1.0,Aachen-Brand,50.7234074,6.129354,False,False
+5078,1.0,Neersen,51.2623142,6.5018044,False,False
+5079,1.0,Ilverich,51.2883506,6.6716793,False,False
+5081,1.0,AK Neersen (N),51.250772,6.4909844,False,False
+5082,1.0,Buir / Merzenich,50.8537897,6.5500752,False,False
+5085,1.0,Willich-Schiefbahn,51.2358771,6.5205556,False,False
+5088,1.0,Meerbusch-Bovert,51.2805702,6.6386031,False,False
+5090,1.0,Düsseldorf-Urdenbach,51.13328,6.9088138,False,False
+5101,1.0,Hengsen,51.4871471,7.6259548,False,False
+5102,1.0,Oelde,51.8175943,8.1659064,False,False
+5103,1.0,Kirchlengern,52.1867484,8.6303777,False,False
+5109,1.0,Albachten,51.9060486,7.5126326,False,False
+5110,1.0,Soest,51.5458765,8.0481053,False,False
+5111,1.0,Paderborn,51.8136076,8.699962,False,False
+5112,1.0,Ibbenbüren,52.2545368,7.8166626,False,False
+5118,1.0,Ladbergen,52.1583303,7.7439814,False,False
+5119,1.0,Meschede,51.3616624,8.2690134,False,False
+5120,1.0,Bielefeld,51.9491762,8.5582409,False,False
+5121,1.0,Ascheberg,51.833374,7.594667,False,False
+5122,1.0,Gelsenkirchen,51.5762449,7.1611875,False,False
+5123,1.0,Bad Oeynhausen,52.2105662,8.8592395,False,False
+5124,1.0,Hagen-Vorhalle,51.4009931,7.4625906,False,False
+5125,1.0,Waltrop-Brambauer,51.5750737,7.4774497,False,False
+5126,1.0,Recklinghausen-Ost,51.5940148,7.2419434,False,False
+5128,1.0,Wenden-Dahl,50.9952434,7.8895828,False,False
+5129,1.0,Bielefeld-Senne,51.9431341,8.5321537,False,False
+5130,1.0,Bielefeld-Windflöte,51.9558903,8.5039932,False,False
+5135,1.0,Unna-Süd,51.5201387,7.6804634,False,False
+5136,1.0,Lichtenau-Blankenrode,51.5344448,8.8919502,False,False
+5137,1.0,Werl-West,51.5591881,7.8895702,False,False
+5138,1.0,Dortmund-Mengede-West,51.5770473,7.3649859,False,False
+5139,1.0,Dortmund-Marten,51.5036129,7.3867271,False,False
+5140,1.0,Schwerte-Wandhofen,51.4239921,7.5472996,False,False
+5142,1.0,Gelsenkirchen-Polsum,51.6195852,7.0356112,False,False
+5143,1.0,Lotte,52.2814992,7.9362259,False,False
+5144,1.0,Unna,51.5512456,7.6638259,False,False
+5146,1.0,Dortmund-Eichlinghofen,51.4684307,7.4044543,False,False
+5147,1.0,Gelsenkirchen-Erle,51.5642173,7.0747879,False,False
+5149,1.0,Oeventrop,51.3896471,8.1132988,False,False
+5150,1.0,Freienohl,51.3625402,8.1629454,False,False
+5203,1.0,Solingen,51.1347048,7.00256,False,False
+5208,1.0,Friesenrath (W),50.6872676,6.1749052,False,False
+5211,1.0,Kesternich (S),50.6024019,6.3403264,False,False
+5213,1.0,Alsdorf-Ofden,50.8648446,6.1485281,False,False
+5214,1.0,Pulheim,51.0043414,6.76057,False,False
+5220,1.0,Siegburg-Stallberg,50.8146845,7.2125998,False,False
+5222,1.0,Waldbröl,50.8632389,7.5870619,False,False
+5223,1.0,Derschlag,50.9928779,7.6419351,False,False
+5224,1.0,Marienheide,51.1002996,7.5032356,False,False
+5225,1.0,Ohl,51.1119066,7.4930106,False,False
+5229,1.0,Menzeler Heide (N),51.5949179,6.534903,False,False
+5230,1.0,Menzeler Heide (W),51.5927764,6.5346765,False,False
+5231,1.0,Uerdingen,51.3473901,6.6546589,False,False
+5232,1.0,Wollersheim (O),50.6706104,6.5557244,False,False
+5235,1.0,Dahlem,50.3676885,6.5102946,False,False
+5236,1.0,Tondorf (S),50.461945,6.6942266,False,False
+5238,1.0,Holzheim,51.1704333,6.608738,False,False
+5239,1.0,Blankenheimer Wald,50.4428168,6.6003469,False,False
+5240,1.0,Goch (S),51.6867354,6.1302883,False,False
+5243,1.0,Ahrhütte (O),50.3864079,6.7413934,False,False
+5246,1.0,Langerwehe,50.8132333,6.3889712,False,False
+5247,1.0,Elsdorf,50.9456501,6.5952958,False,False
+5248,1.0,W-Saurenhaus,51.2622282,7.0842408,False,False
+5249,1.0,Velbert Nord,51.3470432,7.0469954,False,False
+5250,1.0,Friesenrath (S),50.6864446,6.1791256,False,False
+5251,1.0,Geldern (O),51.5054044,6.3045769,False,False
+5252,1.0,Geldern (N),51.5053051,6.3052815,False,False
+5253,1.0,AC-Vaalserquartier,50.7698918,6.029342,False,False
+5254,1.0,Elten (B),51.8887992,6.1495378,False,False
+5255,1.0,Kranenburg,51.8124085,5.9637312,False,False
+5257,1.0,Straelen 2 (Bundesstr.),51.410417,6.2236151,False,False
+5258,1.0,Emmerich,51.8651418,6.2447708,False,False
+5259,1.0,Heinsberg,51.0318794,6.1072505,False,False
+5260,1.0,Elmpt,51.2106102,6.124116,False,False
+5261,1.0,Aachen-Bildchen,50.7349947,6.0449114,False,False
+5262,1.0,Gohr,51.1271658,6.6967579,False,False
+5263,1.0,Aachen-Köpfchen,50.7387911,6.0905806,False,False
+5264,1.0,Bergneustadt,51.0238508,7.6829774,False,False
+5265,1.0,Düren/Kerpen,50.8343241,6.5734541,False,False
+5267,1.0,Dormagen,51.1192465,6.8141364,False,False
+5268,1.0,Rommerskirchen,51.0257859,6.6899891,False,False
+5269,1.0,Lechenich 2,50.8007131,6.7853315,False,False
+5270,1.0,Kürten-Weiden,51.0708527,7.2589387,False,False
+5272,1.0,Gedern,51.4101097,7.3532549,False,False
+5273,1.0,Mönchengladb.-Rheindahlen,51.1545804,6.3504815,False,False
+5275,1.0,Krefeld-Hüls,51.3982484,6.4972561,False,False
+5276,1.0,Arsbeck,51.1333068,6.1928319,False,False
+5277,1.0,Imgenbroich,50.5735511,6.2635732,False,False
+5278,1.0,Winterscheid,50.8254226,7.35024,False,False
+5301,1.0,Bad Berleburg,51.0689078,8.4075959,False,False
+5302,1.0,Drensteinfurt,51.7914429,7.7592389,False,False
+5309,1.0,Plettenberg-Ohle,51.2457457,7.8196794,False,False
+5310,1.0,Gleidorf (O),51.1637992,8.313908,False,False
+5315,1.0,Bad Salzuflen,52.0851572,8.7119295,False,False
+5316,1.0,Dorsten (O),51.7016243,6.928689,False,False
+5321,1.0,Lüdenscheid-Brügge,51.2045036,7.5869656,False,False
+5325,1.0,Winterberg,51.2172419,8.5400735,False,False
+5329,1.0,Ostbevern,51.9947998,7.8061342,False,False
+5330,1.0,Telgte,51.9809596,7.7342398,False,False
+5331,1.0,Warburg West,51.4950146,9.1239982,False,False
+5334,1.0,Delecke 2,51.4893398,8.0904367,False,False
+5335,1.0,Babbenhausen,52.1891773,8.8540437,False,False
+5336,1.0,Petershagen 2,52.3873335,8.9562276,False,False
+5337,1.0,BI-Hillegossen,51.99711,8.6107163,False,False
+5338,1.0,Altenberge 2,52.0203797,7.4950071,False,False
+5339,1.0,Horn 2,51.8596343,8.9286715,False,False
+5340,1.0,Brakel,51.6990721,9.1701971,False,False
+5342,1.0,Grevenbrück,51.1218321,8.0210048,False,False
+5344,1.0,Bottrop,51.5390976,6.9842924,False,False
+5346,1.0,Ense-Möhnesee,51.5047215,8.0486316,False,False
+5347,1.0,Kalletal,52.158231,8.9390263,False,False
+5348,1.0,Drensteinfurt (N),51.8421053,7.6740642,False,False
+5350,1.0,Greven (N),52.1286744,7.6192708,False,False
+5352,1.0,Dortmund-Berghofen,51.4741014,7.5466408,False,False
+5354,1.0,Netphen-Afholderbach,50.9328142,8.1253422,False,False
+5355,1.0,Delbrück-West,51.775078,8.5269846,False,False
+5357,1.0,Detmold-Heidenoldendorf,51.9713767,8.8277127,False,False
+5358,1.0,Höxter-Fürstenau,51.811944,9.3319864,False,False
+5364,1.0,Wanne-Eickel Ost,51.5365492,7.1831388,False,False
+5366,1.0,Winterberg-Waltenberg,51.194527,8.5296433,False,False
+5367,1.0,Schmallenberg,51.1521488,8.2804691,False,False
+5369,1.0,Winterberg-Herrloh,51.1937703,8.5201031,False,False
+5370,1.0,Ascheberg-Herbern,51.7725335,7.6759058,False,False
+5371,1.0,Werne-Langern,51.63706,7.5696868,False,False
+5372,1.0,Kierspe-Volme,51.1843527,7.5740056,False,False
+5373,1.0,Olpe-Altenkleusheim,51.0082306,7.9181231,False,False
+5374,1.0,Kreuztal-Buschhütten,50.948365,7.9976118,False,False
+5375,1.0,Warstein Süd,51.4245316,8.3446539,False,False
+5376,1.0,Ascheberg West,51.7800746,7.4854701,False,False
+5377,1.0,Linteler See,51.8621301,8.3363992,False,False
+5378,1.0,Bad Driburg Süd,51.7275847,9.0053093,False,False
+5379,1.0,Heek Ost,52.1182403,7.1357259,False,False
+5380,1.0,Lünten,52.0794937,6.8489778,False,False
+5381,1.0,Raesfeld West,51.7648486,6.8151848,False,False
+5382,1.0,Beverungen-Wehrden,51.7320986,9.3662752,False,False
+5383,1.0,Altenhundem,51.1115801,8.062695,False,False
+5384,1.0,Bever,51.6594704,9.3552778,False,False
+5385,1.0,Ladbergen Nord,52.1456977,7.734559,False,False
+5432,1.0,Brüggen (N),51.2248939,6.1997247,False,False
+5601,1.0,AK Neuss-Süd (N),51.166864,6.739107,False,False
+5621,1.0,AK Kerpen (S),50.8826965,6.7040997,False,False
+5622,1.0,AK Kerpen (W),50.8928195,6.6916785,False,False
+5624,1.0,AK Kerpen (O),50.9009478,6.7083293,False,False
+5626,1.0,AK Bonn-Ost (O),50.7262663,7.164511,False,False
+5630,1.0,AK BN-Siegburg (O),50.775643,7.2475296,False,False
+5631,1.0,AK BN-Siegburg (S),50.7288547,7.2385595,False,False
+5632,1.0,AK BN-Siegburg (W),50.7765567,7.2326223,False,False
+5633,1.0,Bonn-Vilich-Müldorf,50.7563384,7.1399046,False,False
+5634,1.0,Bonn Geislar,50.7633147,7.1214909,False,False
+5651,1.0,AK Aachen (O),50.8066748,6.1887637,False,False
+5660,1.0,AK Moers (N),51.4473046,6.5969382,False,False
+5662,1.0,AK Moers (S),51.4225071,6.60558,False,False
+5663,1.0,AK Moers (W),51.4332881,6.5829475,False,False
+5667,1.0,AK OB-West (S),51.4819641,6.8131706,False,False
+5670,1.0,Neuss-Selikum,51.1766525,6.6923202,False,False
+5673,1.0,AD Heumar (S),50.9184901,7.0913465,False,False
+5676,1.0,AK Leverkusen (S),51.0330197,7.009582,False,False
+5705,1.0,Reken,51.8285646,6.9998873,False,False
+6101,1.0,Wallau 1,50.9213401,8.4690844,False,False
+6102,1.0,Wächtersbach,50.2642618,9.3077414,False,False
+6103,1.0,Rüdesheim,49.9806651,7.9431578,False,False
+6105,1.0,Hoheneiche,51.1368804,9.9766099,False,False
+6107,1.0,Wallau 2,50.9186722,8.4679131,False,False
+6173,1.0,Büdingen,50.2890633,9.0968084,False,False
+6195,1.0,Mümling-Grumbach,49.7694053,8.9926147,False,False
+6201,1.0,Helmarshausen,51.6509585,9.4943602,False,False
+6202,1.0,Herzhausen,51.1811809,8.887527,False,False
+6205,1.0,Hüttenthal,49.6163275,8.9528831,False,False
+6212,1.0,Offenbach,50.066474,8.7319036,False,False
+6221,1.0,Langen,49.9998689,8.6527875,False,False
+6301,1.0,Wehrheim,50.2861455,8.5624514,False,False
+6302,1.0,Roth,50.6550074,8.2250379,False,False
+6310,1.0,Bad Vilbel,50.1643471,8.7295798,False,False
+6325,1.0,Bruchköbel,50.1674197,8.9126613,False,False
+6345,1.0,Löschenrod,50.4916402,9.6856091,False,False
+6390,1.0,Melsungen,51.1312271,9.5232343,False,False
+6393,1.0,Karben-Kloppenheim,50.2344289,8.7450145,False,False
+6402,1.0,Reinheim,49.8124926,8.8268548,False,False
+6407,1.0,Mörlenbach,49.5898525,8.7289467,False,False
+6408,1.0,Wega,51.1272714,9.1671761,False,False
+6426,1.0,Cölbe 2,50.8572996,8.7930371,False,False
+6452,1.0,Flörsbach,50.1149719,9.4353812,False,False
+6505,1.0,Kirchhain,50.8240312,8.9767278,False,False
+6507,1.0,Lauterbach,50.6528731,9.3847452,False,False
+6513,1.0,Wahnhausen,51.3626736,9.5664274,False,False
+6588,1.0,Wolfhagen Istha,51.304233,9.2193592,False,False
+6591,1.0,Marbach,50.6279818,9.7329207,False,False
+6601,1.0,Königstein,50.197263,8.4460946,False,False
+6612,1.0,Niederweimar,50.7567063,8.743117,False,False
+6641,1.0,Cölbe 1,50.8578002,8.8045637,False,False
+6645,1.0,Baunatal,51.2382147,9.4273252,False,False
+6651,1.0,Helsa,51.2596589,9.6800042,False,False
+6660,1.0,Butzbach,50.446557,8.661362,False,False
+6661,1.0,Dorchheim,50.5000239,8.0639536,False,False
+6666,1.0,Lampertheim,49.6262028,8.4566283,False,False
+6668,1.0,Niederaula,50.7944054,9.5976013,False,False
+6669,1.0,Seeheim-Jugenheim,49.7411419,8.6092433,False,False
+6671,1.0,Sontra,51.0582761,9.8985821,False,False
+6703,1.0,Lich,50.5227373,8.8320575,False,False
+6716,1.0,Malsfeld,51.111561,9.5493084,False,False
+6800,1.0,Kassel-Nord (N),51.3236979,9.5697504,False,False
+6806,1.0,Bad Hersfeld-West,50.912803,9.5714769,False,False
+6807,1.0,Hanau (S),50.0451936,8.9300824,False,False
+6808,1.0,AD Hattenbach (N),50.8147166,9.5449017,False,False
+6811,1.0,Alsfeld,50.7429551,9.2874423,False,False
+6815,1.0,Reiskirchen,50.5951336,8.8133727,False,False
+6816,1.0,AK Gambach (N),50.4882129,8.7341294,False,False
+6817,1.0,AK Gambach (S),50.4560362,8.7147182,False,False
+6821,1.0,AK Frankfurt NW (N),50.1633225,8.6065532,False,False
+6823,1.0,AD Viernheim Nord,49.6210517,8.5562353,False,False
+6829,1.0,AD Viernheim (W),49.5559766,8.5421482,False,False
+6830,1.0,AK Viernheim (N),49.5368102,8.5593418,False,False
+6835,1.0,Würgendorf,50.7610971,8.1560649,False,False
+6843,1.0,AK Gambach (W),50.5173325,8.6644307,False,False
+6844,1.0,AK Gambach (O),50.4725633,8.7373795,False,False
+6846,1.0,Elzer Berg,50.4101596,7.9960041,False,False
+6849,1.0,Idstein,50.2410406,8.2456359,False,False
+6853,1.0,AD Mönchhof (W),50.0257714,8.4820477,False,False
+6854,1.0,AD Mönchhof (O),50.0383224,8.5230328,False,False
+6866,1.0,Niederelsungen,51.4035113,9.1779651,False,False
+6874,1.0,AD Hattenbach 3,50.7982739,9.5418512,False,False
+6877,1.0,Fulda-Nord,50.5796651,9.7120846,False,False
+6878,1.0,Welkers,50.4757706,9.7117253,False,False
+6880,1.0,Herleshausen,51.0074335,10.2011126,False,False
+6881,1.0,Bad Hersfeld,50.8520895,9.6957455,False,False
+6902,1.0,Wiesbaden-Erbenheim,50.0559824,8.3211312,False,False
+6909,1.0,Wirtheim 2,50.2244097,9.2604899,False,False
+6910,1.0,Gedern,50.438173,9.1994707,False,False
+6911,1.0,Gersfeld,50.4384818,9.9175045,False,False
+6912,1.0,F - Miquelallee,50.1351804,8.6230466,False,False
+6931,1.0,AD Mönchhof (S),50.0109073,8.4931591,False,False
+6932,1.0,AD Rüsselsheim (N),49.9853577,8.4660052,False,False
+6933,1.0,AD Rüsselsheim (S),49.9563323,8.4755007,False,False
+6940,1.0,Heppenheim,49.6063711,8.6299399,False,False
+6952,1.0,AK Offenbach (N),50.0855409,8.7371682,False,False
+6954,1.0,AK Offenbach (S),50.0552776,8.7238444,False,False
+6960,1.0,AS Bergen-Enkheim,50.1401364,8.7580671,False,False
+6962,1.0,Hanau-West,50.1473032,8.8599442,False,False
+6980,1.0,Lollar (Reiskirchen),50.6227247,8.8036301,False,False
+6991,1.0,AD Rüsselsheim (W),49.9755183,8.439738,False,False
+6993,1.0,AS Königstädten (W),49.9751017,8.4358016,False,False
+6996,1.0,Viernheim-Ost,49.5248131,8.5658266,False,False
+7001,1.0,Oberwesel,50.1144916,7.7194359,False,False
+7002,1.0,Wahlrod,50.6466073,7.7233378,False,False
+7004,1.0,Horchheimer Höhe,50.340077,7.6230181,False,False
+7006,1.0,Neulauterburg,48.9879604,8.1667359,False,False
+7007,1.0,Bad Breisig,50.5308105,7.2727744,False,False
+7008,1.0,Birkenfeld,49.6180856,7.1589064,False,False
+7009,1.0,Remagen,50.5759479,7.2307662,False,False
+7010,1.0,Rinkenberger Hof,49.3579574,8.4240305,False,False
+7014,1.0,Mittelweiden,50.3826497,7.570639,False,False
+7016,1.0,Rhens,50.2963634,7.5990278,False,False
+7019,1.0,Klotten,50.1553741,7.1688401,False,False
+7020,1.0,Rheinbreitbach,50.6174458,7.2194833,False,False
+7023,1.0,Fahr-Feldkirchen,50.4456389,7.4207853,False,False
+7025,1.0,Schwegenheim,49.2889966,8.3714427,False,False
+7026,1.0,Maudach,49.4773582,8.3594188,False,False
+7027,1.0,Rheinbrücke Germersheim,49.2280682,8.3819489,False,False
+7030,1.0,Wilgartswiesen,49.2197582,7.8989794,False,False
+7031,1.0,Urbar,50.3732523,7.6146501,False,False
+7033,1.0,Kottenheim,50.3494912,7.2692847,False,False
+7034,1.0,Bendorf,50.4174604,7.5724688,False,False
+7038,1.0,Godramstein,49.2059099,8.0711994,False,False
+7039,1.0,Moselweiß,50.3446999,7.555475,False,False
+7049,1.0,Freusburg,50.8195466,7.8905061,False,False
+7050,1.0,Hönningen,50.4680763,6.951286,False,False
+7052,1.0,Konz,49.7242949,6.6221607,False,False
+7063,1.0,Rheinbrücke Weisenau,49.9727783,8.3182117,False,False
+7067,1.0,Oberbaar,50.3508533,7.0277392,False,False
+7070,1.0,Rasthaus Sessenhausen,50.5236219,7.6739853,False,False
+7086,1.0,Schweisweiler,49.5897774,7.832446,False,False
+7088,1.0,Büchel,50.1856206,7.0575608,False,False
+7093,1.0,Dudenhofen,49.3165088,8.3994723,False,False
+7098,1.0,Bodendorf,50.5549353,7.2209867,False,False
+7099,1.0,Güls,50.3434905,7.5525837,False,False
+7109,1.0,Heidesheim,50.0007928,8.1509368,False,False
+7111,1.0,Dahn,49.1586502,7.7690657,False,False
+7118,1.0,Miesau,49.3881835,7.4371114,False,False
+7121,1.0,Ammerich,50.594762,7.4464675,False,False
+7127,1.0,Winzenheim,49.8579264,7.851626,False,False
+7130,1.0,Höhr-Grenzhausen,50.4439279,7.661577,False,False
+7132,1.0,AK Koblenz (Ost),50.3632829,7.4906435,False,False
+7133,1.0,AK Koblenz (West),50.3524294,7.4745604,False,False
+7135,1.0,Bitburg,49.9640536,6.5141592,False,False
+7139,1.0,Alsdorf,49.887037,6.4683297,False,False
+7140,1.0,Moseltalbrücke,50.3100067,7.4869265,False,False
+7142,1.0,AK Koblenz (Nord),50.3628855,7.4765559,False,False
+7149,1.0,Ringen-Vettelhoven,50.5779998,7.0709479,False,False
+7201,1.0,Saulheim,49.8716087,8.1642958,False,False
+7219,1.0,Nierstein,49.887152,8.3384955,False,False
+7224,1.0,Wies-Oppenheim,49.6038634,8.2883673,False,False
+7242,1.0,Barbelroth,49.0959902,8.0980373,False,False
+7286,1.0,Wintrich (Mosel),49.8753226,6.9497483,False,False
+7318,1.0,AK Alzey VQ Nord,49.7796983,8.108062,False,False
+7409,1.0,AS Heidesheim VQ West,50.0005682,8.1273111,False,False
+7415,1.0,AS Klein-Winternh. VQ Süd,49.9464235,8.2145488,False,False
+7419,1.0,Boden,50.4665155,7.8486227,False,False
+7432,1.0,AK Alzey VQ West,49.7723179,8.104647,False,False
+7433,1.0,AD Ludwigshafen VQ Süd,49.4498119,8.3673385,False,False
+7442,1.0,AS Boppard VQ Nord,50.2156047,7.5476483,False,False
+7445,1.0,AS Laudert VQ Nord,50.0791234,7.617247,False,False
+7446,1.0,AS Laudert VQ Süd,50.0727936,7.6268795,False,False
+7448,1.0,AS Gundersheim VQ Süd,49.699305,8.2145797,False,False
+7456,1.0,Enkenbach/Alsenborn,49.4799462,7.9273199,False,False
+7510,1.0,Schmißberg,49.6635656,7.1922088,False,False
+7520,1.0,Thür,50.3678146,7.2697179,False,False
+7549,1.0,Wawern,49.6440346,6.5363843,False,False
+7562,1.0,AS Ludwigsh.-Nord VQ Nord,49.5519032,8.3966399,False,False
+7564,1.0,AS Oggersh. Kreuz VQ Nord,49.4857628,8.3580867,False,False
+7567,1.0,AS Kreuz Speyer VQ Süd,49.3494389,8.4188031,False,False
+7604,1.0,Gerolsheim,49.5526335,8.2611639,False,False
+7632,1.0,AS Alzey VQ Nord,49.7567331,8.1221015,False,False
+7633,1.0,AS Ingelheim-West VQ West,49.979255,8.0179844,False,False
+7650,1.0,AD Sinzig VQ Ost,50.5313066,7.1909541,False,False
+7704,1.0,Völkenroth,50.0277064,7.399344,False,False
+7748,1.0,Rheinbrücke Wörth,49.0375266,8.2987075,False,False
+7770,1.0,Kannenbäckerland,50.4512523,7.7241697,False,False
+7771,1.0,Löhndorf,50.5201123,7.1958663,False,False
+7773,1.0,Beller Hof,50.3924728,7.249841,False,False
+7774,1.0,Mendig (Brauerhof),50.3880111,7.2993191,False,False
+7775,1.0,AS Plaidt VQ Nord,50.3806794,7.3833615,False,False
+7778,1.0,AD Dernbach VQ Süd,50.4536659,7.7773387,False,False
+7779,1.0,AS Ransbach-Baumb. VQ Süd,50.4811897,7.7562486,False,False
+7781,1.0,AS Dierdorf VQ Nord,50.537435,7.5942923,False,False
+7783,1.0,Birken,50.6344693,7.3703414,False,False
+7786,1.0,Marienborn,49.957673,8.2311901,False,False
+7800,1.0,Lahnstein,50.3055657,7.6101429,False,False
+7801,1.0,Rülzheim,49.1594874,8.3023822,False,False
+7823,1.0,AS Koblenz-Nord VQ Süd,50.3899321,7.5499971,False,False
+7838,1.0,Schweigen,49.0474357,7.9540132,False,False
+7849,1.0,Wasserbilligerbrück,49.7143137,6.5069473,False,False
+7909,1.0,AS MZ-Finthen VQ Ost,49.9848358,8.2016382,False,False
+7912,1.0,AS MZ-Laubenheim VQ West,49.9702079,8.3052498,False,False
+7913,1.0,Idar-Oberstein,49.7267586,7.388654,False,False
+7955,1.0,RP Brohltal,50.4460549,7.2278094,False,False
+7982,1.0,Waldfischbach-Burgalben,49.291141,7.6552379,False,False
+7996,1.0,Bad Hönningen,50.5165671,7.3207034,False,False
+8003,1.0,Lörrach,47.6239313,7.6810637,False,False
+8009,1.0,Mannheim-Seckenheim,49.4578902,8.5485711,False,False
+8016,1.0,Walldorf,49.2756788,8.6358187,False,False
+8017,1.0,AD Hockenheim,49.326502,8.563809,False,False
+8018,1.0,St. Leon,49.2707709,8.6135899,False,False
+8028,1.0,Horb,48.4520721,8.7701575,False,False
+8034,1.0,Bad Dürrheim,47.9939808,8.5901118,False,False
+8040,1.0,Stockach,47.8309041,8.9592591,False,False
+8041,1.0,Leutkirch-West,47.8693733,10.0216796,False,False
+8047,1.0,Nimburg,48.1102383,7.7894976,False,False
+8049,1.0,T+R Breisgau,47.970898,7.7198478,False,False
+8052,1.0,Neuenburg am Rhein,47.7757742,7.5319229,False,False
+8053,1.0,Kleinkems,47.6740234,7.5236556,False,False
+8073,1.0,Stuttgart-Vaihingen,48.7362955,9.0403075,False,False
+8075,1.0,Denkendorf,48.6842805,9.3252836,False,False
+8077,1.0,Pforzheim-Ost,48.9194298,8.7587405,False,False
+8084,1.0,Neuenstadt,49.2162516,9.3472915,False,False
+8086,1.0,Pleidelsheim,48.9651343,9.2230478,False,False
+8087,1.0,Ludwigsburg,48.8997214,9.1532852,False,False
+8091,1.0,Schwabbach,49.1771161,9.4053279,False,False
+8099,1.0,Weil am Rhein/GZA,47.5908281,7.6033535,False,False
+8101,1.0,Böblingen,48.7148028,9.0539809,False,False
+8106,1.0,Bad Säckingen 3 Grenze,47.5466375,7.9472136,False,False
+8116,1.0,Murg,47.5683957,8.0524595,False,False
+8120,1.0,Wangen,47.6955142,9.7931648,False,False
+8302,1.0,Sigmaringen,48.1071097,9.2058643,False,False
+8311,1.0,Harlachen,47.6835867,9.3069455,False,False
+8321,1.0,Ertingen 2,48.0998968,9.4563847,False,False
+8340,1.0,Tübingen West,48.506463,9.039715,False,False
+8360,1.0,Plochingen,48.7157286,9.363628,False,False
+8375,1.0,Bad Mergentheim 2,49.5236091,9.748418,False,False
+8382,1.0,Neckarsulm 2,49.1909097,9.235336,False,False
+8390,1.0,Strümpfelbach,48.9767968,9.4422997,False,False
+8403,1.0,Grunbach,48.8074781,9.4469279,False,False
+8440,1.0,Stuttgart-Zuffenhausen,48.8463374,9.1291529,False,False
+8441,1.0,Stuttgart-Hedelfingen,48.7540901,9.2614246,False,False
+8453,1.0,Echterdingen 2,48.7144532,9.163394,True,False
+8468,1.0,Westumgehung Aalen,48.8349672,10.067024,False,False
+8525,1.0,Achern-Önsbach,48.6090304,8.0361388,False,False
+8526,1.0,Schramberg,48.2305257,8.4109733,False,False
+8527,1.0,Emmendingen,48.0937208,7.8541328,False,False
+8529,1.0,Kehl-Europabrücke,48.5745302,7.8042394,False,False
+8531,1.0,Scherzingen,47.9476418,7.7417092,False,False
+8533,1.0,Oppenau-West,48.4761865,8.1548467,False,False
+8537,1.0,March-Umkirch West,48.0421094,7.7714786,False,False
+8538,1.0,March-Umkirch Ost,48.0378356,7.7763609,False,False
+8539,1.0,Falkensteig,47.945084,8.0002431,False,False
+8540,1.0,Freiburg Ost Tunnel,47.9829531,7.8906686,False,False
+8541,1.0,Hinterzarten,47.9123018,8.1051776,False,False
+8542,1.0,Friedenweiler,47.9010258,8.2662819,False,False
+8544,1.0,Döggingen,47.8962523,8.4317131,False,False
+8551,1.0,Radolfzell 2,47.7363219,9.021661,False,False
+8552,1.0,Kloster Hegne,47.7081334,9.0984999,False,False
+8570,1.0,Schönau,47.7749239,7.8904608,False,False
+8601,1.0,Tübingen Süd,48.4764969,9.0649008,False,False
+8620,1.0,Rittersbach,49.4199171,9.2271955,False,False
+8623,1.0,Auerbach,49.3998921,9.2281174,False,False
+8634,1.0,Künzelsau,49.2909124,9.6778761,False,False
+8644,1.0,Schwaigern,49.146453,9.0628298,False,False
+8678,1.0,Vaihingen (Enz),48.9275996,8.9492489,False,False
+8686,1.0,Rheinbrücke Iffezheim,48.8326835,8.1125313,False,False
+8690,1.0,Alpirsbach,48.3579431,8.4136811,False,False
+8701,1.0,Hornberg Tunnel,48.2208396,8.2231069,False,False
+8704,1.0,Gutach 2,48.2217913,8.2226248,False,False
+8712,1.0,Rottweil,48.1219715,8.6291627,False,False
+8714,1.0,Tuttlingen,47.9786062,8.8120167,False,False
+8720,1.0,Breisach,48.0236694,7.5836082,False,False
+8724,1.0,Waldkirch 2,48.0889329,7.9674053,False,False
+8801,1.0,Tauberbischofsheim,49.6197056,9.6075958,False,False
+8810,1.0,Ulm-Nord,48.4166415,9.9719344,False,False
+8816,1.0,Eberhardzell,47.9932236,9.7762414,False,False
+8818,1.0,Heroldstatt,48.4630158,9.6768126,False,False
+8824,1.0,Walheim,49.0082753,9.1521565,False,False
+8827,1.0,Crailsheim-Süd,49.0995111,10.0662298,False,False
+8828,1.0,Horb-Nord,48.4614557,8.7083443,False,False
+8910,1.0,Palmrainbrücke,47.6012083,7.5961494,False,False
+8929,1.0,Waldshut Rheinbrücke,47.6089893,8.2323843,False,False
+8932,1.0,Lottstetten,47.6147432,8.5725232,False,False
+8933,1.0,Jestetten-Hardt,47.6689614,8.5954452,False,False
+8935,1.0,Neuhaus,47.8039638,8.5799608,False,False
+8944,1.0,Konstanz-Tägermoos,47.660126,9.1610779,False,False
+8961,1.0,Rheinfelden,47.5518174,7.7575422,False,False
+8998,1.0,Lauchringen,47.6356978,8.3017544,False,False
+9001,1.0,AD Bayreuth/Kulmbach (N),50.0367683,11.6095096,False,False
+9003,1.0,Sulzemoos (O),48.2743346,11.2830118,False,False
+9005,1.0,AD Nürnberg/Feucht (W),49.3602636,11.2002083,False,False
+9006,1.0,Oberschleißheim (O),48.2596399,11.5346996,False,False
+9007,1.0,AK Neufahrn (O),48.3288067,11.6506765,False,False
+9008,1.0,Waidhaus (O),49.6317641,12.5060898,False,False
+9011,1.0,AD Würzburg-West (O),49.74931,9.8374792,False,False
+9014,1.0,Odelzhausen (O),48.295288,11.2304015,False,False
+9016,1.0,Nesselwang (W),47.6404491,10.5115282,False,False
+9017,1.0,Altdorf (O),48.5699631,12.1139085,False,False
+9018,1.0,Alfeld (O),49.4083951,11.590732,False,False
+9019,1.0,Landau a.d. Isar (W),48.6885354,12.6483672,False,False
+9020,1.0,Gramschatzer Wald (S),49.9084187,9.9989397,False,False
+9021,1.0,Bamberg-Ost (N),49.9117435,10.940045,False,False
+9023,1.0,Rosenheim (O),47.8059865,12.1380919,False,False
+9024,1.0,AK Bamberg (W),49.9248357,10.9072534,False,False
+9025,1.0,AD Bayer. Vogtland (O),50.3293639,11.8013708,False,False
+9026,1.0,Frasdorf (O),47.8035165,12.3010659,False,False
+9028,1.0,Felden (O),47.8323837,12.3891871,False,False
+9029,1.0,Pegnitz (N),49.7345632,11.5146656,False,False
+9030,1.0,Siegenburg (S),48.7453947,11.860636,False,False
+9033,1.0,AD Seligenstadt (O),49.9882709,9.0299172,False,False
+9034,1.0,AD Würzburg-West (W),49.7509104,9.7943249,False,False
+9035,1.0,AD Würzburg-West (S),49.7318651,9.8255832,False,False
+9036,1.0,AK Biebelried (W),49.7742874,10.0792191,False,False
+9040,1.0,AK Nürnberg (O),49.4541526,11.2552964,False,False
+9042,1.0,AK Nürnberg (N),49.4733627,11.2593305,False,False
+9043,1.0,München-Kreuzhof (W),48.100673,11.4981687,False,False
+9044,1.0,Rgb.-Königswiesen (S),49.0070926,12.0606961,False,False
+9046,1.0,AK Altdorf (S),49.3979556,11.3055138,False,False
+9049,1.0,Rgb.-Pfaffenstein (N),49.0366937,12.0878039,False,False
+9050,1.0,AK Fürth/Erlangen (O),49.5411511,11.0227042,False,False
+9051,1.0,Neumarkt/Opf. (S),49.3151697,11.4798932,False,False
+9054,1.0,AK Altdorf (O),49.4081495,11.324975,False,False
+9060,1.0,AK Nürnberg (S),49.4208004,11.2046215,False,False
+9061,1.0,Greding (N),49.0512044,11.3310642,False,False
+9062,1.0,Garching-Nord (N),48.2758769,11.6424992,False,False
+9063,1.0,Garching-Nord (S),48.2582179,11.6471254,False,False
+9064,1.0,München-Schwabing (N),48.1853387,11.6084749,False,False
+9066,1.0,AK München-Nord (S),48.2077689,11.6225889,False,False
+9068,1.0,AK Bamberg (O),49.9315767,10.9272884,False,False
+9071,1.0,Tunnel Füssen,47.5679164,10.65913,False,False
+9072,1.0,Tunnel Reinertshof,47.6053745,10.6554847,False,False
+9074,1.0,AK Regensburg (W),48.995623,12.0303327,False,False
+9081,1.0,Nittendorf (W),49.0356657,11.9357376,False,False
+9085,1.0,Pocking (O),48.4177772,13.4051436,False,False
+9087,1.0,AK Oberpfälzer Wald (S),49.5054174,12.1807743,False,False
+9088,1.0,AK Oberpfälzer Wald (O),49.5258833,12.1804093,False,False
+9090,1.0,Lenting (S),48.8052984,11.4658076,False,False
+9093,1.0,AK Deggendorf (W),48.8219141,12.9297798,False,False
+9094,1.0,AD Hochfranken (W),50.3798127,11.9530506,False,False
+9095,1.0,AD Hochfranken (O),50.3890214,11.9770425,False,False
+9096,1.0,AD Hochfranken (S),50.3792683,11.964039,False,False
+9097,1.0,AD Allgäu (S),47.6795383,10.3730097,False,False
+9099,1.0,Selb-West (S),50.153666,12.0993978,False,False
+9104,1.0,Weiden i.d. Opf.,49.6737441,12.182023,False,False
+9106,1.0,München-Laim (W),48.124009,11.491338,False,False
+9108,1.0,Fladungen,50.5394478,10.1380928,False,False
+9109,1.0,Laufen,47.9261569,12.9386349,False,False
+9111,1.0,Nürnberg/Fürth (N),49.4724602,11.015162,False,False
+9114,1.0,Fischen,47.4566985,10.2690976,False,False
+9124,1.0,Eichstätt,48.8803627,11.1998115,True,False
+9130,1.0,Leipheim (W),48.4470848,10.2062453,False,False
+9132,1.0,Adelzhausen (W),48.3727418,11.0985111,False,False
+9135,1.0,Altenmarkt,47.9955687,12.5352098,False,False
+9137,1.0,Waltenhofen-Herzmanns,47.6488579,10.2954529,False,False
+9140,1.0,AK München-West (O),48.1733728,11.4444191,False,False
+9141,1.0,AK München-West (W),48.1861713,11.4250822,False,False
+9142,1.0,Traunstein,47.8694791,12.6676603,False,False
+9148,1.0,Eggenfelden (n),48.4056406,12.7778983,False,False
+9150,1.0,AD Starnberg (W),48.0051262,11.395757,False,False
+9152,1.0,AS Wasserlosen,50.0684506,10.0412246,False,False
+9155,1.0,Feldmoching,48.2226132,11.5212388,False,False
+9157,1.0,Harburg,48.7898614,10.6846944,False,False
+9159,1.0,Würzburg-Kist,49.7491853,9.8885493,False,False
+9165,1.0,Eisfeld (S),50.379844,10.9158731,False,False
+9166,1.0,Mellrichstadt (N),50.4287864,10.3914204,False,False
+9167,1.0,Pfersdorf,50.130249,10.1498421,False,False
+9171,1.0,Holzkirchen (W),47.9363414,11.7046418,False,False
+9175,1.0,Kempten,47.7439471,10.3588407,False,False
+9182,1.0,AS Freising Mitte,48.3515081,11.7282814,False,False
+9183,1.0,AS Freising Ost,48.3753743,11.7502841,False,False
+9184,1.0,AS Erding,48.3890138,11.7861805,False,False
+9190,1.0,AD Inntal (S),47.7948247,12.0899966,False,False
+9192,1.0,AS Grabenstätt,47.8274086,12.5730661,False,False
+9201,1.0,Werneck-Eßleben,49.9473408,10.0791683,False,False
+9203,1.0,AD Schweinf./Werneck (O),50.000411,10.1080418,False,False
+9207,1.0,AD M.-Feldmoching (O),48.226932,11.5644844,False,False
+9212,1.0,AK München-Ost (N),48.1574669,11.7493571,False,False
+9213,1.0,AK München-Ost (S),48.1337358,11.7591228,False,False
+9215,1.0,AK München-Nord (W),48.2279177,11.6064326,False,False
+9217,1.0,AD M.-Feldmoching (N),48.244954,11.5336797,False,False
+9219,1.0,AS Germering-Nord (N),48.1556176,11.399384,False,False
+9220,1.0,AK München-West (N),48.1911554,11.4376573,False,False
+9221,1.0,München-Giesing (S),48.090647,11.5907296,False,False
+9225,1.0,AS Holzkirchen,47.8671419,11.7907476,False,False
+9227,1.0,AS Irschenberg,47.8301794,11.9108256,False,False
+9232,1.0,AD Werntal (N),50.0218066,10.1578541,False,False
+9233,1.0,AD Werntal (W),50.0131101,10.1577428,False,False
+9234,1.0,AD Werntal (O),50.0212156,10.1684066,False,False
+9235,1.0,Untersiemau (N),50.1668676,11.0074868,False,False
+9236,1.0,Untersiemau (S),50.158158,11.01691,False,False
+9238,1.0,AK Oberpfälzer Wald (W),49.4978397,12.1484662,False,False
+9239,1.0,Amberg-Ost (W),49.3991243,11.9744933,False,False
+9242,1.0,München-Fröttmaning-Süd,48.2001802,11.6187961,False,False
+9254,1.0,AS Schierling,48.8363443,12.1181682,False,False
+9256,1.0,Knezgau (W),49.983042,10.5425531,False,False
+9262,1.0,Weiding,49.2488012,12.7436225,False,False
+9270,1.0,Donauwörth,48.7158364,10.7962381,False,False
+9271,1.0,Weißenburg i.Bay.,49.0326103,10.9881129,False,False
+9273,1.0,Burgthann-Oberferrieden,49.3205568,11.3365722,False,False
+9275,1.0,Kitzingen,49.760824,10.1021802,False,False
+9278,1.0,Oberdachstetten,49.4101075,10.4256627,False,False
+9279,1.0,Schnaittenbach,49.5442746,11.9885248,False,False
+9285,1.0,Schneizlreuth-Melleck,47.6712917,12.7631785,False,False
+9287,1.0,Altenstadt a.d. Waldnaab,49.7100004,12.1541434,False,False
+9288,1.0,Karsbach-Höllrich,50.1022154,9.8436132,False,False
+9289,1.0,Amberg (w),49.4663781,11.7765193,False,False
+9291,1.0,Kolitzheim-Oberspiesheim,49.9500146,10.2793012,False,False
+9292,1.0,Amberg (s),49.4329146,11.8185794,False,False
+9293,1.0,Schrobenhausen,48.5687847,11.2971443,False,False
+9294,1.0,Bischofsgrün,50.0601554,11.7888299,False,False
+9295,1.0,Rain,48.9069296,12.4542877,False,False
+9296,1.0,Miltenberg,49.7031988,9.2206102,False,False
+9297,1.0,Gößweinstein-Sachsenmühle,49.7763205,11.3068838,False,False
+9299,1.0,Eibelstadt,49.726427,9.9936994,False,False
+9301,1.0,Soyen,48.0899597,12.199782,False,False
+9302,1.0,Würzburg/Estenfeld,49.8136028,9.977118,False,False
+9303,1.0,Burgwindheim,49.8275357,10.6035804,False,False
+9304,1.0,Winklarn,49.4236708,12.4780577,False,False
+9305,1.0,Kronach (O),50.2417239,11.3821753,False,False
+9308,1.0,Schweigbach/Halbergmoos,48.2910523,11.7106457,False,False
+9311,1.0,Oberzell,48.375532,11.0070961,False,False
+9333,1.0,Röthenbach b.St.W. (O),49.3675275,11.1786233,False,False
+9350,1.0,Oberau (n),47.5757359,11.1619014,False,False
+9351,1.0,Oberau (s),47.5369756,11.1180113,False,False
+9401,1.0,Deggendorf,48.8725509,12.9600159,False,False
+9420,1.0,Grafenau,48.8456812,13.3727948,False,False
+9452,1.0,AK Biebelried (S),49.770694,10.0989393,False,False
+9507,1.0,AS Goldbach,50.0029285,9.2189358,False,False
+9511,1.0,AS Wertheim/Lengfurt,49.7737567,9.7148333,False,False
+9519,1.0,AS Erlangen-Tennenlohe,49.5273462,11.0650981,False,False
+9520,1.0,AS Nürnberg-Nord,49.4932957,11.1486509,False,False
+9521,1.0,AS Nürnberg/Behringersd.,49.4752509,11.1790634,False,False
+9523,1.0,AS Aurach,49.249317,10.4686922,False,False
+9524,1.0,AS Ansbach,49.2506144,10.6378009,False,False
+9525,1.0,AS Neuendettelsau (W),49.2995097,10.7497421,False,False
+9526,1.0,AS Neuendettelsau,49.3156835,10.8546627,False,False
+9528,1.0,AS Amberg-Ost,49.4222696,12.0001729,False,False
+9529,1.0,AS Wasserlosen,50.0394718,10.0673964,False,False
+9536,1.0,AS Pegnitz,49.7280945,11.5090994,False,False
+9540,1.0,AS Alzenau-Nord,50.0937467,9.0328474,False,False
+9541,1.0,AS Schweinf./Bergrheinf.,50.0216079,10.1991156,False,False
+9542,1.0,AS Schweinfurt-Hafen,50.0227582,10.2281733,False,False
+9543,1.0,AS Schweinfurt-Zentrum,50.0269066,10.2485722,False,False
+9544,1.0,AS Gochsheim,50.0261316,10.3123668,False,False
+9545,1.0,AS Schonungen,50.0028013,10.4150106,False,False
+9546,1.0,AS Knetzgau,49.9780686,10.6296895,False,False
+9547,1.0,AS Eltmann,49.9662889,10.7203328,False,False
+9548,1.0,AS Viereth-Trunstadt,49.9254849,10.8133147,False,False
+9549,1.0,AS Bamberg-Hafen,49.919886,10.8704395,False,False
+9550,1.0,Stetten (W),48.0375819,10.3768895,False,False
+9552,1.0,Ingolstadt-Nord (S),48.764653,11.4595219,False,False
+9554,1.0,Manching (N),48.7277313,11.4746035,False,False
+9567,1.0,AK Feuchtw./Crailsh. (O),49.208943,10.248888,False,False
+9580,1.0,AS Hallstadt,49.9222636,10.8880677,False,False
+9581,1.0,AK Kreuz Bamberg,49.9252392,10.9217951,False,False
+9583,1.0,AS Bamberg-Süd,49.8584675,10.9734902,False,False
+9584,1.0,AS Hirschaid,49.800707,11.0194488,False,False
+9585,1.0,AS Buttenheim,49.7651448,11.0510858,False,False
+9588,1.0,AS Baiersdorf-Nord,49.6514478,11.0302813,False,False
+9589,1.0,AS Möhrendorf,49.625912,11.007539,False,False
+9594,1.0,AS Wendelstein-Nord,49.373857,11.149035,False,False
+9620,1.0,AS Hof-West,50.2101899,11.7792994,False,False
+9621,1.0,AS Münchberg-Nord,50.17874,11.7538261,False,False
+9661,1.0,AS Erlangen-Zentrum,49.5876147,10.9908542,False,False
+9727,0.918,Goldbach (W),49.9939413,9.1851524,False,False
+9751,1.0,Herrieden (O),49.2628128,10.5104083,False,False
+9753,1.0,AK Nürnberg-Ost (O),49.398047,11.2122148,False,False
+9775,1.0,AD München-Allach (O),48.2097323,11.468777,False,False
+9810,1.0,Karlsfeld-Rothschwaige,48.2300263,11.456432,False,False
+9853,1.0,Höchstadt,49.7312933,10.825385,False,False
+9901,1.0,Wernberg-Köblitz (S),49.5261282,12.1521709,False,False
+9902,1.0,Schwandorf-Mitte (N),49.3191908,12.1545923,False,False
+9937,1.0,Nußdorf-Aiging,47.9050496,12.6163895,False,False
+9944,1.0,AK Nürnberg-Süd (W),49.36131,11.1147779,False,False
+9949,1.0,Lindau-Diepoldsbergtunnel,47.5774788,9.6867865,False,False
+9952,1.0,AK Fürth/Erlangen (N),49.5679032,10.9910661,False,False
+9960,1.0,Adelzhausen (O),48.3420775,11.1518908,False,False
+9961,1.0,Derching,48.4016131,10.9781471,False,False
+9962,1.0,Augsburg-Ost,48.4068348,10.9382962,False,False
+9963,1.0,Augsburg-West,48.4143843,10.8817454,False,False
+9966,1.0,Leipheim (O),48.4304761,10.2250885,False,False
+9984,1.0,Wimpasing,48.2478383,12.4057139,False,False
+9985,1.0,München-Riem (W),48.1373067,11.6795311,True,False
+9994,1.0,AD Bayer. Vogtland (S),50.3102058,11.8018115,False,False

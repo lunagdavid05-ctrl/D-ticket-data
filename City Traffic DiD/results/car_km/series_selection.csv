@@ -1,0 +1,100 @@
+outcome,country,source,status,years,n_years,flagged_est_or_prov
+pkm,AT,eurostat_pkm,failed: fewer than 2 years in 2017-2019,,,
+pkm,AU,itf_pkm,used,2017-2024,8.0,8.0
+pkm,BE,itf_pkm,failed: fewer than 2 years in 2017-2019,,,
+pkm,BE,eurostat_pkm,failed: fewer than 2 years in 2017-2019,,,
+pkm,CH,itf_pkm,used,2017-2024,8.0,0.0
+pkm,CZ,itf_pkm,used,2017-2024,8.0,8.0
+pkm,DE,itf_pkm,used,2017-2024,8.0,4.0
+pkm,DK,itf_pkm,failed: fewer than 2 years in 2017-2019,,,
+pkm,DK,eurostat_pkm,used,2017-2024,8.0,0.0
+pkm,ES,itf_pkm,used,2017-2024,8.0,0.0
+pkm,FI,itf_pkm,used,2017-2024,8.0,0.0
+pkm,FR,itf_pkm,used,2017-2024,8.0,0.0
+pkm,GB,itf_pkm,failed: fewer than 2 years in 2017-2019 after the 2020 break,,,
+pkm,GB,eurostat_pkm,failed: fewer than 2 years in 2017-2019,,,
+pkm,HR,itf_pkm,used,2017-2024,8.0,8.0
+pkm,HU,itf_pkm,used,2017-2024,8.0,8.0
+pkm,IS,itf_pkm,failed: missing a post-ticket year,,,
+pkm,IT,itf_pkm,failed: missing a post-ticket year,,,
+pkm,IT,eurostat_pkm,failed: missing a post-ticket year,,,
+pkm,JP,itf_pkm,used,2017-2024,8.0,0.0
+pkm,KR,itf_pkm,failed: missing a post-ticket year,,,
+pkm,LT,itf_pkm,failed: missing a post-ticket year,,,
+pkm,LT,eurostat_pkm,failed: missing a post-ticket year,,,
+pkm,LV,eurostat_pkm,used,2017-2024,8.0,0.0
+pkm,MD,eurostat_pkm,used,2017-2024,8.0,0.0
+pkm,MK,itf_pkm,used,2017-2024,8.0,8.0
+pkm,MT,itf_pkm,used,2017-2024,8.0,8.0
+pkm,NL,itf_pkm,used,2018-2024,7.0,0.0
+pkm,NO,itf_pkm,used,2017-2024,8.0,0.0
+pkm,NZ,itf_pkm,used,2017-2024,8.0,8.0
+pkm,PL,itf_pkm,used,2017-2024,8.0,5.0
+pkm,SE,itf_pkm,used,2017-2024,8.0,0.0
+pkm,SI,itf_pkm,used,2017-2024,8.0,0.0
+pkm,SK,itf_pkm,failed: missing a post-ticket year,,,
+pkm,TR,eurostat_pkm,used,2018-2024,5.0,1.0
+pkm,US,itf_pkm,failed: missing a post-ticket year,,,
+vkm,AT,vehmov_TERNAT_REG,failed: fewer than 2 years in 2017-2019,,,
+vkm,AT,veh_TERNAT_REG,used,2017-2023,7.0,0.0
+vkm,BE,veh_TERNAT_REGNAT,failed: fewer than 2 years in 2017-2019,,,
+vkm,BE,vehmov_TERNAT_REG,failed: fewer than 2 years in 2017-2019,,,
+vkm,BE,veh_TERNAT_REG,failed: fewer than 2 years in 2017-2019,,,
+vkm,CH,vehmov_TERNAT_REGNAT,used,2017-2023,7.0,0.0
+vkm,DE,vehmov_TERNAT_REGNAT,used,2017-2023,7.0,0.0
+vkm,DK,vehmov_TERNAT_REGNAT,used,2017-2023,7.0,0.0
+vkm,EE,vehmov_TERNAT_REG,used,2017-2023,7.0,3.0
+vkm,ES,vehmov_TERNAT_REG,used,2017-2023,7.0,0.0
+vkm,FI,vehmov_TERNAT_REG,used,2017-2023,6.0,0.0
+vkm,FR,veh_TERNAT_REGNAT,failed: missing a post-ticket year,,,
+vkm,FR,veh_TERNAT_REG,failed: fewer than 2 years in 2017-2019,,,
+vkm,GB,vehmov_TERNAT_REGNAT,failed: missing a post-ticket year,,,
+vkm,GB,veh_TERNAT_REGNAT,failed: fewer than 2 years in 2017-2019,,,
+vkm,GB,vehmov_TERNAT_REG,used,2017-2023,5.0,0.0
+vkm,HR,vehmov_TERNAT_REG,failed: jump above 0.5 log points (likely data error),,,
+vkm,HR,veh_TERNAT_REG,used,2017-2023,7.0,0.0
+vkm,HU,vehmov_TERNAT_REG,used,2017-2023,7.0,3.0
+vkm,IE,vehmov_TERNAT_REGNAT,used,2017-2023,7.0,0.0
+vkm,IT,veh_TERNAT_REGNAT,failed: fewer than 2 years in 2017-2019,,,
+vkm,LT,vehmov_TERNAT_REGNAT,failed: missing a post-ticket year,,,
+vkm,LT,veh_TERNAT_REGNAT,failed: missing a post-ticket year,,,
+vkm,LT,vehmov_TERNAT_REG,failed: fewer than 2 years in 2017-2019,,,
+vkm,LV,vehmov_TERNAT_REGNAT,failed: fewer than 2 years in 2017-2019,,,
+vkm,ME,vehmov_TERNAT_REGNAT,failed: fewer than 2 years in 2017-2019,,,
+vkm,ME,vehmov_TERNAT_REG,failed: fewer than 2 years in 2017-2019,,,
+vkm,MK,vehmov_TERNAT_REGNAT,used,2017-2023,7.0,2.0
+vkm,MT,vehmov_TERNAT_REGNAT,used,2017-2023,7.0,4.0
+vkm,NL,vehmov_TERNAT_REGNAT,used,2017-2023,7.0,0.0
+vkm,NO,vehmov_TERNAT_REGNAT,used,2017-2023,6.0,3.0
+vkm,PL,vehmov_TERNAT_REGNAT,failed: fewer than 2 years in 2017-2019,,,
+vkm,PL,veh_TERNAT_REGNAT,failed: fewer than 2 years in 2017-2019,,,
+vkm,PL,vehmov_TERNAT_REG,failed: fewer than 2 years in 2017-2019,,,
+vkm,PL,veh_TERNAT_REG,failed: fewer than 2 years in 2017-2019,,,
+vkm,RO,vehmov_TERNAT_REG,used,2017-2023,7.0,0.0
+vkm,SE,vehmov_TERNAT_REG,used,2017-2023,7.0,0.0
+vkm,SI,vehmov_TERNAT_REGNAT,failed: fewer than 2 years in 2017-2019 after the 2022 break,,,
+vkm,SI,veh_TERNAT_REGNAT,failed: fewer than 2 years in 2017-2019 after the 2022 break,,,
+vkm,SI,vehmov_TERNAT_REG,failed: fewer than 2 years in 2017-2019 after the 2022 break,,,
+vkm,SI,veh_TERNAT_REG,failed: fewer than 2 years in 2017-2019 after the 2022 break,,,
+vkm,TR,vehmov_TERNAT_REGNAT,failed: missing a post-ticket year,,,
+vkm,TR,vehmov_TERNAT_REG,failed: fewer than 2 years in 2017-2019,,,
+vkm,UA,vehmov_TERNAT_REGNAT,used,2017-2023,7.0,0.0
+vkm_res,BE,veh_TER_REGNAT,failed: fewer than 2 years in 2017-2019,,,
+vkm_res,CZ,veh_TER_REGNAT,failed: fewer than 2 years in 2017-2019,,,
+vkm_res,DE,veh_TER_REGNAT,used,2017-2024,8.0,8.0
+vkm_res,EE,veh_TER_REGNAT,failed: fewer than 2 years in 2017-2019 after the 2023 break,,,
+vkm_res,FI,veh_TER_REGNAT,used,2018-2024,7.0,0.0
+vkm_res,FR,veh_TER_REGNAT,used,2017-2024,8.0,0.0
+vkm_res,GB,veh_TER_REGNAT,failed: fewer than 2 years in 2017-2019,,,
+vkm_res,HR,veh_TER_REGNAT,used,2017-2024,8.0,0.0
+vkm_res,IE,veh_TER_REGNAT,failed: missing a post-ticket year,,,
+vkm_res,IS,veh_TER_REGNAT,failed: missing a post-ticket year,,,
+vkm_res,LT,veh_TER_REGNAT,failed: missing a post-ticket year,,,
+vkm_res,LV,veh_TER_REGNAT,used,2017-2024,8.0,0.0
+vkm_res,MK,veh_TER_REGNAT,used,2017-2024,8.0,0.0
+vkm_res,MT,veh_TER_REGNAT,used,2017-2024,8.0,4.0
+vkm_res,NL,veh_TER_REGNAT,used,2017-2024,8.0,0.0
+vkm_res,NO,veh_TER_REGNAT,used,2017-2024,8.0,3.0
+vkm_res,SE,veh_TER_REGNAT,used,2017-2024,8.0,0.0
+vkm_res,SI,veh_TER_REGNAT,used,2017-2024,8.0,2.0
+vkm_res,TR,veh_TER_REGNAT,used,2017-2024,8.0,0.0

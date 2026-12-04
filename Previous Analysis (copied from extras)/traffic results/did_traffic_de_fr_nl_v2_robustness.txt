@@ -1,0 +1,115 @@
+ROBUSTNESS CHECKS (coefficient on Germany x Post; negative = less road traffic in Germany)
+Station traffic: SEs clustered by unit, p = cluster-robust p, wcb_p = wild-cluster bootstrap (1999 draws). Gasoline/diesel: Driscoll-Kraay SEs.
+
+Outcome: station traffic
+         group                                              check   coef    se     p  wcb_p    pct  pct_lo  pct_hi   N  sig
+          main                                Model 2 (reference)  0.083 0.048 0.082  0.101  8.650  -1.040  19.288 176    *
+ control group                              Control = France only -0.060 0.072 0.402  0.406 -5.846 -18.221   8.401 131 n.s.
+ control group                         Control = Netherlands only  0.012 0.030 0.689  0.753  1.207  -4.566   7.328 132 n.s.
+        timing                           Drop 2023 (partial year)  0.089 0.057 0.118  0.137  9.313  -2.238  22.228 156 n.s.
+        timing                         2023 coded as 8/12 treated  0.088 0.056 0.115  0.141  9.152  -2.117  21.720 176 n.s.
+        timing                                   Sample ends 2024  0.058 0.035 0.096  0.080  6.012  -1.025  13.549 157    *
+        trends                  + country linear trends (Model 4)  0.010 0.028 0.711  0.757  1.042  -4.344   6.732 176 n.s.
+        trends                      + country trends, France only -0.036 0.065 0.577  0.544 -3.532 -14.994   9.474 131 n.s.
+  COVID / 2022      Drop 2022 (post-COVID recovery / 9-euro year)  0.192 0.104 0.064  0.114 21.190  -1.115  48.526 156    *
+  COVID / 2022            + DE x 2022 dummy (9-euro + Tankrabatt)  0.158 0.100 0.116  0.163 17.115  -3.822  42.610 176 n.s.
+macro controls                 Unemployment instead of employment  0.083 0.043 0.055  0.063  8.607  -0.185  18.173 176    *
+macro controls                       GDP growth instead of ln GDP  0.054 0.045 0.236  0.241  5.508  -3.445  15.291 176 n.s.
+macro controls                            Drop employment and GDP  0.007 0.047 0.875  0.872  0.748  -8.199  10.567 176 n.s.
+       weather          + v1 weather (temperature, precipitation)  0.089 0.047 0.059  0.068  9.316  -0.335  19.902 176    *
+   disruptions                   + rail-strike days (full sample)  0.075 0.043 0.082  0.073  7.779  -0.958  17.287 176    *
+   disruptions              + strikes + school holidays (Model 3) -0.023 0.043 0.586  0.567 -2.319 -10.223   6.281 151 n.s.
+         units Drop Berlin stations (Eichkamp, Malchow, Neukölln)  0.075 0.044 0.085  0.121  7.829  -1.040  17.492 149    *
+         units                    Berlin stations only as treated  0.129 0.105 0.219  0.257 13.726  -7.363  39.617 116 n.s.
+         units                       Drop DE Neukölln (v1 spec 7)  0.060 0.041 0.142  0.165  6.211  -1.995  15.105 167 n.s.
+  placebo date         Placebo: fake policy 2017 (2015-2019 data) -0.019 0.016 0.235  0.202 -1.849  -4.829   1.223  97 n.s.
+  placebo date         Placebo: fake policy 2018 (2015-2019 data) -0.029 0.021 0.173  0.118 -2.832  -6.767   1.269  97 n.s.
+
+Outcome: road fuel (gasoline + diesel)
+         group                                                                check   coef    se     p     pct  pct_lo  pct_hi    N  sig
+          main                                                  Model 2 (reference) -0.142 0.043 0.001 -13.239 -20.242  -5.621  114  ***
+ control group                                                Control = France only -0.083 0.083 0.318  -7.957 -21.781   8.311   76 n.s.
+ control group                                           Control = Netherlands only -0.030 0.020 0.146  -2.916  -6.717   1.040   76 n.s.
+        timing                                                       Exclude 2023Q2 -0.142 0.044 0.001 -13.238 -20.363  -5.476  111  ***
+        timing                                          2023Q2 coded as 2/3 treated -0.144 0.042 0.001 -13.411 -20.200  -6.045  114  ***
+        trends                                           + country trends (Model 4) -0.047 0.016 0.004  -4.639  -7.643  -1.537  114  ***
+ 2022 policies                                           + Tankrabatt/9-euro months -0.155 0.041 0.000 -14.396 -21.035  -7.200  114  ***
+ 2022 policies                             Drop 2022Q2-2022Q4 (Tankrabatt + refill) -0.170 0.051 0.001 -15.652 -23.622  -6.851  105  ***
+   seasonality                          + country x quarter-of-year FE + Tankrabatt -0.159 0.040 0.000 -14.737 -21.223  -7.716  114  ***
+macro controls                                              Drop employment and GDP -0.032 0.020 0.110  -3.149  -6.876   0.728  114 n.s.
+macro controls                                   Unemployment instead of employment -0.132 0.035 0.000 -12.364 -18.134  -6.186  114  ***
+   disruptions                                                   + rail-strike days -0.142 0.042 0.001 -13.229 -20.106  -5.760  114  ***
+   disruptions                                + strikes + school holidays (Model 3) -0.093 0.037 0.011  -8.889 -15.217  -2.088   94   **
+         COVID                                               Include COVID quarters -0.082 0.061 0.173  -7.907 -18.206   3.690  132 n.s.
+  placebo date                              Placebo: fake policy 2017Q2 (2015-2019) -0.012 0.012 0.289  -1.213  -3.415   1.039   60 n.s.
+  placebo date                              Placebo: fake policy 2018Q2 (2015-2019) -0.001 0.012 0.936  -0.093  -2.324   2.189   60 n.s.
+    donor pool         DE vs main donor pool (27 countries), baseline + seasonality -0.122 0.019 0.000 -11.486 -14.802  -8.040 1064  ***
+    donor pool   DE vs main donor pool (27 countries), macro controls + seasonality -0.055 0.012 0.000  -5.347  -7.551  -3.091 1064  ***
+    donor pool       DE vs strict donor pool (23 countries), baseline + seasonality -0.131 0.022 0.000 -12.284 -15.932  -8.478  912  ***
+    donor pool DE vs strict donor pool (23 countries), macro controls + seasonality -0.034 0.013 0.009  -3.326  -5.754  -0.836  912  ***
+
+Outcome: motor gasoline
+         group                                                                check   coef    se     p     pct  pct_lo  pct_hi    N  sig
+          main                                                  Model 2 (reference) -0.349 0.123 0.005 -29.430 -44.524 -10.229  114  ***
+ control group                                                Control = France only -0.234 0.262 0.373 -20.825 -52.615  32.293   76 n.s.
+ control group                                           Control = Netherlands only -0.105 0.041 0.010  -9.930 -16.830  -2.457   76   **
+        timing                                                       Exclude 2023Q2 -0.362 0.118 0.002 -30.392 -44.723 -12.346  111  ***
+        timing                                          2023Q2 coded as 2/3 treated -0.364 0.116 0.002 -30.483 -44.636 -12.711  114  ***
+        trends                                           + country trends (Model 4) -0.125 0.053 0.017 -11.763 -20.400  -2.188  114   **
+ 2022 policies                                           + Tankrabatt/9-euro months -0.376 0.123 0.002 -31.373 -46.097 -12.626  114  ***
+ 2022 policies                             Drop 2022Q2-2022Q4 (Tankrabatt + refill) -0.412 0.152 0.007 -33.747 -50.844 -10.703  105  ***
+   seasonality                          + country x quarter-of-year FE + Tankrabatt -0.379 0.125 0.002 -31.515 -46.369 -12.546  114  ***
+macro controls                                              Drop employment and GDP -0.192 0.045 0.000 -17.440 -24.371  -9.874  114  ***
+macro controls                                   Unemployment instead of employment -0.352 0.123 0.004 -29.687 -44.787 -10.457  114  ***
+   disruptions                                                   + rail-strike days -0.351 0.121 0.004 -29.628 -44.496 -10.777  114  ***
+   disruptions                                + strikes + school holidays (Model 3) -0.198 0.110 0.072 -17.955 -33.891   1.824   94    *
+         COVID                                               Include COVID quarters -0.294 0.104 0.005 -25.479 -39.214  -8.640  132  ***
+  placebo date                              Placebo: fake policy 2017Q2 (2015-2019) -0.034 0.024 0.152  -3.371  -7.805   1.275   60 n.s.
+  placebo date                              Placebo: fake policy 2018Q2 (2015-2019)  0.001 0.036 0.988   0.054  -6.691   7.287   60 n.s.
+    donor pool         DE vs main donor pool (27 countries), baseline + seasonality -0.106 0.036 0.003 -10.030 -16.160  -3.451 1064  ***
+    donor pool   DE vs main donor pool (27 countries), macro controls + seasonality -0.077 0.034 0.023  -7.455 -13.439  -1.058 1064   **
+    donor pool       DE vs strict donor pool (23 countries), baseline + seasonality -0.111 0.034 0.001 -10.500 -16.282  -4.318  912  ***
+    donor pool DE vs strict donor pool (23 countries), macro controls + seasonality -0.032 0.033 0.341  -3.118  -9.231   3.406  912 n.s.
+
+Outcome: road diesel
+         group                                                                check   coef    se     p     pct  pct_lo  pct_hi    N  sig
+          main                                                  Model 2 (reference) -0.101 0.047 0.034  -9.580 -17.602  -0.777  114   **
+ control group                                                Control = France only -0.043 0.068 0.529  -4.209 -16.211   9.511   76 n.s.
+ control group                                           Control = Netherlands only  0.027 0.041 0.517   2.686  -5.229  11.263   76 n.s.
+        timing                                                       Exclude 2023Q2 -0.096 0.051 0.062  -9.119 -17.792   0.468  111    *
+        timing                                          2023Q2 coded as 2/3 treated -0.098 0.048 0.039  -9.359 -17.430  -0.500  114   **
+        trends                                           + country trends (Model 4)  0.004 0.033 0.906   0.394  -5.940   7.154  114 n.s.
+ 2022 policies                                           + Tankrabatt/9-euro months -0.115 0.044 0.009 -10.879 -18.250  -2.844  114  ***
+ 2022 policies                             Drop 2022Q2-2022Q4 (Tankrabatt + refill) -0.138 0.052 0.007 -12.932 -21.301  -3.674  105  ***
+   seasonality                          + country x quarter-of-year FE + Tankrabatt -0.121 0.041 0.003 -11.366 -18.157  -4.011  114  ***
+macro controls                                              Drop employment and GDP  0.027 0.039 0.478   2.774  -4.713  10.850  114 n.s.
+macro controls                                   Unemployment instead of employment -0.082 0.034 0.014  -7.877 -13.734  -1.622  114   **
+   disruptions                                                   + rail-strike days -0.100 0.047 0.034  -9.476 -17.442  -0.742  114   **
+   disruptions                                + strikes + school holidays (Model 3) -0.051 0.057 0.371  -5.000 -15.094   6.295   94 n.s.
+         COVID                                               Include COVID quarters -0.025 0.077 0.748  -2.427 -16.014  13.357  132 n.s.
+  placebo date                              Placebo: fake policy 2017Q2 (2015-2019) -0.021 0.014 0.125  -2.105  -4.731   0.594   60 n.s.
+  placebo date                              Placebo: fake policy 2018Q2 (2015-2019) -0.024 0.019 0.226  -2.330  -5.991   1.472   60 n.s.
+    donor pool         DE vs main donor pool (27 countries), baseline + seasonality -0.146 0.032 0.000 -13.618 -18.904  -7.987 1064  ***
+    donor pool   DE vs main donor pool (27 countries), macro controls + seasonality -0.056 0.017 0.001  -5.414  -8.448  -2.280 1064  ***
+    donor pool       DE vs strict donor pool (23 countries), baseline + seasonality -0.156 0.035 0.000 -14.478 -20.073  -8.492  912  ***
+    donor pool DE vs strict donor pool (23 countries), macro controls + seasonality -0.036 0.018 0.044  -3.552  -6.887  -0.097  912   **
+
+PERMUTATION (placebo-in-space) INFERENCE, national fuel deliveries
+Countries with complete data: AT, BE, BG, CY, CZ, DE, DK, EE, EL, ES, FI, FR, HR, HU, IE, IT, LT, LU, LV, MK, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR
+Excluded from 'main': {'ES': 'free Cercanías/regional passes from Sep 2022', 'LU': 'fare-free public transport from Mar 2020'}  (LU is also the main fuel-tourism destination)
+Also excluded from 'strict': {'AT': 'KlimaTicket Oct 2021', 'PT': 'Passe Ferroviário Verde Oct 2024', 'IE': '20% fare cut May 2022', 'CZ': '75% youth/senior discounts 2018'}
+Each country is labelled 'treated' from 2023Q2 in turn (Germany dropped from placebo controls).
+perm_p_one_sided_negative = share of countries with an estimate at least as negative as Germany's.
+  pool   outcome           spec  countries  DE_coef  DE_pct DE_rank_low_to_high  perm_p_two_sided_coef  perm_p_two_sided_z  perm_p_one_sided_negative  min_attainable_p
+  main   ln_road       baseline         28   -0.122 -11.486                6/28                  0.464               0.107                      0.214             0.036
+  main   ln_road macro controls         28   -0.055  -5.347               10/28                  0.679               0.357                      0.357             0.036
+  main    ln_gas       baseline         28   -0.106 -10.030                9/28                  0.536               0.607                      0.321             0.036
+  main    ln_gas macro controls         28   -0.077  -7.455               11/28                  0.750               0.679                      0.393             0.036
+  main ln_diesel       baseline         28   -0.146 -13.618                7/28                  0.429               0.429                      0.250             0.036
+  main ln_diesel macro controls         28   -0.056  -5.414               11/28                  0.750               0.500                      0.393             0.036
+strict   ln_road       baseline         24   -0.131 -12.284                5/24                  0.458               0.125                      0.208             0.042
+strict   ln_road macro controls         24   -0.034  -3.326                8/24                  0.750               0.542                      0.333             0.042
+strict    ln_gas       baseline         24   -0.111 -10.500                8/24                  0.583               0.625                      0.333             0.042
+strict    ln_gas macro controls         24   -0.032  -3.118               11/24                  0.833               0.875                      0.458             0.042
+strict ln_diesel       baseline         24   -0.156 -14.478                6/24                  0.458               0.417                      0.250             0.042
+strict ln_diesel macro controls         24   -0.036  -3.552                9/24                  0.750               0.625                      0.375             0.042

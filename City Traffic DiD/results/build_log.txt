@@ -1,0 +1,37 @@
+DE/car_group: 251 stations, 30236 station-months
+VALIDATION, DE total vehicles vs BASt Jawe 2022: n 192 median ratio 0.9995 share within 5% 0.969 corr 0.9983
+NO share of rows with missing coverage, by year: {2015: 0.74, 2016: 0.27, 2017: 0.15, 2018: 0.06, 2019: 0.0, 2020: 0.0, 2021: 0.0, 2022: 0.0, 2023: 0.0, 2024: 0.0, 2025: 0.0}
+NO ramps excluded: 83
+NO/car_group: 227 stations, 21414 station-months
+FI duplicate station-days: 727
+FI/car_group: 55 stations, 6543 station-months
+GB downloaded 600 with data 567 pass 70%: 233 kept: 168 {'Bristol': 20, 'Leeds': 20, 'Leicester': 20, 'Manchester': 20, 'Newcastle': 20, 'Sheffield': 20, 'London': 16, 'Birmingham': 12, 'Liverpool': 11, 'Southampton': 9}
+GB/car_group: 567 stations, 34837 station-months
+AT non-positive values treated as missing: 4511
+AT/car_group: 63 stations, 7133 station-months
+CH/car_group: 33 stations, 3837 station-months
+   eligible: 1456
+FR/total: 150 stations, 17353 station-months
+   Zurich columns: ['MSID', 'MSName', 'ZSID', 'ZSName', 'Achse', 'HNr', 'Hoehe', 'EKoord', 'NKoord', 'Richtung', 'Knummer', 'Kname', 'AnzDetektoren', 'D1ID', 'D2ID', 'D3ID', 'D4ID', 'MessungDatZeit', 'LieferDat', 'AnzFahrzeuge', 'AnzFahrzeugeStatus']
+   Zurich status: {'Gemessen': 22246538, 'Fehlend': 1420517, 'Imputiert': 32252}
+   eligible: 170
+CH/total: 150 stations, 18554 station-months
+                   candidates  no_usable_month  not_both_sides  kept_50  kept_70  kept_90  outlier_months  station_months
+country measure                                                                                                          
+AT      car_group          74               11              12       62       59       51              43            7133
+CH      car_group          33                0               1       32       29       19              39            3837
+        total             150                0               0      150      149      119              50           18554
+DE      car_group         255                4              10      239      230      189              18           30236
+FI      car_group          55                0               0       53       51       36               5            6543
+FR      total             150                0               2      146      124       61             791           17353
+GB      car_group         600               33             175      183      168      118              33           34837
+NO      car_group         248               21              34      189      132       54              84           21414
+Missing controls in main sample:          ln_fuel  temp  precip  pubhol  unemp
+country                                      
+AT             0     0       0       0      0
+CH             0     0       0       0      0
+DE             0     0       0       0      0
+FI             0     0       0       0      0
+FR             0     0       0       0      0
+GB             0     0       0       0   9186
+NO             0     0       0       0      0

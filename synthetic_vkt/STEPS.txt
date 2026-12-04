@@ -1,0 +1,241 @@
+DEUTSCHLANDTICKET: SYNTHETIC CONTROL AND SYNTHETIC DiD ON CAR VEHICLE-KM
+STEP-BY-STEP PLAN
+Written: 2026-12-01
+Folder: Final Proj_ Real/synthetic_vkt
+Existing projects ("City Traffic DiD", "City Traffic DDD") are NOT
+changed. This folder only reads from them.
+
+UPDATE 2026-12-02: this plan was for ANNUAL vehicle-km. What was actually
+run is a QUARTERLY synthetic DiD on each country's own traffic data
+(DE, AT, CH, FI, NO, GB). See results/interpretation.txt.
+
+======================================================================
+THE IDEA IN ONE PARAGRAPH
+======================================================================
+Instead of comparing Germany with a simple average of other countries,
+build a "synthetic Germany": a weighted mix of countries whose car
+vehicle-km tracked Germany's closely BEFORE the ticket. After May 2023,
+the gap between real Germany and synthetic Germany is the estimated
+effect. Synthetic DiD (Arkhangelsky et al. 2021) does the same but
+also weights the pre-treatment years and allows a constant level gap.
+
+Outcome: total kilometres driven by passenger cars (vehicle-km), not
+traffic at counters. This measures driving across the whole country,
+including roads without counters.
+
+======================================================================
+WHAT THE DATA ALLOW (checked 2026-12-01)
+======================================================================
+Source checked: Eurostat road_tf_vehmov (car vehicle-km, annual).
+- ANNUAL ONLY. No country in the donor pool has comparable monthly or
+  quarterly car vehicle-km, so the whole analysis is annual. Never
+  interpolate annual data to months.
+- Germany ends in 2023 in Eurostat. Without a 2024 value there is NO
+  fully treated year, only the partial year 2023 (8 of 12 months).
+  -> Step 1 must find Germany's 2024 (and 2025, if out) figure from
+     the national source: KBA "Verkehr in Kilometern (VK)" or BMV
+     "Verkehr in Zahlen". It must use the same definition as the
+     earlier years (German-registered cars).
+- Countries with car vehicle-km for 2013-2024: AT (gaps), CH, DK, EE,
+  ES, FI, HR, HU, MK, MT, NL, NO, RO, SE, SI. About 15 donors.
+- Countries that stop at 2023 or earlier (IE, UK, UA, LT, BE, PL)
+  can only be used in a 2023-only version.
+- Pre-treatment years: 2013-2022 = 10 years, but 2020-2022 are COVID
+  and energy-crisis years. Only 2013-2019 are "normal". That is a
+  short fit period for synthetic control.
+
+What this means for the results:
+- At best: 10 pre-years, 1 transition year (2023) and 1-2 treated years
+  (2024, maybe 2025).
+- With about 15 donors, the smallest possible placebo p-value is
+  1/16 = 0.0625, so p < 0.05 is impossible. Say so up front.
+
+======================================================================
+FOLDER LAYOUT
+======================================================================
+  synthetic_vkt/
+    STEPS.txt          this file
+    scripts/           one numbered script per step
+    data/              raw downloads (each source in its own subfolder)
+                       and the cleaned panel
+    results/           tables, logs, written interpretation
+    graphs/            figures
+
+======================================================================
+STEP 1 - COLLECT VEHICLE-KM DATA
+======================================================================
+Script: scripts/01_collect_vkt.py
+- Download Eurostat road_tf_vehmov (vehicle = CAR, unit = million
+  vehicle-km), 2013 onward, all countries.
+- Germany 2024/2025: get the national KBA / Verkehr in Zahlen figure.
+  Check it matches Eurostat for overlapping years (2013-2023) to within
+  about 1%. If it doesn't match, do not splice. Report the gap instead.
+- For each country, record which definition is used:
+    TERNAT_REG    = all cars on the country's roads (incl. foreign)
+    TERNAT_REGNAT = only cars registered in that country
+  Use one definition per country for all years. Never switch mid-series.
+- Keep only passenger CARS. Not passenger-km, not trucks, not total
+  motor vehicles.
+- Optional: check whether any country publishes quarterly car
+  vehicle-km (the UK DfT does; most don't). If fewer than about 8
+  countries do, drop the quarterly idea.
+- Output: data/vkt_annual.csv (country, year, value, definition,
+  source, flag)
+
+======================================================================
+STEP 2 - COLLECT PREDICTOR / CONTROL VARIABLES
+======================================================================
+Script: scripts/02_collect_controls.py
+Annual, by country, pre-treatment years:
+- Population, real GDP per capita, unemployment rate (Eurostat)
+- Real fuel price (Eurostat HICP fuel index; already in
+  ../City Traffic DiD/data/car_km/raw/)
+- Cars per 1,000 people (Eurostat road_eqs_carhab)
+- Public transport availability: rail passenger-km per person or
+  urban rail network length (Eurostat / UITP), pre-2023 average
+- Weather (temperature, precipitation, freezing days) and holidays
+  matter mainly at monthly frequency. At annual level they are
+  optional; include only if easy.
+- School holidays: no common source. Leave out and say so.
+- Output: data/controls_annual.csv
+
+======================================================================
+STEP 3 - FIX THE DONOR POOL BEFORE LOOKING AT RESULTS
+======================================================================
+Script: scripts/03_donor_pool.py
+Write these rules down first, then apply them:
+- Car vehicle-km available for 2013-2022 (at most 1 missing year)
+  AND 2024.
+- Same definition used in every year.
+- No major national transit-fare policy in 2022-2024 (check e.g.
+  Austria's KlimaTicket in Oct 2021, Spain's free commuter rail from
+  Sept 2022, Luxembourg's free transit from 2020). Move those
+  countries to a separate "policy-affected" pool and run the analysis
+  with and without them.
+- Output: results/donor_pool.csv (country, kept/dropped, reason)
+
+======================================================================
+STEP 4 - BUILD THE PANEL
+======================================================================
+Script: scripts/04_build_panel.py
+- Outcomes:
+    main:        ln(car vehicle-km)
+    alternative: ln(car vehicle-km per person)
+    for SCM:     vehicle-km indexed to 2019 = 100, so big and small
+                 countries are on the same scale
+- Treatment: Germany. 2013-2022 = pre. 2023 = transition (8/12 of
+  the year treated). 2024 onward = treated.
+- Output: data/panel_vkt.csv
+
+======================================================================
+STEP 5 - DESCRIPTIVE FIGURE
+======================================================================
+Script: scripts/05_descriptives.py
+- Germany vs each donor, indexed to 2019 = 100.
+- Check by eye: is Germany already falling relative to others before
+  2023? (The earlier car-km work suggests yes.) Note it now, before
+  estimating.
+- Output: graphs/fig1_vkt_indexed.png
+
+======================================================================
+STEP 6 - SYNTHETIC CONTROL
+======================================================================
+Script: scripts/06_synthetic_control.py
+- Find non-negative donor weights that sum to 1 and make synthetic
+  Germany match real Germany's 2013-2022 outcome (and predictors)
+  as closely as possible.
+- Main fit period: 2013-2019 (avoids fitting to COVID). Alternative:
+  2013-2022.
+- Effect each year = real Germany - synthetic Germany.
+  Main estimate = 2024 (fully treated). Also report 2023 and 2025.
+  Percent effect = 100 x (exp(gap) - 1).
+- Report: donor weights, how many donors get real weight, pre-period
+  RMSPE (fit error), post/pre RMSPE ratio.
+- Use a tested package (e.g. pysyncon in Python, or Synth in R) and
+  check its output against the package's own example.
+- Output: results/scm_weights.csv, results/scm_effects.csv,
+          graphs/fig2_scm_actual_vs_synthetic.png,
+          graphs/fig3_scm_gap.png, graphs/fig4_scm_weights.png
+
+======================================================================
+STEP 7 - SYNTHETIC DiD
+======================================================================
+Script: scripts/07_sdid.py
+- Use an established implementation: R package "synthdid" (the
+  authors' own). Check it reproduces the package's California smoking
+  example before running on this data.
+- Treat 2023 two ways: (a) drop it, (b) count it as treated.
+- Report: effect, standard error (placebo method, since there is only
+  one treated unit), donor weights, time weights.
+- Output: results/sdid_effects.csv,
+          graphs/fig5_sdid_weights.png (donor and time weights)
+
+======================================================================
+STEP 8 - INFERENCE: PLACEBO TESTS
+======================================================================
+Script: scripts/08_placebo.py
+- In-space placebo: treat each donor as if it got the ticket and
+  re-run SCM and SDID. Rank Germany's post/pre RMSPE ratio (SCM) or
+  effect (SDID) among all countries. Rank / (number of countries) is
+  the p-value.
+- Drop placebo countries whose pre-period fit is more than about 5x
+  worse than Germany's (standard practice; report both versions).
+- In-time placebo: pretend the ticket started in 2018 or 2019, using
+  only earlier data. A large "effect" there means the method sees gaps
+  that aren't policy.
+- Output: results/placebo_space.csv, results/placebo_time.csv,
+          graphs/fig6_placebo_gaps.png (Germany in color, others grey)
+
+======================================================================
+STEP 9 - ROBUSTNESS
+======================================================================
+Script: scripts/09_robustness.py
+Run all of these and report every result:
+  - Leave one donor out (each of the top-weighted donors)
+  - Donor pool with / without policy-affected countries
+  - Fit periods 2013-2019 vs 2013-2022 vs 2015-2019
+  - Total vs per-person vehicle-km
+  - Index base 2019 vs 2018 vs 2017-2019 average
+  - 2023 dropped vs treated as partial
+  - Without 2020-2022 (COVID / 9-euro / Tankrabatt years)
+  - SCM vs SDID side by side
+- Output: results/robustness.csv, graphs/fig7_robustness.png
+
+======================================================================
+STEP 10 - CHECK FOR A DECLINE THAT STARTED BEFORE THE TICKET
+======================================================================
+- Look at the gap in 2017-2022. If Germany was already falling below
+  synthetic Germany, the post-2023 gap partly continues that trend.
+  Do not attribute it to the ticket.
+- Compare 2024 gap to the average 2021-2022 gap as a rough check.
+
+======================================================================
+STEP 11 - COMPARE WITH THE COUNTER-BASED DiD
+======================================================================
+Script: scripts/10_compare.py
+- Counter DiD: -1.61%, metro-clustered p = 0.154, placebo p = 0.667.
+- Earlier car-km DiD (vehicle-km, 2023 only): -11.7%, placebo
+  p = 0.0625, much of the gap before the ticket.
+- Key difference to explain: counters measure traffic at specific
+  points (mostly motorways near cities); vehicle-km measures total
+  driving everywhere. They can legitimately differ.
+- Output: results/compare_methods.csv
+
+======================================================================
+STEP 12 - WRITE UP
+======================================================================
+- results/interpretation.txt: the effect for 2024 (and 2023/2025) as
+  a %, placebo p-value, pre-period fit, donor weights, and a plain
+  statement of whether synthetic Germany is a believable comparison.
+- Add 1-2 slides: actual vs synthetic Germany, and the placebo gap
+  plot.
+
+======================================================================
+REALISTIC EXPECTATIONS
+======================================================================
+- With annual data and only 1-2 treated years, this analysis can show
+  whether Germany's driving fell clearly out of line with a
+  well-matched comparison. It cannot detect small effects.
+- If Germany's 2024 figure can't be found on a consistent definition,
+  the analysis is limited to 2023 (a partial year). It then becomes a
+  pre-trend check more than an effect estimate.

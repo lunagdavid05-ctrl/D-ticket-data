@@ -1,0 +1,111 @@
+Dependent variable: ln(road-fuel deliveries: gasoline + road diesel), quarterly. Treated: Germany. Controls: France + Netherlands.
+2015Q1-2025Q4, excluding 2020Q1-2021Q2. Post = 2023Q2+. Country FE + quarter FE. Driscoll-Kraay SEs (4 lags). *** p<.01 ** p<.05 * p<.1
+
+                                          (1) Baseline     (2) Main controls          (3) Extended    (4) Country trends  (2r) M2 on M3 sample     (3a) M2 + strikes(2t) M2 + Tankrabatt/9-euro
+Germany x Post                              -0.0399***            -0.1420***            -0.0931**             -0.0475***            -0.0867**             -0.1419***            -0.1554***
+                                           (0.0154)              (0.0429)              (0.0367)              (0.0163)              (0.0390)              (0.0421)              (0.0412)   
+Employment rate 15-64 (%)                                         -0.0337               -0.0509               -0.0005               -0.0451               -0.0336               -0.0324   
+                                                                 (0.0384)              (0.0360)              (0.0318)              (0.0354)              (0.0403)              (0.0393)   
+Freezing days (mean < 0 °C)                                       -0.0030**             -0.0035*              -0.0026***            -0.0026*              -0.0030*              -0.0035** 
+                                                                 (0.0015)              (0.0019)              (0.0009)              (0.0015)              (0.0017)              (0.0016)   
+ln fuel price (HICP)                                              -1.0411***            -1.0133***            -0.8480***            -0.9141***            -1.0381***            -1.0137***
+                                                                 (0.1778)              (0.2404)              (0.1199)              (0.1822)              (0.2280)              (0.1803)   
+Weekday public holidays                                            0.0022                0.0095                0.0007                0.0013                0.0022                0.0011   
+                                                                 (0.0042)              (0.0087)              (0.0042)              (0.0052)              (0.0045)              (0.0038)   
+ln real GDP                                                       -1.5154                0.5561               -1.4637**              0.6260               -1.5160               -1.6801   
+                                                                 (1.1518)              (0.7784)              (0.6267)              (0.8034)              (1.1707)              (1.1503)   
+Rail-strike days (weighted)                                                              0.0015                                                           -0.0001                         
+                                                                                       (0.0026)                                                          (0.0025)                         
+School-holiday weekdays                                                                 -0.0026                                                                                           
+                                                                                       (0.0019)                                                                                           
+DE 9-euro/Tankrabatt months                                                                                                                                                     -0.1376***
+                                                                                                                                                                               (0.0503)   
+
+DiD: z statistic                                 -2.60                 -3.31                 -2.53                 -2.91                 -2.22                 -3.37                 -3.77
+DiD: p-value (Driscoll-Kraay)                    0.009                 0.001                 0.011                 0.004                 0.026                 0.001                 0.000
+DiD: 95% CI                           [-0.070, -0.010]      [-0.226, -0.058]      [-0.165, -0.021]      [-0.080, -0.015]      [-0.163, -0.010]      [-0.224, -0.059]      [-0.236, -0.075]
+% effect 100(e^b - 1)                            -3.9%                -13.2%                 -8.9%                 -4.6%                 -8.3%                -13.2%                -14.4%
+  95% CI (%)                              [-6.8, -1.0]         [-20.2, -5.6]         [-15.2, -2.1]          [-7.6, -1.5]         [-15.1, -1.0]         [-20.1, -5.8]         [-21.0, -7.2]
+Significance                                       ***                   ***                    **                   ***                    **                   ***                   ***
+Country trends                                      No                    No                    No                   Yes                    No                    No                    No
+Countries                                     DE/FR/NL              DE/FR/NL              DE/FR/NL              DE/FR/NL              DE/FR/NL              DE/FR/NL              DE/FR/NL
+Observations                                       114                   114                    94                   114                    94                   114                   114
+R²                                               0.996                 0.998                 0.998                 0.999                 0.998                 0.998                 0.998
+
+Notes: (3) uses NL from 2021Q3 (school-holiday data). (2t) adds the Jun-Aug 2022 German fuel-tax cut / 9-euro months, which sit in the pre-period.
+
+
+SUPPLEMENTARY: single fuels. France's fleet shifted from diesel to petrol after 2015 (gasoline +31% 2019-24, diesel down), so single-fuel DiDs mostly measure fleet composition, not driving.
+
+Dependent variable: ln(motor-gasoline deliveries) [fleet-mix caveat], quarterly. Treated: Germany. Controls: France + Netherlands.
+2015Q1-2025Q4, excluding 2020Q1-2021Q2. Post = 2023Q2+. Country FE + quarter FE. Driscoll-Kraay SEs (4 lags). *** p<.01 ** p<.05 * p<.1
+
+                                          (1) Baseline     (2) Main controls          (3) Extended    (4) Country trends  (2r) M2 on M3 sample     (3a) M2 + strikes(2t) M2 + Tankrabatt/9-euro
+Germany x Post                              -0.1950***            -0.3486***            -0.1979*              -0.1251**             -0.1926*              -0.3514***            -0.3765***
+                                           (0.0442)              (0.1228)              (0.1102)              (0.0526)              (0.1131)              (0.1211)              (0.1232)   
+Employment rate 15-64 (%)                                         -0.1200**             -0.0563               -0.0389**             -0.0492               -0.1224**             -0.1173** 
+                                                                 (0.0466)              (0.0725)              (0.0195)              (0.0652)              (0.0487)              (0.0483)   
+Freezing days (mean < 0 °C)                                       -0.0022                0.0008               -0.0013                0.0005               -0.0024               -0.0032   
+                                                                 (0.0035)              (0.0035)              (0.0020)              (0.0036)              (0.0037)              (0.0041)   
+ln fuel price (HICP)                                              -1.5721***            -1.0841*              -1.0979***            -0.9810**             -1.6455***            -1.5152***
+                                                                 (0.4231)              (0.5549)              (0.1430)              (0.4257)              (0.5068)              (0.4304)   
+Weekday public holidays                                            0.0168**              0.0076                0.0131**              0.0154**              0.0171**              0.0145** 
+                                                                 (0.0071)              (0.0137)              (0.0060)              (0.0075)              (0.0073)              (0.0067)   
+ln real GDP                                                       -0.8638                3.1917**             -0.6353                3.1163*              -0.8492               -1.2062   
+                                                                 (1.7290)              (1.6199)              (0.6446)              (1.6376)              (1.7161)              (1.7595)   
+Rail-strike days (weighted)                                                              0.0024                                                            0.0018                         
+                                                                                       (0.0050)                                                          (0.0040)                         
+School-holiday weekdays                                                                  0.0029                                                                                           
+                                                                                       (0.0041)                                                                                           
+DE 9-euro/Tankrabatt months                                                                                                                                                     -0.2861***
+                                                                                                                                                                               (0.1101)   
+
+DiD: z statistic                                 -4.41                 -2.84                 -1.80                 -2.38                 -1.70                 -2.90                 -3.06
+DiD: p-value (Driscoll-Kraay)                    0.000                 0.005                 0.072                 0.017                 0.089                 0.004                 0.002
+DiD: 95% CI                           [-0.282, -0.108]      [-0.589, -0.108]       [-0.414, 0.018]      [-0.228, -0.022]       [-0.414, 0.029]      [-0.589, -0.114]      [-0.618, -0.135]
+% effect 100(e^b - 1)                           -17.7%                -29.4%                -18.0%                -11.8%                -17.5%                -29.6%                -31.4%
+  95% CI (%)                            [-24.5, -10.3]        [-44.5, -10.2]         [-33.9, +1.8]         [-20.4, -2.2]         [-33.9, +3.0]        [-44.5, -10.8]        [-46.1, -12.6]
+Significance                                       ***                   ***                     *                    **                     *                   ***                   ***
+Country trends                                      No                    No                    No                   Yes                    No                    No                    No
+Countries                                     DE/FR/NL              DE/FR/NL              DE/FR/NL              DE/FR/NL              DE/FR/NL              DE/FR/NL              DE/FR/NL
+Observations                                       114                   114                    94                   114                    94                   114                   114
+R²                                               0.984                 0.992                 0.993                 0.997                 0.993                 0.992                 0.993
+
+Notes: (3) uses NL from 2021Q3 (school-holiday data). (2t) adds the Jun-Aug 2022 German fuel-tax cut / 9-euro months, which sit in the pre-period.
+
+
+Dependent variable: ln(road-diesel deliveries) [fleet-mix caveat], quarterly. Treated: Germany. Controls: France + Netherlands.
+2015Q1-2025Q4, excluding 2020Q1-2021Q2. Post = 2023Q2+. Country FE + quarter FE. Driscoll-Kraay SEs (4 lags). *** p<.01 ** p<.05 * p<.1
+
+                                          (1) Baseline     (2) Main controls          (3) Extended    (4) Country trends  (2r) M2 on M3 sample     (3a) M2 + strikes(2t) M2 + Tankrabatt/9-euro
+Germany x Post                               0.0202               -0.1007**             -0.0513                0.0039               -0.0441               -0.0996**             -0.1152***
+                                           (0.0301)              (0.0474)              (0.0573)              (0.0332)              (0.0610)              (0.0470)              (0.0440)   
+Employment rate 15-64 (%)                                         -0.0181               -0.0572                0.0288               -0.0514               -0.0171               -0.0167   
+                                                                 (0.0482)              (0.0422)              (0.0415)              (0.0429)              (0.0507)              (0.0492)   
+Freezing days (mean < 0 °C)                                       -0.0026               -0.0041*              -0.0021               -0.0027               -0.0025               -0.0031   
+                                                                 (0.0020)              (0.0024)              (0.0017)              (0.0020)              (0.0021)              (0.0020)   
+ln fuel price (HICP)                                              -0.9126***            -0.9204***            -0.6312***            -0.8157***            -0.8827***            -0.8831***
+                                                                 (0.2221)              (0.2997)              (0.1903)              (0.2549)              (0.2703)              (0.2297)   
+Weekday public holidays                                           -0.0011                0.0118               -0.0034               -0.0027               -0.0013               -0.0024   
+                                                                 (0.0057)              (0.0108)              (0.0054)              (0.0062)              (0.0060)              (0.0054)   
+ln real GDP                                                       -2.1439                0.3537               -1.6808**              0.4805               -2.1498               -2.3213   
+                                                                 (1.4795)              (0.9698)              (0.7827)              (1.0481)              (1.5171)              (1.4666)   
+Rail-strike days (weighted)                                                              0.0013                                                           -0.0007                         
+                                                                                       (0.0030)                                                          (0.0030)                         
+School-holiday weekdays                                                                 -0.0047**                                                                                         
+                                                                                       (0.0024)                                                                                           
+DE 9-euro/Tankrabatt months                                                                                                                                                     -0.1483** 
+                                                                                                                                                                               (0.0635)   
+
+DiD: z statistic                                  0.67                 -2.12                 -0.89                  0.12                 -0.72                 -2.12                 -2.61
+DiD: p-value (Driscoll-Kraay)                    0.502                 0.034                 0.371                 0.906                 0.470                 0.034                 0.009
+DiD: 95% CI                            [-0.039, 0.079]      [-0.194, -0.008]       [-0.164, 0.061]       [-0.061, 0.069]       [-0.164, 0.076]      [-0.192, -0.007]      [-0.202, -0.029]
+% effect 100(e^b - 1)                            +2.0%                 -9.6%                 -5.0%                 +0.4%                 -4.3%                 -9.5%                -10.9%
+  95% CI (%)                              [-3.8, +8.3]         [-17.6, -0.8]         [-15.1, +6.3]          [-5.9, +7.2]         [-15.1, +7.8]         [-17.4, -0.7]         [-18.3, -2.8]
+Significance                                      n.s.                    **                  n.s.                  n.s.                  n.s.                    **                   ***
+Country trends                                      No                    No                    No                   Yes                    No                    No                    No
+Countries                                     DE/FR/NL              DE/FR/NL              DE/FR/NL              DE/FR/NL              DE/FR/NL              DE/FR/NL              DE/FR/NL
+Observations                                       114                   114                    94                   114                    94                   114                   114
+R²                                               0.996                 0.998                 0.998                 0.999                 0.998                 0.998                 0.998
+
+Notes: (3) uses NL from 2021Q3 (school-holiday data). (2t) adds the Jun-Aug 2022 German fuel-tax cut / 9-euro months, which sit in the pre-period.

@@ -1,0 +1,68 @@
+BERLIN VS PARIS: ORIGINAL DiD REGRESSION ON TWO CITIES
+Written: 2026-12-02. Script: scripts/09_berlin_paris.py. Figure: graphs/berlin_paris/fig1_berlin_paris.png
+
+SHORT ANSWER
+The regression does not show a Deutschlandticket effect. Berlin's
+traffic ROSE by about 16% relative to Paris after May 2023 (the
+opposite of the hypothesis). That is because Paris traffic kept
+falling, not because Berlin changed. With a separate linear trend
+for Berlin, the estimate is -0.3% (p = 0.93). Paris is not a valid
+comparison for Berlin.
+
+DATA
+- Berlin: 17 BASt stations, motorways and federal roads 7-24 km from
+  the centre. Outcome: ALL motor vehicles (to match Paris).
+- Paris: about 120 inner-city loops (all vehicles; cars cannot be
+  separated). November 2024 is missing.
+- Same sample rules as the original (coverage >= 70%, outliers
+  dropped).
+
+MAIN RESULTS (results/berlin_paris/main_results.csv)
+  Model                     Spec 1     Spec 2
+  A: 2015-2025              +16.6%     +16.2%
+  B: without 2020-2022      +23.0%     +23.1%
+  C: 2022-2025              +10.5%      +9.4%
+
+WHY THIS IS NOT A TICKET EFFECT
+1. Paris fell, Berlin didn't. Average traffic vs 2019:
+              2022     2023     2024     2025
+     Berlin   -5.3%    -2.6%    -2.7%    -3.5%
+     Paris   -11.5%   -13.1%   -17.5%   -22.8%
+   Berlin is flat after the ticket. The "effect" is Paris's decline.
+2. The pre-trend is strong. In the event study, Berlin was already
+   gaining on Paris by about 1-2% a year before 2019 (-13% in early
+   2015 rising to -8% in 2018-19 against the reference year). Parallel
+   trends clearly fails.
+3. With a separate linear trend for Berlin: -0.3%, station-clustered
+   p = 0.93.
+4. Paris had its own traffic-cutting policies: city-wide 30 km/h
+   (Aug 2021), low-emission-zone steps, the 2024 Olympics, the
+   Peripherique at 50 km/h (Oct 2024) and higher SUV parking fees
+   (Oct 2024). The drop in Paris around late 2024 matches the
+   Peripherique change. These dates come from background knowledge
+   and should be cited before use.
+5. The stations differ: Berlin is mostly motorways and suburban
+   federal roads; Paris is inner-city streets.
+
+INFERENCE
+- One treated city vs one control city: city-clustered SEs are
+  impossible (2 clusters). Station-clustered p-values (all about 0.00)
+  treat stations as independent and should not be used as evidence.
+- Fake start dates (May 2016-May 2019, pre-COVID data only): the 37
+  fake estimates range from +0.3% to +6.1%. All are positive, which
+  again shows Berlin gaining on Paris before any ticket.
+
+ROBUSTNESS (results/berlin_paris/robustness.csv), Model A spec 2
+  Berlin light vehicles vs Paris all vehicles        +19.5%
+  Berlin motorways only                              +22.6%
+  Berlin federal roads only                          +11.2%
+  Paris Olympics months controlled                   +15.6%
+  Separate linear trend for Berlin                    -0.3%
+  Post period ends Dec 2024 (before EUR 58 price)    +13.2%
+
+CONCLUSION FOR THE PAPER
+Berlin vs Paris cannot identify the ticket's effect: Paris's own
+policies cut its traffic over the whole period, so parallel trends
+fails. Once the pre-existing trend is allowed for, there is no
+effect (-0.3%). This matches the multi-country DiD (-1.6%,
+insignificant) and the synthetic DiD (-0.6%).

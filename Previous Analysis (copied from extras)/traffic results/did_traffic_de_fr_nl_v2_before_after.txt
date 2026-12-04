@@ -1,0 +1,87 @@
+Road traffic before and after the Deutschlandticket (descriptive, no controls; NOT causal).
+Station rows: each unit indexed to its own 2019 level, then averaged by country (COVID years excluded).
+Gasoline rows: national motor-gasoline gross inland deliveries (Eurostat nrg_cb_oilm), thousand tonnes.
+
+Stations: pre 2015-19 & 2022 vs post 2023-25 — traffic index (2019 = 100, mean of units)
+    country  pre_mean  post_mean  abs_change  pct_change
+    Germany      95.3       91.0        -4.3        -4.5
+     France      99.0       89.1        -9.9       -10.0
+Netherlands      95.4       99.2         3.8         4.0
+  Raw log-difference DE minus mean(FR, NL): -1.3%   DE minus FR: +6.1%
+
+Stations: same, post excl. 2023 (2024-25) — traffic index (2019 = 100, mean of units)
+    country  pre_mean  post_mean  abs_change  pct_change
+    Germany      95.3       90.3        -5.0        -5.3
+     France      99.0       87.9       -11.1       -11.2
+Netherlands      95.4       99.7         4.3         4.5
+  Raw log-difference DE minus mean(FR, NL): -1.7%   DE minus FR: +6.6%
+
+Stations: 2022 vs 2024 — traffic index (2019 = 100, mean of units)
+    country  pre_mean  post_mean  abs_change  pct_change
+    Germany      88.9       92.1         3.2         3.6
+     France      91.1       88.9        -2.2        -2.4
+Netherlands      94.8       99.1         4.2         4.5
+  Raw log-difference DE minus mean(FR, NL): +2.6%   DE minus FR: +6.2%
+
+Stations: 2019 vs 2024 — traffic index (2019 = 100, mean of units)
+    country  pre_mean  post_mean  abs_change  pct_change
+    Germany     100.0       92.1        -7.9        -7.9
+     France     100.0       88.9       -11.1       -11.1
+Netherlands     100.0       99.1        -0.9        -0.9
+  Raw log-difference DE minus mean(FR, NL): -1.9%   DE minus FR: +3.5%
+
+Fuel: quarterly mean, post = 2023Q2-2025Q4 — road fuel (gasoline + diesel), kt
+    country  pre_mean  post_mean  abs_change  pct_change
+    Germany  14,157.7   13,135.8    -1,021.9        -7.2
+     France  10,787.0   11,104.3       317.2         2.9
+Netherlands   2,602.4    2,356.3      -246.1        -9.5
+  Raw log-difference DE minus mean(FR, NL): -3.9%   DE minus FR: -9.9%
+
+Fuel: quarterly mean, post = 2023Q2-2025Q4 — motor gasoline, kt
+    country  pre_mean  post_mean  abs_change  pct_change
+    Germany   4,892.2    4,863.2       -29.0        -0.6
+     France   2,083.5    2,869.8       786.3        37.7
+Netherlands   1,023.2    1,076.2        53.0         5.2
+  Raw log-difference DE minus mean(FR, NL): -17.4%   DE minus FR: -27.8%
+
+Fuel: quarterly mean, post = 2023Q2-2025Q4 — road diesel, kt
+    country  pre_mean  post_mean  abs_change  pct_change
+    Germany   9,265.5    8,272.6      -992.9       -10.7
+     France   8,703.5    8,234.5      -469.1        -5.4
+Netherlands   1,579.1    1,280.1      -299.1       -18.9
+  Raw log-difference DE minus mean(FR, NL): +2.0%   DE minus FR: -5.6%
+
+Fuel: quarterly mean, post = 2023Q3-2025Q4 — road fuel (gasoline + diesel), kt
+    country  pre_mean  post_mean  abs_change  pct_change
+    Germany  14,157.7   13,132.4    -1,025.3        -7.2
+     France  10,787.0   11,078.1       291.1         2.7
+Netherlands   2,602.4    2,329.7      -272.6       -10.5
+  Raw log-difference DE minus mean(FR, NL): -3.3%   DE minus FR: -9.7%
+
+Fuel: quarterly mean, post = 2023Q3-2025Q4 — motor gasoline, kt
+    country  pre_mean  post_mean  abs_change  pct_change
+    Germany   4,892.2    4,857.9       -34.2        -0.7
+     France   2,083.5    2,884.8       801.3        38.5
+Netherlands   1,023.2    1,071.8        48.6         4.7
+  Raw log-difference DE minus mean(FR, NL): -17.5%   DE minus FR: -28.3%
+
+Fuel: quarterly mean, post = 2023Q3-2025Q4 — road diesel, kt
+    country  pre_mean  post_mean  abs_change  pct_change
+    Germany   9,265.5    8,274.5      -991.0       -10.7
+     France   8,703.5    8,193.3      -510.2        -5.9
+Netherlands   1,579.1    1,257.9      -321.2       -20.3
+  Raw log-difference DE minus mean(FR, NL): +3.1%   DE minus FR: -5.1%
+
+Road fuel: 2019 vs 2024 (annual totals) — road fuel (gasoline + diesel), kt per year
+    country  pre_mean  post_mean  abs_change  pct_change
+    Germany  59,252.2   51,848.0    -7,404.1       -12.5
+     France  42,336.0   44,350.0     2,014.0         4.8
+Netherlands  11,119.0    9,658.0    -1,461.0       -13.1
+  Raw log-difference DE minus mean(FR, NL): -8.3%   DE minus FR: -16.5%
+
+Road fuel: 2022 vs 2024 (annual totals) — road fuel (gasoline + diesel), kt per year
+    country  pre_mean  post_mean  abs_change  pct_change
+    Germany  54,230.2   51,848.0    -2,382.2        -4.4
+     France  45,860.0   44,350.0    -1,510.0        -3.3
+Netherlands   9,535.3    9,658.0       122.7         1.3
+  Raw log-difference DE minus mean(FR, NL): -3.4%   DE minus FR: -1.1%

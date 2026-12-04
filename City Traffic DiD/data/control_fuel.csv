@@ -1,0 +1,925 @@
+country,month,petrol,source,ln_fuel
+DE,2015-01,1298.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.168772482724428
+DE,2015-02,1342.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.201916317531627
+DE,2015-03,1408.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.250493557181996
+DE,2015-04,1461.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2868764117507
+DE,2015-05,1489.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.306027916508797
+DE,2015-06,1493.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.308676747040429
+DE,2015-07,1497.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.311552329989604
+DE,2015-08,1421.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.259397580392795
+DE,2015-09,1358.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.214320438435419
+DE,2015-10,1315.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.181972100480348
+DE,2015-11,1326.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.190374557091456
+DE,2015-12,1308.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.1766367219702
+DE,2016-01,1256.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.136284302572685
+DE,2016-02,1221.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.107916753904423
+DE,2016-03,1238.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.121252453244542
+DE,2016-04,1296.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.167423604978719
+DE,2016-05,1333.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.1956373314365845
+DE,2016-06,1348.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.206377291472252
+DE,2016-07,1323.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.188223896915616
+DE,2016-08,1307.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.175642724105739
+DE,2016-09,1317.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.183681015735316
+DE,2016-10,1335.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.19668657083435
+DE,2016-11,1324.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.188412736496954
+DE,2016-12,1367.6666666666667,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.220861403774077
+DE,2017-01,1399.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2436559237043925
+DE,2017-02,1405.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.248326247172311
+DE,2017-03,1373.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.22493547222273
+DE,2017-04,1395.6666666666667,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.241127477351034
+DE,2017-05,1377.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.228098133673466
+DE,2017-06,1359.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.214504414151143
+DE,2017-07,1346.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.204892510204673
+DE,2017-08,1355.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.21211008572117
+DE,2017-09,1386.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.234357538664577
+DE,2017-10,1368.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.221543598518397
+DE,2017-11,1367.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.220373836723949
+DE,2017-12,1354.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.21081845347222
+DE,2018-01,1366.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.220081182346678
+DE,2018-02,1351.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.208785368953418
+DE,2018-03,1327.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.190864411463781
+DE,2018-04,1388.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.23615934095384
+DE,2018-05,1450.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.279663603561459
+DE,2018-06,1457.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2843063769256595
+DE,2018-07,1458.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.285095223364453
+DE,2018-08,1481.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.300641604883442
+DE,2018-09,1510.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.32003047901885
+DE,2018-10,1523.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.328962494038909
+DE,2018-11,1540.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.3395376954076745
+DE,2018-12,1456.6666666666667,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.283905999421526
+DE,2019-01,1343.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.202847329608931
+DE,2019-02,1336.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.197435354096591
+DE,2019-03,1359.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.21505613830307
+DE,2019-04,1448.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.278111209976734
+DE,2019-05,1522.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.327944782488683
+DE,2019-06,1499.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.312886998189064
+DE,2019-07,1459.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2859177045622925
+DE,2019-08,1425.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.262453270036648
+DE,2019-09,1406.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.248930723873918
+DE,2019-10,1396.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.241366283322318
+DE,2019-11,1396.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.241903388339258
+DE,2019-12,1386.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.234417651074802
+DE,2020-01,1403.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.246546253822308
+DE,2020-02,1402.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2456550675945355
+DE,2020-03,1308.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.176865965848482
+DE,2020-04,1198.6666666666667,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.088965106923402
+DE,2020-05,1193.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.08485489179494
+DE,2020-06,1265.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.142827401161621
+DE,2020-07,1294.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.166072905304
+DE,2020-08,1287.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.160690615104083
+DE,2020-09,1286.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.159680631721799
+DE,2020-10,1282.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.156371626269378
+DE,2020-11,1254.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.134253198108921
+DE,2020-12,1268.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.145458981627677
+DE,2021-01,1402.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2456550675945355
+DE,2021-02,1431.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.266478124538169
+DE,2021-03,1507.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.318141591409369
+DE,2021-04,1521.6666666666667,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.327561504360959
+DE,2021-05,1540.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.339927229918866
+DE,2021-06,1564.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.355001921105257
+DE,2021-07,1606.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.38165754864353
+DE,2021-08,1617.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.388451537766616
+DE,2021-09,1630.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.396641995229374
+DE,2021-10,1708.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.4433710715553465
+DE,2021-11,1741.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.462674340258639
+DE,2021-12,1664.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.417179921832499
+DE,2022-01,1737.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.46014502182582
+DE,2022-02,1818.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.505492274737424
+DE,2022-03,2149.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.67275789664251
+DE,2022-04,2037.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.619233416226805
+DE,2022-05,2126.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.661997558901893
+DE,2022-06,1977.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.589462269399527
+DE,2022-07,1866.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.5316863488534
+DE,2022-08,1793.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.492091553683903
+DE,2022-09,2005.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.6035240202470336
+DE,2022-10,1973.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.587310506022615
+DE,2022-11,1892.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.545653985311604
+DE,2022-12,1749.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.466799475018602
+DE,2023-01,1796.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.493762583984179
+DE,2023-02,1816.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.5048044694967455
+DE,2023-03,1822.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.507690077819904
+DE,2023-04,1861.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.528869256642251
+DE,2023-05,1846.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.520884751556051
+DE,2023-06,1852.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.524291357170242
+DE,2023-07,1868.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.532837728627953
+DE,2023-08,1915.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.557733964140704
+DE,2023-09,1940.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.570700950808961
+DE,2023-10,1875.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.536683887215431
+DE,2023-11,1829.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.511934624481336
+DE,2023-12,1779.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.483947206179381
+DE,2024-01,1793.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.492091553683903
+DE,2024-02,1818.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.505904730919803
+DE,2024-03,1839.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.517384971806709
+DE,2024-04,1907.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.5534963371448125
+DE,2024-05,1865.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.531284392661212
+DE,2024-06,1822.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.5078272802623225
+DE,2024-07,1820.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.506701664143256
+DE,2024-08,1775.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.481837352383143
+DE,2024-09,1703.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.44038153270698
+DE,2024-10,1725.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.453127246500711
+DE,2024-11,1709.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.443956209079356
+DE,2024-12,1721.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.4510093699674655
+DE,2025-01,1787.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.488293515159428
+DE,2025-02,1802.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.496652438168283
+DE,2025-03,1753.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.469312039154485
+DE,2025-04,1741.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.462214939768189
+DE,2025-05,1726.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.453996307969082
+DE,2025-06,1734.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.458647411961211
+DE,2025-07,1724.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.452837391426218
+DE,2025-08,1711.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.445271518001173
+DE,2025-09,1712.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.445417556701687
+DE,2025-10,1717.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.448479453093991
+DE,2025-11,1734.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.458474466409805
+DE,2025-12,1706.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.4423755513138445
+AT,2015-01,1129.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.029087564149662
+AT,2015-02,1155.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.052504762868335
+AT,2015-03,1214.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.102334733171594
+AT,2015-04,1249.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.130098510125578
+AT,2015-05,1265.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.143420110850019
+AT,2015-06,1286.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.1592919047975645
+AT,2015-07,1294.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.165879799191592
+AT,2015-08,1229.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.114444192224386
+AT,2015-09,1167.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.062619989543053
+AT,2015-10,1130.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.0304152917180245
+AT,2015-11,1138.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.037554716516982
+AT,2015-12,1119.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.020190708311925
+AT,2016-01,1074.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",6.979843355376391
+AT,2016-02,1044.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",6.951580758522167
+AT,2016-03,1050.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",6.956862853089165
+AT,2016-04,1097.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.00033446027523
+AT,2016-05,1137.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.036851852316547
+AT,2016-06,1154.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.05142262879455
+AT,2016-07,1129.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.029087564149662
+AT,2016-08,1101.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.00397413672268
+AT,2016-09,1117.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.018849326487724
+AT,2016-10,1145.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.0431599159883405
+AT,2016-11,1125.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.025760512173042
+AT,2016-12,1161.6666666666667,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.057611034526515
+AT,2017-01,1190.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.081876639210752
+AT,2017-02,1200.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.090701640544934
+AT,2017-03,1170.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.06497268018018
+AT,2017-04,1186.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.078622596842083
+AT,2017-05,1176.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.070044182025856
+AT,2017-06,1157.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.054017785960389
+AT,2017-07,1145.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.0431599159883405
+AT,2017-08,1152.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.049254841255837
+AT,2017-09,1185.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.077498053569231
+AT,2017-10,1177.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.071063896594161
+AT,2017-11,1205.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.094234845924755
+AT,2017-12,1195.6666666666667,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.086459188864173
+AT,2018-01,1206.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.095230201016887
+AT,2018-02,1196.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.086737934510577
+AT,2018-03,1169.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.064331586024234
+AT,2018-04,1222.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.108448701458755
+AT,2018-05,1278.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.1532472339601085
+AT,2018-06,1294.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.165879799191592
+AT,2018-07,1286.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.1592919047975645
+AT,2018-08,1294.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.165879799191592
+AT,2018-09,1319.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.184818672285777
+AT,2018-10,1330.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.193535544144321
+AT,2018-11,1317.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.183301509089395
+AT,2018-12,1245.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.127158510680624
+AT,2019-01,1169.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.064331586024234
+AT,2019-02,1175.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.069448867980125
+AT,2019-03,1200.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.0904934156613075
+AT,2019-04,1257.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.137079689371428
+AT,2019-05,1300.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.1706963001704125
+AT,2019-06,1270.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.146969010473842
+AT,2019-07,1265.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.142985491431494
+AT,2019-08,1247.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.128696406741147
+AT,2019-09,1247.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.128816664092023
+AT,2019-10,1238.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.121252453244542
+AT,2019-11,1238.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.121656248929415
+AT,2019-12,1239.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.122059881629142
+AT,2020-01,1234.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.118623799420734
+AT,2020-02,1205.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.094234845924755
+AT,2020-03,1116.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.017506142941256
+AT,2020-04,1054.6666666666667,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",6.960980040219435
+AT,2020-05,1009.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",6.9174580544435225
+AT,2020-06,1025.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",6.933228074955168
+AT,2020-07,1055.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",6.961769867288376
+AT,2020-08,1062.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",6.968662213885659
+AT,2020-09,1066.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",6.97166860472579
+AT,2020-10,1060.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",6.966495774004737
+AT,2020-11,1050.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",6.957307057811385
+AT,2020-12,1072.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",6.977592238570916
+AT,2021-01,1113.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.015113797302637
+AT,2021-02,1146.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.044032897274685
+AT,2021-03,1203.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.092739953195576
+AT,2021-04,1225.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.110696122978827
+AT,2021-05,1244.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.126730153424127
+AT,2021-06,1262.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.140453043101158
+AT,2021-07,1304.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.173766730523522
+AT,2021-08,1326.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.190374557091456
+AT,2021-09,1323.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.188035021667156
+AT,2021-10,1381.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2309251443634714
+AT,2021-11,1425.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.262067433731681
+AT,2021-12,1400.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.24422751560335
+AT,2022-01,1417.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.256297239690681
+AT,2022-02,1482.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.3013164825874775
+AT,2022-03,1793.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.491645473605133
+AT,2022-04,1708.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.443078374348516
+AT,2022-05,1779.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.483806687665835
+AT,2022-06,2056.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.62888234604904
+AT,2022-07,2055.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.628274406337933
+AT,2022-08,1821.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.50747051474953
+AT,2022-09,1719.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.4499342104061235
+AT,2022-10,1757.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.471590723061743
+AT,2022-11,1678.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.42565581642009
+AT,2022-12,1492.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.308375335427102
+AT,2023-01,1565.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.3557688903362575
+AT,2023-02,1581.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.365970952475831
+AT,2023-03,1575.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.362327961197329
+AT,2023-04,1604.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.380567460549911
+AT,2023-05,1562.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.3537223303996315
+AT,2023-06,1574.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.36169304054108
+AT,2023-07,1584.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.36783482703018
+AT,2023-08,1672.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.422074792002384
+AT,2023-09,1706.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.44205325893327
+AT,2023-10,1640.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.402817307568649
+AT,2023-11,1579.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.364547014255642
+AT,2023-12,1502.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.315052041919271
+AT,2024-01,1528.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.332107562808783
+AT,2024-02,1586.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.36928561102325
+AT,2024-03,1599.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.37760264601957
+AT,2024-04,1668.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.419380582918692
+AT,2024-05,1642.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.403670290012373
+AT,2024-06,1603.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.37994401913321
+AT,2024-07,1616.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.387956733204319
+AT,2024-08,1569.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.358193752733032
+AT,2024-09,1498.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.31228661793021
+AT,2024-10,1504.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.316049714100461
+AT,2024-11,1495.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.310048695924666
+AT,2024-12,1511.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.320923971475334
+AT,2025-01,1575.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.36248662839322
+AT,2025-02,1575.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.36248662839322
+AT,2025-03,1519.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.326334026235685
+AT,2025-04,1505.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.3168803479217885
+AT,2025-05,1487.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.305020190524962
+AT,2025-06,1516.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.324358131500757
+AT,2025-07,1529.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.3328596023426496
+AT,2025-08,1512.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.321353886987024
+AT,2025-09,1507.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.318008903822099
+AT,2025-10,1503.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.315717267288889
+AT,2025-11,1527.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.3310603052186325
+AT,2025-12,1482.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.301147805856032
+FI,2015-01,1364.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.218726540661867
+FI,2015-02,1384.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.233274896913214
+FI,2015-03,1460.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.286739509840704
+FI,2015-04,1511.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.320747542399364
+FI,2015-05,1543.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.341645861274006
+FI,2015-06,1562.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.354106379562644
+FI,2015-07,1562.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.354202368811921
+FI,2015-08,1520.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.326991791174219
+FI,2015-09,1450.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.279491234346174
+FI,2015-10,1406.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.249037358313388
+FI,2015-11,1409.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.25063551189868
+FI,2015-12,1393.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.239214973779806
+FI,2016-01,1361.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.21615867424717
+FI,2016-02,1323.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.187657164114956
+FI,2016-03,1310.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.177782416195197
+FI,2016-04,1353.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.210079628170788
+FI,2016-05,1397.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.242082359256962
+FI,2016-06,1433.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.268048668443581
+FI,2016-07,1404.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.247258631412542
+FI,2016-08,1369.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.222127966686963
+FI,2016-09,1381.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.231106090713372
+FI,2016-10,1413.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.254036393736854
+FI,2016-11,1399.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.244048928229002
+FI,2016-12,1420.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.258646864831802
+FI,2017-01,1488.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.305591359925811
+FI,2017-02,1485.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.30367497424677
+FI,2017-03,1479.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.299290481556803
+FI,2017-04,1479.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.299346814824429
+FI,2017-05,1475.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.296819965722521
+FI,2017-06,1460.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.286191714702382
+FI,2017-07,1449.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.278628942320682
+FI,2017-08,1439.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.272051110052231
+FI,2017-09,1455.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.283104763185678
+FI,2017-10,1443.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2750338057050605
+FI,2017-11,1470.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.293017679772782
+FI,2017-12,1444.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2754031330718
+FI,2018-01,1460.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.286465649781482
+FI,2018-02,1453.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.281901703832874
+FI,2018-03,1445.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.276383497038328
+FI,2018-04,1478.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.298952415292597
+FI,2018-05,1545.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.342940988539382
+FI,2018-06,1574.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.361851808502038
+FI,2018-07,1548.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.345235716522312
+FI,2018-08,1575.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.362327961197329
+FI,2018-09,1570.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.358830898342354
+FI,2018-10,1578.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.363913501405819
+FI,2018-11,1541.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.340511247326205
+FI,2018-12,1480.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.299797366758161
+FI,2019-01,1434.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2682230211595655
+FI,2019-02,1429.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.265254882795426
+FI,2019-03,1474.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.296074228255331
+FI,2019-04,1547.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.344234440619471
+FI,2019-05,1595.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.374942445718299
+FI,2019-06,1575.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.362169268822165
+FI,2019-07,1555.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.349488026260843
+FI,2019-08,1551.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.346977483888435
+FI,2019-09,1532.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.334590412826494
+FI,2019-10,1530.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.333513090358064
+FI,2019-11,1525.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.3300775041567245
+FI,2019-12,1528.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.331933096022455
+FI,2020-01,1554.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.3490700399839985
+FI,2020-02,1562.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.3537223303996315
+FI,2020-03,1443.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.274756720638173
+FI,2020-04,1303.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.172680364311302
+FI,2020-05,1268.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.145393276446799
+FI,2020-06,1324.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.188865806050879
+FI,2020-07,1380.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2303821087812965
+FI,2020-08,1434.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2682230211595655
+FI,2020-09,1433.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.267874285323424
+FI,2020-10,1426.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.262979170653555
+FI,2020-11,1391.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.238065713489541
+FI,2020-12,1403.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.246368080102461
+FI,2021-01,1494.6666666666667,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.309658495523941
+FI,2021-02,1527.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.3310603052186325
+FI,2021-03,1588.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.370230641807081
+FI,2021-04,1626.3333333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.394083271147728
+FI,2021-05,1628.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.395230389139877
+FI,2021-06,1632.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.397561535524052
+FI,2021-07,1687.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.430855263623516
+FI,2021-08,1708.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.4434296007175185
+FI,2021-09,1714.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.446876771902975
+FI,2021-10,1765.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.476330808289032
+FI,2021-11,1865.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.531230786292763
+FI,2021-12,1795.6666666666667,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.493131634012424
+FI,2022-01,1874.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.536257266048551
+FI,2022-02,1933.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.567216401887276
+FI,2022-03,2149.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.672990535936337
+FI,2022-04,2163.3333333333335,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.679405521030026
+FI,2022-05,2274.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.7294715603367905
+FI,2022-06,2531.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.836468530854849
+FI,2022-07,2325.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.751475318021456
+FI,2022-08,2142.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.669775323828458
+FI,2022-09,2041.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.621440110759631
+FI,2022-10,2036.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.619135227803142
+FI,2022-11,2005.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.603648685210108
+FI,2022-12,1865.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.5311503713516235
+FI,2023-01,1912.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.5561142767519485
+FI,2023-02,1949.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.575071699507561
+FI,2023-03,1945.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.573017256052546
+FI,2023-04,1963.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.582483874018064
+FI,2023-05,1922.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.561329684422259
+FI,2023-06,1920.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.560471013747744
+FI,2023-07,1904.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.552132295172653
+FI,2023-08,1928.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.564238475170491
+FI,2023-09,2010.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.606014371428259
+FI,2023-10,1984.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.593172661480141
+FI,2023-11,1889.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.543935203900829
+FI,2023-12,1819.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.506042178518122
+FI,2024-01,1752.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.468627420232264
+FI,2024-02,1811.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.501634457883413
+FI,2024-03,1867.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.532222039237176
+FI,2024-04,1936.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.568585858065539
+FI,2024-05,1821.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.507415616448618
+FI,2024-06,1818.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.505492274737424
+FI,2024-07,1809.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.500861105361856
+FI,2024-08,1790.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.490250189438488
+FI,2024-09,1802.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.496763419800937
+FI,2024-10,1767.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.47746283048435
+FI,2024-11,1718.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.449207096289888
+FI,2024-12,1721.4,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.450893192215374
+FI,2025-01,1711.75,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.445271518001173
+FI,2025-02,1784.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.486753437851177
+FI,2025-03,1721.8,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.451125534223854
+FI,2025-04,1707.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.442785591444945
+FI,2025-05,1685.5,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.4298175346741155
+FI,2025-06,1739.6,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.461410480723483
+FI,2025-07,1679.25,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.426102544146974
+FI,2025-08,1645.0,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.405495663199472
+FI,2025-09,1733.2,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.4577246898657545
+FI,2025-10,1653.2327624066754,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.410487900011183
+FI,2025-11,1669.2483766233768,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.420128730218935
+FI,2025-12,1725.8040404040403,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.453448331248915
+FR,2015-01,1276.4650000000001,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.151849817582567
+FR,2015-02,1320.435,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.185716506746785
+FR,2015-03,1383.866,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.232636310680929
+FR,2015-04,1409.8066666666666,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2512078581317345
+FR,2015-05,1435.8925,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.269541886081732
+FR,2015-06,1442.2559999999999,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.273963833294752
+FR,2015-07,1434.2075,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.26836771083098
+FR,2015-08,1372.2959999999998,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.224240528456795
+FR,2015-09,1300.73,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.170680924307442
+FR,2015-10,1290.8675,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.163069751962102
+FR,2015-11,1289.516,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.162022233154465
+FR,2015-12,1279.3400000000001,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.154099598933379
+FR,2016-01,1268.595,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.145665267839357
+FR,2016-02,1244.426,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.126429658408557
+FR,2016-03,1253.64,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.133806598637417
+FR,2016-04,1299.975,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.170100312495483
+FR,2016-05,1327.956,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.191396196957364
+FR,2016-06,1353.0475000000001,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.210114734723799
+FR,2016-07,1307.725,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.176044265264322
+FR,2016-08,1279.126,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.153932311191037
+FR,2016-09,1292.435,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.164283314982597
+FR,2016-10,1326.632,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.190398678615696
+FR,2016-11,1319.05,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.184667059504529
+FR,2016-12,1347.8133333333333,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.206238805127773
+FR,2017-01,1408.202,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.250068992336829
+FR,2017-02,1415.65,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.255344068559612
+FR,2017-03,1391.9775,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.238480676970626
+FR,2017-04,1393.57,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.239624078886047
+FR,2017-05,1375.804,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.226793566487019
+FR,2017-06,1349.3425,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.207372715754377
+FR,2017-07,1321.216,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.1863078036461525
+FR,2017-08,1338.92,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.199618597827141
+FR,2017-09,1364.4825,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.218530514855449
+FR,2017-10,1359.316,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.214736911036291
+FR,2017-11,1402.8875,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.246287891570269
+FR,2017-12,1404.12,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2471660510188665
+FR,2018-01,1461.024,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.286892838720499
+FR,2018-02,1467.595,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2913802855524565
+FR,2018-03,1455.6575,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.283212967568405
+FR,2018-04,1489.165,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.305970839170667
+FR,2018-05,1532.7775,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.334836728090069
+FR,2018-06,1548.885,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.345290596214742
+FR,2018-07,1532.96,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.334955785902563
+FR,2018-08,1545.8875,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.343353458064946
+FR,2018-09,1554.265,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.34875804405993
+FR,2018-10,1558.334,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.351372580862073
+FR,2018-11,1480.9475,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.300437364618536
+FR,2018-12,1432.5166666666667,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.267188083192533
+FR,2019-01,1423.72,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.2610284434243795
+FR,2019-02,1442.1475,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.273888601101994
+FR,2019-03,1481.2425,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.300636541579483
+FR,2019-04,1553.9099999999999,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.348529614192536
+FR,2019-05,1583.7675,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.367561781298058
+FR,2019-06,1537.6075,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.337982915935662
+FR,2019-07,1514.24,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.322668941909913
+FR,2019-08,1502.925,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.315168488308317
+FR,2019-09,1495.71,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.310356289475651
+FR,2019-10,1500.0149999999999,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.313230387040302
+FR,2019-11,1507.9625,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.3185146808846975
+FR,2019-12,1519.3666666666668,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.32604886034398
+FR,2020-01,1539.81,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.339414311172776
+FR,2020-02,1499.6475,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.312985359473474
+FR,2020-03,1398.098,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.242868020479917
+FR,2020-04,1265.1166666666668,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.142919623522974
+FR,2020-05,1243.1125,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.125373594253508
+FR,2020-06,1308.164,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.176379906420442
+FR,2020-07,1341.9925,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.201910728842389
+FR,2020-08,1331.108,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.193766957101775
+FR,2020-09,1330.045,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.192968055229889
+FR,2020-10,1332.9975,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.195185444708082
+FR,2020-11,1328.1380000000001,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.1915332403001715
+FR,2020-12,1351.18,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.208733563726259
+FR,2021-01,1410.83,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.251933462666573
+FR,2021-02,1442.5425,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.274162460686538
+FR,2021-03,1502.944,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.315181130243146
+FR,2021-04,1517.1566666666665,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.324593248021852
+FR,2021-05,1522.968,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.328416341512244
+FR,2021-06,1536.0925,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.336997133248551
+FR,2021-07,1574.99,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.362004202033228
+FR,2021-08,1578.6060000000002,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.364297458103263
+FR,2021-09,1582.69,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.366881210002476
+FR,2021-10,1635.6825,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.399815427423852
+FR,2021-11,1659.824,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.414466851633252
+FR,2021-12,1633.53,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.398498596345393
+FR,2022-01,1697.9720000000002,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.43718987674711
+FR,2022-02,1788.0275,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.488868335928383
+FR,2022-03,1987.3025,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.5945334705216725
+FR,2022-04,1805.1266666666668,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.498386043743397
+FR,2022-05,1899.0720000000001,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.549120624785485
+FR,2022-06,2111.96,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.65537170525286
+FR,2022-07,2009.0025,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.605393609214359
+FR,2022-08,1802.1599999999999,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.496741224459738
+FR,2022-09,1572.3975,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.360356803620214
+FR,2022-10,1664.402,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.417221178742287
+FR,2022-11,1726.1425,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.453644429069714
+FR,2022-12,1685.5049999999999,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.429820501148505
+FR,2023-01,1844.398,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.519908215968484
+FR,2023-02,1909.565,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.554630746410904
+FR,2023-03,1909.18,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.554429109485001
+FR,2023-04,1946.9775,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.574033449065056
+FR,2023-05,1872.9119999999998,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.535249717891319
+FR,2023-06,1873.3975,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.535508906302057
+FR,2023-07,1842.8139999999999,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.519049030167698
+FR,2023-08,1922.2975,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.5612763642325564
+FR,2023-09,1964.4175,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.582951042698
+FR,2023-10,1867.934,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.53258828625882
+FR,2023-11,1838.2575,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.516573391035369
+FR,2023-12,1800.7224999999999,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.495943252238175
+FR,2024-01,1808.648,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.500334883819293
+FR,2024-02,1856.3375,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.526360739487185
+FR,2024-03,1880.0325,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.539044342908615
+FR,2024-04,1927.48,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.563968729248763
+FR,2024-05,1903.5825,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.551492916096903
+FR,2024-06,1850.255,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.523078746411446
+FR,2024-07,1842.938,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.51911631630092
+FR,2024-08,1799.4524999999999,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.495237730949526
+FR,2024-09,1730.8880000000001,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.4563898505988
+FR,2024-10,1745.9625,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.465061258505669
+FR,2024-11,1751.4125,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.468177884210079
+FR,2024-12,1761.252,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.4737801987693775
+FR,2025-01,1802.305,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.496821680227836
+FR,2025-02,1798.8375,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.4948959019107395
+FR,2025-03,1748.976,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.466785752797524
+FR,2025-04,1716.185,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.447859083094759
+FR,2025-05,1700.175,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.438486465922699
+FR,2025-06,1717.984,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.448906789346002
+FR,2025-07,1700.08,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.438430587760605
+FR,2025-08,1702.9175,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.4400982355667535
+FR,2025-09,1711.854,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.445332272691278
+FR,2025-10,1702.8887125,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.440081330611977
+FR,2025-11,1727.4746865000002,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.454415902278314
+FR,2025-12,1690.2900000000002,"EU Weekly Oil Bulletin, Euro-super 95 (EUR/1000 l)",7.432655390829066
+GB,2015-01,108.27,DESNZ weekly ULSP pump price (p/l),4.684628107322807
+GB,2015-02,106.9975,DESNZ weekly ULSP pump price (p/l),4.672805469702971
+GB,2015-03,110.804,DESNZ weekly ULSP pump price (p/l),4.707762874744588
+GB,2015-04,112.8275,DESNZ weekly ULSP pump price (p/l),4.725860103677192
+GB,2015-05,115.2825,DESNZ weekly ULSP pump price (p/l),4.74738563778506
+GB,2015-06,116.386,DESNZ weekly ULSP pump price (p/l),4.756912253149641
+GB,2015-07,116.495,DESNZ weekly ULSP pump price (p/l),4.757848353629797
+GB,2015-08,114.124,DESNZ weekly ULSP pump price (p/l),4.7372855765547275
+GB,2015-09,110.395,DESNZ weekly ULSP pump price (p/l),4.704064842962306
+GB,2015-10,108.74000000000001,DESNZ weekly ULSP pump price (p/l),4.688959711717775
+GB,2015-11,107.194,DESNZ weekly ULSP pump price (p/l),4.67464027692106
+GB,2015-12,103.7975,DESNZ weekly ULSP pump price (p/l),4.642441885663326
+GB,2016-01,101.7775,DESNZ weekly ULSP pump price (p/l),4.6227890580765445
+GB,2016-02,101.426,DESNZ weekly ULSP pump price (p/l),4.619329468546002
+GB,2016-03,102.2875,DESNZ weekly ULSP pump price (p/l),4.6277874758535
+GB,2016-04,105.8625,DESNZ weekly ULSP pump price (p/l),4.662141082247717
+GB,2016-05,108.69000000000001,DESNZ weekly ULSP pump price (p/l),4.688499793575096
+GB,2016-06,111.02250000000001,DESNZ weekly ULSP pump price (p/l),4.70973288347362
+GB,2016-07,111.7875,DESNZ weekly ULSP pump price (p/l),4.7165997476723
+GB,2016-08,110.02799999999999,DESNZ weekly ULSP pump price (p/l),4.700734878855764
+GB,2016-09,111.2325,DESNZ weekly ULSP pump price (p/l),4.71162260530209
+GB,2016-10,113.78800000000001,DESNZ weekly ULSP pump price (p/l),4.734337067977526
+GB,2016-11,115.3725,DESNZ weekly ULSP pump price (p/l),4.7481660241158785
+GB,2016-12,114.58500000000001,DESNZ weekly ULSP pump price (p/l),4.741316905661432
+GB,2017-01,118.60999999999999,DESNZ weekly ULSP pump price (p/l),4.775840800041184
+GB,2017-02,120.16250000000001,DESNZ weekly ULSP pump price (p/l),4.788844993391935
+GB,2017-03,119.2,DESNZ weekly ULSP pump price (p/l),4.7808027546312495
+GB,2017-04,117.41,DESNZ weekly ULSP pump price (p/l),4.76567208264212
+GB,2017-05,116.44000000000001,DESNZ weekly ULSP pump price (p/l),4.757376118877422
+GB,2017-06,115.265,DESNZ weekly ULSP pump price (p/l),4.747233825251559
+GB,2017-07,113.872,DESNZ weekly ULSP pump price (p/l),4.7350750105569155
+GB,2017-08,115.6875,DESNZ weekly ULSP pump price (p/l),4.7508925903337165
+GB,2017-09,118.2025,DESNZ weekly ULSP pump price (p/l),4.772399255340543
+GB,2017-10,117.28,DESNZ weekly ULSP pump price (p/l),4.764564238138341
+GB,2017-11,119.07,DESNZ weekly ULSP pump price (p/l),4.779711555463083
+GB,2017-12,119.91,DESNZ weekly ULSP pump price (p/l),4.786741461391342
+GB,2018-01,120.97200000000001,DESNZ weekly ULSP pump price (p/l),4.795559113859805
+GB,2018-02,120.845,DESNZ weekly ULSP pump price (p/l),4.79450873268994
+GB,2018-03,119.2,DESNZ weekly ULSP pump price (p/l),4.7808027546312495
+GB,2018-04,120.72200000000001,DESNZ weekly ULSP pump price (p/l),4.793490381585446
+GB,2018-05,125.275,DESNZ weekly ULSP pump price (p/l),4.830511320845789
+GB,2018-06,128.035,DESNZ weekly ULSP pump price (p/l),4.852303664042397
+GB,2018-07,127.204,DESNZ weekly ULSP pump price (p/l),4.84579209695247
+GB,2018-08,128.595,DESNZ weekly ULSP pump price (p/l),4.856667930798829
+GB,2018-09,130.29500000000002,DESNZ weekly ULSP pump price (p/l),4.86980111040912
+GB,2018-10,130.512,DESNZ weekly ULSP pump price (p/l),4.871465176558225
+GB,2018-11,128.055,DESNZ weekly ULSP pump price (p/l),4.85245985913038
+GB,2018-12,121.696,DESNZ weekly ULSP pump price (p/l),4.801526131745849
+GB,2019-01,119.55250000000001,DESNZ weekly ULSP pump price (p/l),4.783755605438091
+GB,2019-02,119.0925,DESNZ weekly ULSP pump price (p/l),4.779900502086225
+GB,2019-03,120.2825,DESNZ weekly ULSP pump price (p/l),4.789843142739711
+GB,2019-04,124.05999999999999,DESNZ weekly ULSP pump price (p/l),4.820765319544972
+GB,2019-05,128.28,DESNZ weekly ULSP pump price (p/l),4.854215374824954
+GB,2019-06,128.155,DESNZ weekly ULSP pump price (p/l),4.85324046882616
+GB,2019-07,127.26399999999998,DESNZ weekly ULSP pump price (p/l),4.84626366902528
+GB,2019-08,128.28,DESNZ weekly ULSP pump price (p/l),4.854215374824954
+GB,2019-09,127.25399999999999,DESNZ weekly ULSP pump price (p/l),4.846185089121264
+GB,2019-10,126.4875,DESNZ weekly ULSP pump price (p/l),4.840143489055878
+GB,2019-11,125.5125,DESNZ weekly ULSP pump price (p/l),4.832405355205554
+GB,2019-12,124.602,DESNZ weekly ULSP pump price (p/l),4.825124657588897
+GB,2020-01,126.9425,DESNZ weekly ULSP pump price (p/l),4.843734228028177
+GB,2020-02,124.4575,DESNZ weekly ULSP pump price (p/l),4.8239642921644625
+GB,2020-03,119.418,DESNZ weekly ULSP pump price (p/l),4.782629943365139
+GB,2020-04,109.0025,DESNZ weekly ULSP pump price (p/l),4.6913708177459394
+GB,2020-05,106.2425,DESNZ weekly ULSP pump price (p/l),4.6657242170777655
+GB,2020-06,106.54400000000001,DESNZ weekly ULSP pump price (p/l),4.6685580453682665
+GB,2020-07,111.39,DESNZ weekly ULSP pump price (p/l),4.713037556857098
+GB,2020-08,113.096,DESNZ weekly ULSP pump price (p/l),4.728237015564732
+GB,2020-09,113.325,DESNZ weekly ULSP pump price (p/l),4.730259796826913
+GB,2020-10,113.1925,DESNZ weekly ULSP pump price (p/l),4.7290899091572
+GB,2020-11,112.598,DESNZ weekly ULSP pump price (p/l),4.723823953558501
+GB,2020-12,114.0825,DESNZ weekly ULSP pump price (p/l),4.73692187087187
+GB,2021-01,116.64,DESNZ weekly ULSP pump price (p/l),4.759092268260348
+GB,2021-02,120.1525,DESNZ weekly ULSP pump price (p/l),4.788761769290186
+GB,2021-03,123.742,DESNZ weekly ULSP pump price (p/l),4.818198752894481
+GB,2021-04,125.48,DESNZ weekly ULSP pump price (p/l),4.832146383322478
+GB,2021-05,127.17,DESNZ weekly ULSP pump price (p/l),4.845524774032655
+GB,2021-06,129.7475,DESNZ weekly ULSP pump price (p/l),4.8655902540376355
+GB,2021-07,132.71249999999998,DESNZ weekly ULSP pump price (p/l),4.888185134339691
+GB,2021-08,134.60399999999998,DESNZ weekly ULSP pump price (p/l),4.902337134451087
+GB,2021-09,134.89,DESNZ weekly ULSP pump price (p/l),4.904459631481588
+GB,2021-10,138.635,DESNZ weekly ULSP pump price (p/l),4.9318445801291935
+GB,2021-11,145.778,DESNZ weekly ULSP pump price (p/l),4.982084916556897
+GB,2021-12,145.79749999999999,DESNZ weekly ULSP pump price (p/l),4.982218672651144
+GB,2022-01,145.054,DESNZ weekly ULSP pump price (p/l),4.9771060868848735
+GB,2022-02,147.5675,DESNZ weekly ULSP pump price (p/l),4.994285698219164
+GB,2022-03,160.23250000000002,DESNZ weekly ULSP pump price (p/l),5.076625885469373
+GB,2022-04,161.8,DESNZ weekly ULSP pump price (p/l),5.086361004624392
+GB,2022-05,165.84,DESNZ weekly ULSP pump price (p/l),5.111023468127524
+GB,2022-06,183.825,DESNZ weekly ULSP pump price (p/l),5.2139842180822855
+GB,2022-07,189.425,DESNZ weekly ULSP pump price (p/l),5.243993167817437
+GB,2022-08,175.172,DESNZ weekly ULSP pump price (p/l),5.165768348378539
+GB,2022-09,166.5025,DESNZ weekly ULSP pump price (p/l),5.115010324322789
+GB,2022-10,163.612,DESNZ weekly ULSP pump price (p/l),5.097497771111946
+GB,2022-11,163.60750000000002,DESNZ weekly ULSP pump price (p/l),5.097470266638647
+GB,2022-12,155.295,DESNZ weekly ULSP pump price (p/l),5.045326533886186
+GB,2023-01,149.20999999999998,DESNZ weekly ULSP pump price (p/l),5.00535470965233
+GB,2023-02,147.9325,DESNZ weekly ULSP pump price (p/l),4.996756088646424
+GB,2023-03,146.73000000000002,DESNZ weekly ULSP pump price (p/l),4.988594163219376
+GB,2023-04,145.8275,DESNZ weekly ULSP pump price (p/l),4.982424416329538
+GB,2023-05,144.448,DESNZ weekly ULSP pump price (p/l),4.972919581195071
+GB,2023-06,142.9975,DESNZ weekly ULSP pump price (p/l),4.9628271475896035
+GB,2023-07,143.226,DESNZ weekly ULSP pump price (p/l),4.964423802291562
+GB,2023-08,148.52,DESNZ weekly ULSP pump price (p/l),5.00071962930888
+GB,2023-09,153.57,DESNZ weekly ULSP pump price (p/l),5.034156489137602
+GB,2023-10,155.13,DESNZ weekly ULSP pump price (p/l),5.04426347507624
+GB,2023-11,151.01999999999998,DESNZ weekly ULSP pump price (p/l),5.0174122783752795
+GB,2023-12,142.8375,DESNZ weekly ULSP pump price (p/l),4.961707620472832
+GB,2024-01,139.858,DESNZ weekly ULSP pump price (p/l),4.940627622159175
+GB,2024-02,142.16250000000002,DESNZ weekly ULSP pump price (p/l),4.956970769510563
+GB,2024-03,144.805,DESNZ weekly ULSP pump price (p/l),4.975388009742196
+GB,2024-04,148.07,DESNZ weekly ULSP pump price (p/l),4.997685134920627
+GB,2024-05,148.8125,DESNZ weekly ULSP pump price (p/l),5.002687124247082
+GB,2024-06,145.76,DESNZ weekly ULSP pump price (p/l),4.981961433511648
+GB,2024-07,144.442,DESNZ weekly ULSP pump price (p/l),4.972878042893289
+GB,2024-08,142.325,DESNZ weekly ULSP pump price (p/l),4.958113174837146
+GB,2024-09,136.796,DESNZ weekly ULSP pump price (p/l),4.9184907649948775
+GB,2024-10,133.9625,DESNZ weekly ULSP pump price (p/l),4.897559910039115
+GB,2024-11,134.805,DESNZ weekly ULSP pump price (p/l),4.903829289778447
+GB,2024-12,136.286,DESNZ weekly ULSP pump price (p/l),4.914755618826835
+GB,2025-01,137.11,DESNZ weekly ULSP pump price (p/l),4.920783523368564
+GB,2025-02,139.15,DESNZ weekly ULSP pump price (p/l),4.9355524879719
+GB,2025-03,137.504,DESNZ weekly ULSP pump price (p/l),4.923653007592584
+GB,2025-04,134.55,DESNZ weekly ULSP pump price (p/l),4.901935877172915
+GB,2025-05,132.39,DESNZ weekly ULSP pump price (p/l),4.885752111949565
+GB,2025-06,131.894,DESNZ weekly ULSP pump price (p/l),4.881998569681789
+GB,2025-07,133.8675,DESNZ weekly ULSP pump price (p/l),4.896850504789636
+GB,2025-08,134.225,DESNZ weekly ULSP pump price (p/l),4.899517496308633
+GB,2025-09,133.98000000000002,DESNZ weekly ULSP pump price (p/l),4.897690535080121
+GB,2025-10,134.665,DESNZ weekly ULSP pump price (p/l),4.9027902129788306
+GB,2025-11,135.0425,DESNZ weekly ULSP pump price (p/l),4.905589543709458
+GB,2025-12,136.33800000000002,DESNZ weekly ULSP pump price (p/l),4.915137096617716
+NO,2015-01,13.78,"SSB 09654, 95-octane petrol (NOK/l)",2.6232182655855123
+NO,2015-02,13.55,"SSB 09654, 95-octane petrol (NOK/l)",2.60638654732571
+NO,2015-03,13.95,"SSB 09654, 95-octane petrol (NOK/l)",2.6354795082673745
+NO,2015-04,14.28,"SSB 09654, 95-octane petrol (NOK/l)",2.658859956911438
+NO,2015-05,13.99,"SSB 09654, 95-octane petrol (NOK/l)",2.63834278867739
+NO,2015-06,14.69,"SSB 09654, 95-octane petrol (NOK/l)",2.6871669901857858
+NO,2015-07,14.92,"SSB 09654, 95-octane petrol (NOK/l)",2.702702594775615
+NO,2015-08,14.04,"SSB 09654, 95-octane petrol (NOK/l)",2.641910398597665
+NO,2015-09,13.69,"SSB 09654, 95-octane petrol (NOK/l)",2.6166656393003573
+NO,2015-10,13.5,"SSB 09654, 95-octane petrol (NOK/l)",2.6026896854443837
+NO,2015-11,13.55,"SSB 09654, 95-octane petrol (NOK/l)",2.60638654732571
+NO,2015-12,13.29,"SSB 09654, 95-octane petrol (NOK/l)",2.587011872725154
+NO,2016-01,13.29,"SSB 09654, 95-octane petrol (NOK/l)",2.587011872725154
+NO,2016-02,12.93,"SSB 09654, 95-octane petrol (NOK/l)",2.559550192783766
+NO,2016-03,13.41,"SSB 09654, 95-octane petrol (NOK/l)",2.596000697293587
+NO,2016-04,13.53,"SSB 09654, 95-octane petrol (NOK/l)",2.604909442182697
+NO,2016-05,13.57,"SSB 09654, 95-octane petrol (NOK/l)",2.6078614738467776
+NO,2016-06,14.02,"SSB 09654, 95-octane petrol (NOK/l)",2.640484881606444
+NO,2016-07,13.88,"SSB 09654, 95-octane petrol (NOK/l)",2.6304489550786583
+NO,2016-08,13.63,"SSB 09654, 95-octane petrol (NOK/l)",2.612273245708441
+NO,2016-09,13.47,"SSB 09654, 95-octane petrol (NOK/l)",2.6004649904222727
+NO,2016-10,13.33,"SSB 09654, 95-octane petrol (NOK/l)",2.5900171341906173
+NO,2016-11,13.69,"SSB 09654, 95-octane petrol (NOK/l)",2.6166656393003573
+NO,2016-12,13.89,"SSB 09654, 95-octane petrol (NOK/l)",2.6311691567662523
+NO,2017-01,14.94,"SSB 09654, 95-octane petrol (NOK/l)",2.7040421797046714
+NO,2017-02,14.87,"SSB 09654, 95-octane petrol (NOK/l)",2.6993457604720636
+NO,2017-03,14.61,"SSB 09654, 95-octane petrol (NOK/l)",2.681706225762608
+NO,2017-04,14.28,"SSB 09654, 95-octane petrol (NOK/l)",2.658859956911438
+NO,2017-05,14.38,"SSB 09654, 95-octane petrol (NOK/l)",2.6658383522929006
+NO,2017-06,14.69,"SSB 09654, 95-octane petrol (NOK/l)",2.6871669901857858
+NO,2017-07,14.58,"SSB 09654, 95-octane petrol (NOK/l)",2.6796507265805123
+NO,2017-08,14.79,"SSB 09654, 95-octane petrol (NOK/l)",2.6939512767227085
+NO,2017-09,15.05,"SSB 09654, 95-octane petrol (NOK/l)",2.711377991194885
+NO,2017-10,14.25,"SSB 09654, 95-octane petrol (NOK/l)",2.6567569067146595
+NO,2017-11,14.96,"SSB 09654, 95-octane petrol (NOK/l)",2.7053799725463312
+NO,2017-12,14.23,"SSB 09654, 95-octane petrol (NOK/l)",2.655352412101761
+NO,2018-01,15.02,"SSB 09654, 95-octane petrol (NOK/l)",2.7093826463359885
+NO,2018-02,15.23,"SSB 09654, 95-octane petrol (NOK/l)",2.7232671669070703
+NO,2018-03,14.93,"SSB 09654, 95-octane petrol (NOK/l)",2.703372611551099
+NO,2018-04,15.21,"SSB 09654, 95-octane petrol (NOK/l)",2.7219531062712017
+NO,2018-05,15.95,"SSB 09654, 95-octane petrol (NOK/l)",2.7694588292308535
+NO,2018-06,15.65,"SSB 09654, 95-octane petrol (NOK/l)",2.750470916986162
+NO,2018-07,15.83,"SSB 09654, 95-octane petrol (NOK/l)",2.761906873892921
+NO,2018-08,15.94,"SSB 09654, 95-octane petrol (NOK/l)",2.768831673362069
+NO,2018-09,15.97,"SSB 09654, 95-octane petrol (NOK/l)",2.770711962226921
+NO,2018-10,15.96,"SSB 09654, 95-octane petrol (NOK/l)",2.7700855920216627
+NO,2018-11,16.02,"SSB 09654, 95-octane petrol (NOK/l)",2.7738379416402132
+NO,2018-12,14.93,"SSB 09654, 95-octane petrol (NOK/l)",2.703372611551099
+NO,2019-01,14.91,"SSB 09654, 95-octane petrol (NOK/l)",2.702032128776647
+NO,2019-02,15.06,"SSB 09654, 95-octane petrol (NOK/l)",2.7120422223717475
+NO,2019-03,15.31,"SSB 09654, 95-octane petrol (NOK/l)",2.7285062096695922
+NO,2019-04,15.8,"SSB 09654, 95-octane petrol (NOK/l)",2.760009940032921
+NO,2019-05,16.07,"SSB 09654, 95-octane petrol (NOK/l)",2.776954179749421
+NO,2019-06,15.99,"SSB 09654, 95-octane petrol (NOK/l)",2.771963526845863
+NO,2019-07,16.31,"SSB 09654, 95-octane petrol (NOK/l)",2.7917784166329223
+NO,2019-08,15.92,"SSB 09654, 95-octane petrol (NOK/l)",2.767576180416237
+NO,2019-09,15.61,"SSB 09654, 95-octane petrol (NOK/l)",2.7479117345273405
+NO,2019-10,15.59,"SSB 09654, 95-octane petrol (NOK/l)",2.7466296830696852
+NO,2019-11,16.01,"SSB 09654, 95-octane petrol (NOK/l)",2.7732135270086236
+NO,2019-12,15.7,"SSB 09654, 95-octane petrol (NOK/l)",2.7536607123542622
+NO,2020-01,15.92,"SSB 09654, 95-octane petrol (NOK/l)",2.767576180416237
+NO,2020-02,15.6,"SSB 09654, 95-octane petrol (NOK/l)",2.747270914255491
+NO,2020-03,15.19,"SSB 09654, 95-octane petrol (NOK/l)",2.7206373166076814
+NO,2020-04,13.69,"SSB 09654, 95-octane petrol (NOK/l)",2.6166656393003573
+NO,2020-05,14.07,"SSB 09654, 95-octane petrol (NOK/l)",2.644044871126298
+NO,2020-06,14.78,"SSB 09654, 95-octane petrol (NOK/l)",2.6932749155200555
+NO,2020-07,15.35,"SSB 09654, 95-octane petrol (NOK/l)",2.731115474033206
+NO,2020-08,14.86,"SSB 09654, 95-octane petrol (NOK/l)",2.698673039289613
+NO,2020-09,14.38,"SSB 09654, 95-octane petrol (NOK/l)",2.6658383522929006
+NO,2020-10,14.43,"SSB 09654, 95-octane petrol (NOK/l)",2.6693093727857793
+NO,2020-11,13.56,"SSB 09654, 95-octane petrol (NOK/l)",2.6071242825122494
+NO,2020-12,14.44,"SSB 09654, 95-octane petrol (NOK/l)",2.67000213346468
+NO,2021-01,15.32,"SSB 09654, 95-octane petrol (NOK/l)",2.729159164312445
+NO,2021-02,15.57,"SSB 09654, 95-octane petrol (NOK/l)",2.745345985845907
+NO,2021-03,15.59,"SSB 09654, 95-octane petrol (NOK/l)",2.7466296830696852
+NO,2021-04,15.85,"SSB 09654, 95-octane petrol (NOK/l)",2.7631695003232895
+NO,2021-05,16.01,"SSB 09654, 95-octane petrol (NOK/l)",2.7732135270086236
+NO,2021-06,16.2,"SSB 09654, 95-octane petrol (NOK/l)",2.785011242238338
+NO,2021-07,16.95,"SSB 09654, 95-octane petrol (NOK/l)",2.830267833826459
+NO,2021-08,17.15,"SSB 09654, 95-octane petrol (NOK/l)",2.8419981736119486
+NO,2021-09,17.05,"SSB 09654, 95-octane petrol (NOK/l)",2.8361502037295256
+NO,2021-10,17.37,"SSB 09654, 95-octane petrol (NOK/l)",2.854744580253014
+NO,2021-11,17.65,"SSB 09654, 95-octane petrol (NOK/l)",2.8707357833793057
+NO,2021-12,17.58,"SSB 09654, 95-octane petrol (NOK/l)",2.866761892257031
+NO,2022-01,18.64,"SSB 09654, 95-octane petrol (NOK/l)",2.925309809257445
+NO,2022-02,19.28,"SSB 09654, 95-octane petrol (NOK/l)",2.9590682891823996
+NO,2022-03,22.04,"SSB 09654, 95-octane petrol (NOK/l)",3.092858984284714
+NO,2022-04,21.24,"SSB 09654, 95-octane petrol (NOK/l)",3.055886196373738
+NO,2022-05,22.96,"SSB 09654, 95-octane petrol (NOK/l)",3.133753571451366
+NO,2022-06,26.16,"SSB 09654, 95-octane petrol (NOK/l)",3.264231526588998
+NO,2022-07,25.06,"SSB 09654, 95-octane petrol (NOK/l)",3.221272949467922
+NO,2022-08,21.39,"SSB 09654, 95-octane petrol (NOK/l)",3.062923523094314
+NO,2022-09,21.4,"SSB 09654, 95-octane petrol (NOK/l)",3.0633909220278057
+NO,2022-10,22.89,"SSB 09654, 95-octane petrol (NOK/l)",3.1307001339644756
+NO,2022-11,21.04,"SSB 09654, 95-octane petrol (NOK/l)",3.046425387869509
+NO,2022-12,19.3,"SSB 09654, 95-octane petrol (NOK/l)",2.9601050959108397
+NO,2023-01,20.49,"SSB 09654, 95-octane petrol (NOK/l)",3.0199369622508083
+NO,2023-02,20.97,"SSB 09654, 95-octane petrol (NOK/l)",3.0430928449138284
+NO,2023-03,22.32,"SSB 09654, 95-octane petrol (NOK/l)",3.1054831375131102
+NO,2023-04,22.68,"SSB 09654, 95-octane petrol (NOK/l)",3.121483478859551
+NO,2023-05,21.44,"SSB 09654, 95-octane petrol (NOK/l)",3.0652583362026014
+NO,2023-06,22.01,"SSB 09654, 95-octane petrol (NOK/l)",3.0914968955383704
+NO,2023-07,21.88,"SSB 09654, 95-octane petrol (NOK/l)",3.0855729775537806
+NO,2023-08,22.92,"SSB 09654, 95-octane petrol (NOK/l)",3.132009891846539
+NO,2023-09,22.9,"SSB 09654, 95-octane petrol (NOK/l)",3.131136910560194
+NO,2023-10,22.94,"SSB 09654, 95-octane petrol (NOK/l)",3.1328821117012247
+NO,2023-11,22.12,"SSB 09654, 95-octane petrol (NOK/l)",3.096482176654134
+NO,2023-12,21.15,"SSB 09654, 95-octane petrol (NOK/l)",3.0516399054922867
+NO,2024-01,20.44,"SSB 09654, 95-octane petrol (NOK/l)",3.017493765335504
+NO,2024-02,21.92,"SSB 09654, 95-octane petrol (NOK/l)",3.087399462079815
+NO,2024-03,21.35,"SSB 09654, 95-octane petrol (NOK/l)",3.0610517396746335
+NO,2024-04,22.44,"SSB 09654, 95-octane petrol (NOK/l)",3.110845080654496
+NO,2024-05,23.28,"SSB 09654, 95-octane petrol (NOK/l)",3.147594622863237
+NO,2024-06,23.41,"SSB 09654, 95-octane petrol (NOK/l)",3.1531632815028194
+NO,2024-07,22.56,"SSB 09654, 95-octane petrol (NOK/l)",3.1161784266298582
+NO,2024-08,21.98,"SSB 09654, 95-octane petrol (NOK/l)",3.090132948975475
+NO,2024-09,21.81,"SSB 09654, 95-octane petrol (NOK/l)",3.0823685802135374
+NO,2024-10,21.85,"SSB 09654, 95-octane petrol (NOK/l)",3.084200921541599
+NO,2024-11,22.21,"SSB 09654, 95-octane petrol (NOK/l)",3.100542637906336
+NO,2024-12,21.86,"SSB 09654, 95-octane petrol (NOK/l)",3.0846584827483925
+NO,2025-01,21.52,"SSB 09654, 95-octane petrol (NOK/l)",3.0689827352935835
+NO,2025-02,21.27,"SSB 09654, 95-octane petrol (NOK/l)",3.0572976292121457
+NO,2025-03,20.4,"SSB 09654, 95-octane petrol (NOK/l)",3.0155349008501706
+NO,2025-04,19.76,"SSB 09654, 95-octane petrol (NOK/l)",2.983659692319722
+NO,2025-05,19.95,"SSB 09654, 95-octane petrol (NOK/l)",2.9932291433358724
+NO,2025-06,19.63,"SSB 09654, 95-octane petrol (NOK/l)",2.9770590082883697
+NO,2025-07,21.21,"SSB 09654, 95-octane petrol (NOK/l)",3.0544727685765913
+NO,2025-08,21.17,"SSB 09654, 95-octane petrol (NOK/l)",3.0525850851467737
+NO,2025-09,20.78,"SSB 09654, 95-octane petrol (NOK/l)",3.0339909856710814
+NO,2025-10,21.17,"SSB 09654, 95-octane petrol (NOK/l)",3.0525850851467737
+NO,2025-11,20.52,"SSB 09654, 95-octane petrol (NOK/l)",3.021400020302569
+NO,2025-12,20.78,"SSB 09654, 95-octane petrol (NOK/l)",3.0339909856710814
+CH,2015-01,99.39,Eurostat HICP petrol index (2015=100),4.599051504979914
+CH,2015-02,94.17,Eurostat HICP petrol index (2015=100),4.545101659521972
+CH,2015-03,99.32,Eurostat HICP petrol index (2015=100),4.598346960639966
+CH,2015-04,99.8,Eurostat HICP petrol index (2015=100),4.603168183317418
+CH,2015-05,102.77,Eurostat HICP petrol index (2015=100),4.632493481636982
+CH,2015-06,103.95,Eurostat HICP petrol index (2015=100),4.643910014304022
+CH,2015-07,105.07,Eurostat HICP petrol index (2015=100),4.654626794700683
+CH,2015-08,102.96,Eurostat HICP petrol index (2015=100),4.634340563287871
+CH,2015-09,98.98,Eurostat HICP petrol index (2015=100),4.59491780952374
+CH,2015-10,99.44,Eurostat HICP petrol index (2015=100),4.599554447202456
+CH,2015-11,98.42,Eurostat HICP petrol index (2015=100),4.589244035437832
+CH,2015-12,95.72,Eurostat HICP petrol index (2015=100),4.561427263040173
+CH,2016-01,90.51,Eurostat HICP petrol index (2015=100),4.505460341839079
+CH,2016-02,88.59,Eurostat HICP petrol index (2015=100),4.484018984423941
+CH,2016-03,89.69,Eurostat HICP petrol index (2015=100),4.496359280129911
+CH,2016-04,92.76,Eurostat HICP petrol index (2015=100),4.530015512387331
+CH,2016-05,95.77,Eurostat HICP petrol index (2015=100),4.561949483533528
+CH,2016-06,97.81,Eurostat HICP petrol index (2015=100),4.5830268213024015
+CH,2016-07,96.47,Eurostat HICP petrol index (2015=100),4.569232079182462
+CH,2016-08,94.29,Eurostat HICP petrol index (2015=100),4.546375139477586
+CH,2016-09,96.75,Eurostat HICP petrol index (2015=100),4.572130331909891
+CH,2016-10,98.4,Eurostat HICP petrol index (2015=100),4.589040804058207
+CH,2016-11,98.47,Eurostat HICP petrol index (2015=100),4.589751933259711
+CH,2016-12,98.35,Eurostat HICP petrol index (2015=100),4.5885325448350684
+CH,2017-01,102.01,Eurostat HICP petrol index (2015=100),4.625070847694428
+CH,2017-02,102.81,Eurostat HICP petrol index (2015=100),4.632882624554627
+CH,2017-03,101.29,Eurostat HICP petrol index (2015=100),4.6179876896987055
+CH,2017-04,100.68,Eurostat HICP petrol index (2015=100),4.611947170267115
+CH,2017-05,100.13,Eurostat HICP petrol index (2015=100),4.606469341719712
+CH,2017-06,99.27,Eurostat HICP petrol index (2015=100),4.59784341060163
+CH,2017-07,97.85,Eurostat HICP petrol index (2015=100),4.583435693842085
+CH,2017-08,99.73,Eurostat HICP petrol index (2015=100),4.602466534413777
+CH,2017-09,101.81,Eurostat HICP petrol index (2015=100),4.623108331119105
+CH,2017-10,103.05,Eurostat HICP petrol index (2015=100),4.635214307336468
+CH,2017-11,104.27,Eurostat HICP petrol index (2015=100),4.646983688801502
+CH,2017-12,104.24,Eurostat HICP petrol index (2015=100),4.6466959328165895
+CH,2018-01,105.12,Eurostat HICP petrol index (2015=100),4.655102554736301
+CH,2018-02,106.21,Eurostat HICP petrol index (2015=100),4.6654182663334485
+CH,2018-03,103.72,Eurostat HICP petrol index (2015=100),4.641694960670463
+CH,2018-04,106.2,Eurostat HICP petrol index (2015=100),4.665324108807838
+CH,2018-05,111.23,Eurostat HICP petrol index (2015=100),4.711600129603938
+CH,2018-06,112.97,Eurostat HICP petrol index (2015=100),4.7271222967388375
+CH,2018-07,111.93,Eurostat HICP petrol index (2015=100),4.717873675901176
+CH,2018-08,111.77,Eurostat HICP petrol index (2015=100),4.71644318839752
+CH,2018-09,113.04,Eurostat HICP petrol index (2015=100),4.727741738376272
+CH,2018-10,113.92,Eurostat HICP petrol index (2015=100),4.735496447663666
+CH,2018-11,113.18,Eurostat HICP petrol index (2015=100),4.728979471714378
+CH,2018-12,106.55,Eurostat HICP petrol index (2015=100),4.668614358544626
+CH,2019-01,103.73,Eurostat HICP petrol index (2015=100),4.6417913694437365
+CH,2019-02,103.02,Eurostat HICP petrol index (2015=100),4.634923144137439
+CH,2019-03,104.24,Eurostat HICP petrol index (2015=100),4.6466959328165895
+CH,2019-04,108.04,Eurostat HICP petrol index (2015=100),4.682501528924415
+CH,2019-05,111.98,Eurostat HICP petrol index (2015=100),4.718320283920748
+CH,2019-06,110.96,Eurostat HICP petrol index (2015=100),4.7091697760065765
+CH,2019-07,109.99,Eurostat HICP petrol index (2015=100),4.700389452569025
+CH,2019-08,109.88,Eurostat HICP petrol index (2015=100),4.699388861227073
+CH,2019-09,106.8,Eurostat HICP petrol index (2015=100),4.6709579265260945
+CH,2019-10,106.72,Eurostat HICP petrol index (2015=100),4.670208582167313
+CH,2019-11,105.79,Eurostat HICP petrol index (2015=100),4.661455996998683
+CH,2019-12,105.73,Eurostat HICP petrol index (2015=100),4.660888674744435
+CH,2020-01,106.5,Eurostat HICP petrol index (2015=100),4.66814498514948
+CH,2020-02,104.47,Eurostat HICP petrol index (2015=100),4.648899948849417
+CH,2020-03,100.14,Eurostat HICP petrol index (2015=100),4.606569206901798
+CH,2020-04,95.0,Eurostat HICP petrol index (2015=100),4.553876891600541
+CH,2020-05,92.75,Eurostat HICP petrol index (2015=100),4.529907701487544
+CH,2020-06,93.2,Eurostat HICP petrol index (2015=100),4.534747721691546
+CH,2020-07,93.9,Eurostat HICP petrol index (2015=100),4.542230386214217
+CH,2020-08,93.74,Eurostat HICP petrol index (2015=100),4.54052499249456
+CH,2020-09,93.83,Eurostat HICP petrol index (2015=100),4.541484634301958
+CH,2020-10,93.76,Eurostat HICP petrol index (2015=100),4.540738325828703
+CH,2020-11,93.63,Eurostat HICP petrol index (2015=100),4.539350844950798
+CH,2020-12,94.83,Eurostat HICP petrol index (2015=100),4.552085814895636
+CH,2021-01,99.82,Eurostat HICP petrol index (2015=100),4.603368564041463
+CH,2021-02,103.93,Eurostat HICP petrol index (2015=100),4.6437175956003305
+CH,2021-03,108.81,Eurostat HICP petrol index (2015=100),4.689603241962921
+CH,2021-04,109.86,Eurostat HICP petrol index (2015=100),4.699206827914474
+CH,2021-05,110.92,Eurostat HICP petrol index (2015=100),4.708809220747577
+CH,2021-06,111.93,Eurostat HICP petrol index (2015=100),4.717873675901176
+CH,2021-07,115.43,Eurostat HICP petrol index (2015=100),4.748664285626821
+CH,2021-08,115.07,Eurostat HICP petrol index (2015=100),4.745540638835367
+CH,2021-09,114.47,Eurostat HICP petrol index (2015=100),4.740312779930385
+CH,2021-10,118.44,Eurostat HICP petrol index (2015=100),4.774406503233391
+CH,2021-11,121.99,Eurostat HICP petrol index (2015=100),4.803939074160646
+CH,2021-12,119.99,Eurostat HICP petrol index (2015=100),4.787408405976297
+CH,2022-01,118.91,Eurostat HICP petrol index (2015=100),4.778366904449488
+CH,2022-02,125.27,Eurostat HICP petrol index (2015=100),4.8304714078561
+CH,2022-03,135.03,Eurostat HICP petrol index (2015=100),4.905496975972951
+CH,2022-04,137.45,Eurostat HICP petrol index (2015=100),4.923260214611255
+CH,2022-05,139.01,Eurostat HICP petrol index (2015=100),4.934545872989001
+CH,2022-06,151.53,Eurostat HICP petrol index (2015=100),5.020783625148071
+CH,2022-07,151.1,Eurostat HICP petrol index (2015=100),5.017941869278694
+CH,2022-08,145.14,Eurostat HICP petrol index (2015=100),4.97769879384999
+CH,2022-09,136.25,Eurostat HICP petrol index (2015=100),4.914491433543353
+CH,2022-10,128.05,Eurostat HICP petrol index (2015=100),4.852420812645534
+CH,2022-11,129.77,Eurostat HICP petrol index (2015=100),4.8657636527491395
+CH,2022-12,121.08,Eurostat HICP petrol index (2015=100),4.7964514841535175
+CH,2023-01,119.56,Eurostat HICP petrol index (2015=100),4.783818337415737
+CH,2023-02,122.87,Eurostat HICP petrol index (2015=100),4.81112688587948
+CH,2023-03,123.21,Eurostat HICP petrol index (2015=100),4.813890216636577
+CH,2023-04,122.78,Eurostat HICP petrol index (2015=100),4.81039413599935
+CH,2023-05,122.8,Eurostat HICP petrol index (2015=100),4.810557015713042
+CH,2023-06,121.59,Eurostat HICP petrol index (2015=100),4.800654729308327
+CH,2023-07,121.01,Eurostat HICP petrol index (2015=100),4.7958731868099616
+CH,2023-08,127.11,Eurostat HICP petrol index (2015=100),4.845052853306577
+CH,2023-09,130.11,Eurostat HICP petrol index (2015=100),4.868380246515384
+CH,2023-10,128.04,Eurostat HICP petrol index (2015=100),4.8523427151016625
+CH,2023-11,123.64,Eurostat HICP petrol index (2015=100),4.817374117263916
+CH,2023-12,119.17,Eurostat HICP petrol index (2015=100),4.7805510451027144
+CH,2024-01,118.19,Eurostat HICP petrol index (2015=100),4.7722934990241495
+CH,2024-02,120.38,Eurostat HICP petrol index (2015=100),4.790653406119625
+CH,2024-03,122.09,Eurostat HICP petrol index (2015=100),4.804758477680764
+CH,2024-04,125.86,Eurostat HICP petrol index (2015=100),4.835170178098788
+CH,2024-05,128.15,Eurostat HICP petrol index (2015=100),4.85320145281008
+CH,2024-06,126.34,Eurostat HICP petrol index (2015=100),4.838976685470555
+CH,2024-07,125.26,Eurostat HICP petrol index (2015=100),4.8303915770972665
+CH,2024-08,124.65,Eurostat HICP petrol index (2015=100),4.825509809969567
+CH,2024-09,120.7,Eurostat HICP petrol index (2015=100),4.793308128103486
+CH,2024-10,117.37,Eurostat HICP petrol index (2015=100),4.765331338112032
+CH,2024-11,117.01,Eurostat HICP petrol index (2015=100),4.7622594012308666
+CH,2024-12,117.66,Eurostat HICP petrol index (2015=100),4.76779910943631
+CH,2025-01,117.92,Eurostat HICP petrol index (2015=100),4.770006428441026
+CH,2025-02,118.15,Eurostat HICP petrol index (2015=100),4.771955003632917
+CH,2025-03,116.57,Eurostat HICP petrol index (2015=100),4.758491950931741
+CH,2025-04,116.09,Eurostat HICP petrol index (2015=100),4.754365752349944
+CH,2025-05,116.22,Eurostat HICP petrol index (2015=100),4.755484946646959
+CH,2025-06,114.08,Eurostat HICP petrol index (2015=100),4.736899956665986
+CH,2025-07,114.99,Eurostat HICP petrol index (2015=100),4.744845168060573
+CH,2025-08,114.14,Eurostat HICP petrol index (2015=100),4.737425765108562
+CH,2025-09,113.86,Eurostat HICP petrol index (2015=100),4.734969623522936
+CH,2025-10,113.2,Eurostat HICP petrol index (2015=100),4.729156165769083
+CH,2025-11,113.15,Eurostat HICP petrol index (2015=100),4.728714372079547
+CH,2025-12,113.6,Eurostat HICP petrol index (2015=100),4.732683506287051
