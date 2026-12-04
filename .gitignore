@@ -1,0 +1,6 @@
+.DS_Store
+~$*
+Traffic Data/France/Paris/paris_sensor_weekly.csv
+City Traffic DiD/data/raw/zh/zurich_hourly.parquet
+__pycache__/
+*.pyc
