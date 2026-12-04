@@ -17,9 +17,15 @@ Last updated: 2026-12-02.
 |---|---|---|
 | `City Traffic DiD/` | Main analysis: station-level difference-in-differences, plus the extensions below | Done |
 | `synthetic_vkt/` | Synthetic DiD and synthetic control at country level | Done |
-| `City Traffic DDD/` | Triple-difference (urban vs motorway) plan | Plan only, nothing run |
-| `Deutschlandticket Data/`, `Fuel Data (High Frequency)/`, `Traffic Data/`, `Weather Data/` | Earlier raw data | Unchanged |
-| `Previous Analysis (copied from extras)/`, `Previous Literature/` | Earlier work and readings | Unchanged |
+| `Traffic Data/Germany (Sensoto API)/eligible_stations.csv` | German station list, read by `City Traffic DiD/scripts/01_download_traffic.py` | Input |
+| `Fuel Data (High Frequency)/raw/Weekly_Oil_Bulletin_Prices_History.xlsx` | EU weekly petrol prices, read by `City Traffic DiD/scripts/02_download_controls.py` | Input |
+| `Effects of the Deutschlandticket (uniform, slide 8 edited).pptx` | Presentation slides | Final |
+
+This repository holds only the analyses above and the files they read. Earlier raw data, an unrun
+triple-difference plan, earlier analyses and literature PDFs were kept locally and are not included.
+One input is also not included because of its size (94 MB): `Traffic Data/France/Paris/paris_sensor_weekly.csv`,
+used only for the Paris robustness check in `City Traffic DiD/scripts/03_build_panel.py`. All saved results
+already include that check, so nothing needs to be rerun to read them.
 
 ---
 

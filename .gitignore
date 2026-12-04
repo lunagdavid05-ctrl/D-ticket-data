@@ -4,3 +4,16 @@ Traffic Data/France/Paris/paris_sensor_weekly.csv
 City Traffic DiD/data/raw/zh/zurich_hourly.parquet
 __pycache__/
 *.pyc
+
+# Not part of the submitted analysis (kept locally only)
+/City Traffic DDD/
+/Deutschlandticket Data/
+/Weather Data/
+/Previous Analysis (copied from extras)/
+/Previous Literature/
+/Effects of the Deutschlandticket (restyled).pptx
+/Effects of the Deutschlandticket (uniform).pptx
+/deutschlandticket_price_infographic.*
+# Only two files from these folders are used (by City Traffic DiD scripts 01 and 02); they are force-added
+/Traffic Data/
+/Fuel Data (High Frequency)/
