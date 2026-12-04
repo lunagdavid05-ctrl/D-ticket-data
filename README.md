@@ -176,6 +176,29 @@ treated country.
 - **Raw check, no controls:** from 2019 to 2024, traffic at the same stations fell 3.9% in Germany and 3.7% on
   average in the control countries.
 
+### Simple before/after by country
+
+Change in light-vehicle traffic after the ticket, compared with the year before it (May 2022-April 2023).
+Each station is compared with itself in the same calendar month, with no controls
+(`results/country_change_table.md`, from `scripts/16_country_change_table.py`):
+
+| Country | Stations | First year after (May 2023-Apr 2024) | All months after (May 2023-Dec 2025) | 2024 vs 2019 |
+|---|---|---|---|---|
+| Austria | 59 | +0.9% | +1.4% | −3.2% |
+| Switzerland | 29 | +1.8% | +4.4% | −8.0% |
+| Finland | 50 | +0.8% | +3.0% | −4.0% |
+| England | 167 | +1.6% | +3.3% | −3.4% |
+| Norway | 132 | +0.2% | +1.0% | +0.1% |
+| *Control countries (average)* | 437 | +1.1% | +2.6% | −3.7% |
+| **Germany** | 227 | +2.2% | +3.7% | −3.9% |
+| **Germany minus controls** | | **+1.2 pts** | **+1.1 pts** | **−0.2 pts** |
+
+Traffic rose after May 2023 in Germany *and* in every control country. If the ticket had cut German driving,
+Germany's row should be clearly below the controls; it isn't. Germany's slightly larger rise partly reflects
+a low starting point: June-August 2022 (the 9-euro ticket and fuel tax cut) is in the "before" year.
+Against 2019, Germany fell about as much as the controls (−3.9% vs −3.7%). The 2019 column uses stations with
+data in both years, so its station counts are slightly smaller.
+
 ### Result 4: city by city, nothing stands out
 
 Descriptive change at each station, May 2023-April 2024 vs the year before, same calendar month
@@ -297,6 +320,8 @@ python scripts/08_plot_rail_vs_car.py   # rail vs cars (downloads Eurostat rail 
 python scripts/09_berlin_paris.py       # Berlin vs Paris
 python scripts/10_german_cities.py      # per-city estimates and graphs
 python scripts/13_city_change_table.py  # city change table
+python scripts/16_country_change_table.py  # country change table
+python scripts/17_plot_country_change_table.py  # same table as a PNG
 
 # Synthetic DiD (run from synthetic_vkt/)
 python scripts/00_validate_sdid.py      # check the estimator first
